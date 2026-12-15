@@ -1,0 +1,82 @@
+# New jobs today: Design
+
+**70 new jobs** in the United States, posted yesterday or today. Last updated Tuesday, Dec 15, 2026.
+
+[Back to all teams](../README.md)
+
+| Company | Job | Where | Pay | Posted |
+| --- | --- | --- | --- | --- |
+| [AMD](https://www.hiringtempo.com/company/amd) | [Programmable Interface Digital Design Engineer](https://www.hiringtempo.com/company/amd/jobs/programmable-interface-digital-design-engineer-9dc202c3) | San Jose |  | Dec 14 |
+| [AMD](https://www.hiringtempo.com/company/amd) | [ROCM Software Architecture and Hardware/Software Codesign Engineer](https://www.hiringtempo.com/company/amd/jobs/rocm-software-architecture-and-hardware-software-codesign-en-afc1e89b) | Austin |  | Dec 14 |
+| [AMD](https://www.hiringtempo.com/company/amd) | [ROCM Software Architecture and Hardware/Software Codesign Engineer](https://www.hiringtempo.com/company/amd/jobs/rocm-software-architecture-and-hardware-software-codesign-en-5aaa22f8) | DC |  | Dec 14 |
+| [Analog Devices](https://www.hiringtempo.com/company/analogdevices) | [Analog Design Engineering](https://www.hiringtempo.com/company/analogdevices/jobs/analog-design-engineering-4aaf823b) | US, VT, Colchester |  | Dec 15 |
+| [Analog Devices](https://www.hiringtempo.com/company/analogdevices) | [Principal Engineer, Mixed Signal Design Engineering](https://www.hiringtempo.com/company/analogdevices/jobs/principal-engineer-mixed-signal-design-engineering-3c1611d0) | US, MA, Wilmington |  | Dec 15 |
+| [Applied Materials](https://www.hiringtempo.com/company/appliedmaterials) | [Design Engineer III](https://www.hiringtempo.com/company/appliedmaterials/jobs/design-engineer-iii-09a3b17f) | Kalispell, MT |  | Dec 15 |
+| [Cadence](https://www.hiringtempo.com/company/cadence) | [Principal Analog IC Design Engineer, High Speed SerDes](https://www.hiringtempo.com/company/cadence/jobs/principal-analog-ic-design-engineer-high-speed-serdes-1527750f) | San Jose |  | Dec 15 |
+| [CD Projekt Red](https://www.hiringtempo.com/company/cdprojektred) | [Senior World Building Technical Artist](https://www.hiringtempo.com/company/cdprojektred/jobs/senior-world-building-technical-artist-1757e238) | Remote |  | Dec 14 |
+| [Chicago Public Media](https://www.hiringtempo.com/company/chicagopublicmedia) | [Senior Product Designer](https://www.hiringtempo.com/company/chicagopublicmedia/jobs/senior-product-designer-2aca335e) | Chicago |  | Dec 14 |
+| [Chicago Sun-Times](https://www.hiringtempo.com/company/suntimes) | [Senior Product Designer](https://www.hiringtempo.com/company/suntimes/jobs/senior-product-designer-2325db17) | Chicago |  | Dec 14 |
+| [Complex](https://www.hiringtempo.com/company/complex) | [Merchandising Designer](https://www.hiringtempo.com/company/complex/jobs/merchandising-designer-6bf455ec) | LA | $80K to $100K | Dec 14 |
+| [CoreWeave](https://www.hiringtempo.com/company/coreweave) | [Senior Software Engineer I, CoreUX](https://www.hiringtempo.com/company/coreweave/jobs/senior-software-engineer-i-coreux-5a8bb8f0) | SF |  | Dec 14 |
+| [Cowboy Space](https://www.hiringtempo.com/company/cowboyspace) | [Tooling Design Engineer (Early Career I)](https://www.hiringtempo.com/company/cowboyspace/jobs/tooling-design-engineer-early-career-i-d8781aab) | Kent, WA |  | Dec 14 |
+| [Crystal Dynamics](https://www.hiringtempo.com/company/crystaldynamics) | [Lead Combat Designer](https://www.hiringtempo.com/company/crystaldynamics/jobs/lead-combat-designer-03b9e05b) | Remote |  | Dec 14 |
+| [Crystal Dynamics](https://www.hiringtempo.com/company/crystaldynamics) | [Lead Narrative Designer](https://www.hiringtempo.com/company/crystaldynamics/jobs/lead-narrative-designer-48ac20cc) | Remote |  | Dec 14 |
+| [D. R. Horton](https://www.hiringtempo.com/company/drhorton) | [Land Acquisitioner - Detroit, MI](https://www.hiringtempo.com/company/drhorton/jobs/land-acquisitioner-detroit-mi-b58f7c43) | Rochester Hills, MI |  | Dec 14 |
+| [Ethos](https://www.hiringtempo.com/company/ethos) | [Senior Director, Product Design and Pricing Actuary](https://www.hiringtempo.com/company/ethos/jobs/senior-director-product-design-and-pricing-actuary-04e7cf47) | Remote |  | Dec 15 |
+| [Exowatt](https://www.hiringtempo.com/company/exowatt) | [Mechanical Design Engineer - Thermal Energy Storage](https://www.hiringtempo.com/company/exowatt/jobs/mechanical-design-engineer-thermal-energy-storage-44a9f33a) | Miami |  | Dec 14 |
+| [Factory](https://www.hiringtempo.com/company/factory) | [Head of Private Equity Partnerships](https://www.hiringtempo.com/company/factory/jobs/head-of-private-equity-partnerships-15a5fd76) | SF |  | Dec 14 |
+| [fal](https://www.hiringtempo.com/company/fal-ai) | [Senior Data Scientist, Growth (Acquisition)](https://www.hiringtempo.com/company/fal-ai/jobs/senior-data-scientist-growth-acquisition-788597a0) | SF | $190K to $230K | Dec 14 |
+| [GE HealthCare](https://www.hiringtempo.com/company/gehealthcare) | [Biomedical Equipment Technician 1](https://www.hiringtempo.com/company/gehealthcare/jobs/biomedical-equipment-technician-1-aedefebc) | Remote |  | Dec 15 |
+| [GE HealthCare](https://www.hiringtempo.com/company/gehealthcare) | [Procurement Leader - Design to Value](https://www.hiringtempo.com/company/gehealthcare/jobs/procurement-leader-design-to-value-449889b1) | Waukesha |  | Dec 15 |
+| [GE Vernova](https://www.hiringtempo.com/company/gevernova) | [Senior Project Manager, Dead Tank Circuit Breakers Offshoring and Outsourcing Program](https://www.hiringtempo.com/company/gevernova/jobs/senior-project-manager-dead-tank-circuit-breakers-offshoring-e2763223) | Rostraver |  | Dec 15 |
+| [General Motors](https://www.hiringtempo.com/company/gm) | [Buick GMC District Manager Parts & Service - Boston North / New Hampshire](https://www.hiringtempo.com/company/gm/jobs/buick-gmc-district-manager-parts-service-boston-north-new-ha-f9322fbe) | Remote |  | Dec 15 |
+| [General Motors](https://www.hiringtempo.com/company/gm) | [Design Release Engineer: Body - GM Defense](https://www.hiringtempo.com/company/gm/jobs/design-release-engineer-body-gm-defense-0a85a0c6) | Pontiac, MI |  | Dec 15 |
+| [Groq](https://www.hiringtempo.com/company/groq) | [Compute Engineer, AI/HPC Design](https://www.hiringtempo.com/company/groq/jobs/compute-engineer-ai-hpc-design-68e31d18) | Dallas |  | Dec 14 |
+| [Harvey](https://www.hiringtempo.com/company/harvey) | [Senior Product Designer](https://www.hiringtempo.com/company/harvey/jobs/senior-product-designer-89a7eba4) | SF | $170K to $225K | Dec 14 |
+| [Harvey](https://www.hiringtempo.com/company/harvey) | [Senior Product Designer](https://www.hiringtempo.com/company/harvey/jobs/senior-product-designer-dc8340e5) | NYC | $170K to $225K | Dec 14 |
+| [Hewlett Packard Enterprise](https://www.hiringtempo.com/company/hpe) | [High Performance Computing Linux System Administrator, (Clearance Required TS SCI Poly) On-Site, Utah](https://www.hiringtempo.com/company/hpe/jobs/high-performance-computing-linux-system-administrator-cleara-dc935f14) | All, UT |  | Dec 15 |
+| [Hewlett Packard Enterprise](https://www.hiringtempo.com/company/hpe) | [Sr. Distinguished Technologist, ASIC Design Architect](https://www.hiringtempo.com/company/hpe/jobs/sr-distinguished-technologist-asic-design-architect-528e175b) | Sunnyvale |  | Dec 15 |
+| [Hewlett Packard Enterprise](https://www.hiringtempo.com/company/hpe) | [Senior Systems Software Engineer- Linux / Yocto](https://www.hiringtempo.com/company/hpe/jobs/senior-systems-software-engineer-linux-yocto-c5561406) | Sunnyvale |  | Dec 14 |
+| [HMH](https://www.hiringtempo.com/company/hmh) | [Learning Experience Designer II](https://www.hiringtempo.com/company/hmh/jobs/learning-experience-designer-ii-29f70461) | United States |  | Dec 14 |
+| [HMH](https://www.hiringtempo.com/company/hmh) | [Learning Experience Designer III](https://www.hiringtempo.com/company/hmh/jobs/learning-experience-designer-iii-5d03605a) | United States |  | Dec 14 |
+| [Instacart](https://www.hiringtempo.com/company/instacart) | [Senior Software Engineer II - Core Experience, Page Builder](https://www.hiringtempo.com/company/instacart/jobs/senior-software-engineer-ii-core-experience-page-builder-01d0614d) | Remote |  | Dec 14 |
+| [k-ID](https://www.hiringtempo.com/company/k-id) | [Full Stack Engineer](https://www.hiringtempo.com/company/k-id/jobs/full-stack-engineer-49cac01b) | Remote |  | Dec 14 |
+| [Kairos Power](https://www.hiringtempo.com/company/kairos-power) | [Nuclear Engineer - Core Design and Methods](https://www.hiringtempo.com/company/kairos-power/jobs/nuclear-engineer-core-design-and-methods-2f5edeb1) | Alameda, CA |  | Dec 14 |
+| [Keysight](https://www.hiringtempo.com/company/keysight) | [R&D RF/Microwave Microcircuit Test Engineer](https://www.hiringtempo.com/company/keysight/jobs/r-d-rf-microwave-microcircuit-test-engineer-415f0b08) | Santa Rosa, CA |  | Dec 14 |
+| [Kinder Morgan](https://www.hiringtempo.com/company/kindermorgan) | [Equipment Operator](https://www.hiringtempo.com/company/kindermorgan/jobs/equipment-operator-3163dc29) | Ashtabula, OH |  | Dec 14 |
+| [Kinder Morgan](https://www.hiringtempo.com/company/kindermorgan) | [Heavy Equipment Operator](https://www.hiringtempo.com/company/kindermorgan/jobs/heavy-equipment-operator-8cdd0b0a) | Port Arthur, TX |  | Dec 14 |
+| [Marvell](https://www.hiringtempo.com/company/marvell) | [Principal Validation and Hardware Design Engineer - High-Speed Ethernet SerDes and Retimers](https://www.hiringtempo.com/company/marvell/jobs/principal-validation-and-hardware-design-engineer-high-speed-1e40613f) | Santa Clara |  | Dec 15 |
+| [Moloco](https://www.hiringtempo.com/company/moloco) | [Senior Product Designer, Mobile Ad Experiences](https://www.hiringtempo.com/company/moloco/jobs/senior-product-designer-mobile-ad-experiences-62a12378) | Menlo Park / Seattle |  | Dec 14 |
+| [National Life Group](https://www.hiringtempo.com/company/nationallifegroup) | [Case Design Specialist](https://www.hiringtempo.com/company/nationallifegroup/jobs/case-design-specialist-905d3004) | Addison, TX |  | Dec 14 |
+| [Navistar](https://www.hiringtempo.com/company/navistar) | [CMF Design Intern](https://www.hiringtempo.com/company/navistar/jobs/cmf-design-intern-d3f4d228) | Lisle, IL |  | Dec 14 |
+| [Nuvacore](https://www.hiringtempo.com/company/nuvacore) | [PCB Design Layout Engineer](https://www.hiringtempo.com/company/nuvacore/jobs/pcb-design-layout-engineer-b0e0a823) | Santa Clara | $150K to $200K | Dec 15 |
+| [NXP Semiconductors](https://www.hiringtempo.com/company/nxp) | [Etch Equipment Maintenance Technician Days 1 Compressed Shift](https://www.hiringtempo.com/company/nxp/jobs/etch-equipment-maintenance-technician-days-1-compressed-shif-d9d8cbe2) | Austin |  | Dec 14 |
+| [NXP Semiconductors](https://www.hiringtempo.com/company/nxp) | [Etch Equipment Maintenance Technician- Compressed Days 1 Shift](https://www.hiringtempo.com/company/nxp/jobs/etch-equipment-maintenance-technician-compressed-days-1-shif-05e79913) | Austin |  | Dec 14 |
+| [OnePay](https://www.hiringtempo.com/company/onepay) | [Platform Engineer, Builder Experience](https://www.hiringtempo.com/company/onepay/jobs/platform-engineer-builder-experience-4306f7cb) | Remote | $140K to $190K | Dec 14 |
+| [OpenAI](https://www.hiringtempo.com/company/openai) | [Infrastructure Partnership Delivery Lead](https://www.hiringtempo.com/company/openai/jobs/infrastructure-partnership-delivery-lead-516df62c) | Remote | $226K to $378K | Dec 15 |
+| [OpenAI](https://www.hiringtempo.com/company/openai) | [Compensation Design & Analytics Lead](https://www.hiringtempo.com/company/openai/jobs/compensation-design-analytics-lead-3a55a1cf) | SF | $288K to $320K | Dec 14 |
+| [Perry Ellis International](https://www.hiringtempo.com/company/perryellis) | [Assistant Designer - Cubavera](https://www.hiringtempo.com/company/perryellis/jobs/assistant-designer-cubavera-374bb9f5) | Miami |  | Dec 14 |
+| [Quanta Services](https://www.hiringtempo.com/company/quantaservices) | [BIM VDC Lead](https://www.hiringtempo.com/company/quantaservices/jobs/bim-vdc-lead-1ae554dc) | Aurora, CO |  | Dec 14 |
+| [Replimune](https://www.hiringtempo.com/company/replimune) | [Process & Equipment Sr. Engineer](https://www.hiringtempo.com/company/replimune/jobs/process-equipment-sr-engineer-14804983) | Framingham |  | Dec 14 |
+| [Rivian](https://www.hiringtempo.com/company/rivian) | [Sr. Staff ASIC Designer Engineer](https://www.hiringtempo.com/company/rivian/jobs/sr-staff-asic-designer-engineer-1a8da7ad) | Palo Alto |  | Dec 14 |
+| [Rivian and Volkswagen Group Technologies](https://www.hiringtempo.com/company/rivianvw) | [Staff Electronic Design Engineer, Zonal BMS](https://www.hiringtempo.com/company/rivianvw/jobs/staff-electronic-design-engineer-zonal-bms-2daa4b8c) | Irvine, CA | $154K to $211.8K | Dec 14 |
+| [Rockstar Games](https://www.hiringtempo.com/company/rockstargames) | [Senior Product Designer](https://www.hiringtempo.com/company/rockstargames/jobs/senior-product-designer-b39d241b) | NYC |  | Dec 14 |
+| [Ruggable](https://www.hiringtempo.com/company/ruggable) | [Senior Creative Designer, Constructed Rugs (Contract)](https://www.hiringtempo.com/company/ruggable/jobs/senior-creative-designer-constructed-rugs-contract-8a2cbb72) | LA |  | Dec 14 |
+| [Ruggable](https://www.hiringtempo.com/company/ruggable) | [Textile Designer (Contract)](https://www.hiringtempo.com/company/ruggable/jobs/textile-designer-contract-54c1bf1c) | LA |  | Dec 14 |
+| [Salesforce](https://www.hiringtempo.com/company/salesforce) | [Lead UI/UX Designer - Event Technology](https://www.hiringtempo.com/company/salesforce/jobs/lead-ui-ux-designer-event-technology-09139c0a) | SF |  | Dec 14 |
+| [Salesforce](https://www.hiringtempo.com/company/salesforce) | [Summer 2027 Intern - AI Builder](https://www.hiringtempo.com/company/salesforce/jobs/summer-2027-intern-ai-builder-9c7f1b35) | NYC |  | Dec 14 |
+| [SpaceX](https://www.hiringtempo.com/company/spacex) | [BAW Filter Design Engineer (Starlink/Akoustis)](https://www.hiringtempo.com/company/spacex/jobs/baw-filter-design-engineer-starlink-akoustis-99dd5a35) | Bastrop, TX |  | Dec 14 |
+| [SpaceX](https://www.hiringtempo.com/company/spacex) | [Supervisor, High Power Electrical (Starship Pad Build)](https://www.hiringtempo.com/company/spacex/jobs/supervisor-high-power-electrical-starship-pad-build-a7ffdb3d) | Cape Canaveral, FL |  | Dec 14 |
+| [Stuut](https://www.hiringtempo.com/company/stuutai) | [Design Engineer](https://www.hiringtempo.com/company/stuutai/jobs/design-engineer-b0dc4efc) | SF | $190K to $240K | Dec 14 |
+| [Supermicro](https://www.hiringtempo.com/company/supermicro) | [Hardware Design Engineer](https://www.hiringtempo.com/company/supermicro/jobs/hardware-design-engineer-0227feae) | San Jose |  | Dec 14 |
+| [Supermicro](https://www.hiringtempo.com/company/supermicro) | [Software Engineer - Switch Design](https://www.hiringtempo.com/company/supermicro/jobs/software-engineer-switch-design-ccac7cc3) | San Jose |  | Dec 14 |
+| [Supermicro](https://www.hiringtempo.com/company/supermicro) | [Sr. Hardware Design Engineer](https://www.hiringtempo.com/company/supermicro/jobs/sr-hardware-design-engineer-5cc94433) | San Jose |  | Dec 14 |
+| [Supermicro](https://www.hiringtempo.com/company/supermicro) | [Staff Hardware Design Engineer](https://www.hiringtempo.com/company/supermicro/jobs/staff-hardware-design-engineer-097842ce) | San Jose |  | Dec 14 |
+| [Wabtec](https://www.hiringtempo.com/company/wabtec) | [Design Engineer](https://www.hiringtempo.com/company/wabtec/jobs/design-engineer-6b08aa37) | Oak Creek, WI |  | Dec 14 |
+| [Western Digital](https://www.hiringtempo.com/company/western-digital) | [Technician 4, Manufacturing Equipment Maintenance](https://www.hiringtempo.com/company/western-digital/jobs/technician-4-manufacturing-equipment-maintenance-97ddfd54) | San Jose |  | Dec 14 |
+| [Wisdom](https://www.hiringtempo.com/company/withwisdom) | [Principal Product Manager (Design)](https://www.hiringtempo.com/company/withwisdom/jobs/principal-product-manager-design-9ba91ff1) | Remote |  | Dec 14 |
+| [Zipline](https://www.hiringtempo.com/company/flyzipline) | [Site Acquisition Manager](https://www.hiringtempo.com/company/flyzipline/jobs/site-acquisition-manager-566d43d5) | 8 US cities |  | Dec 14 |
+
+---
+
+The data comes from [Hiring Tempo](https://www.hiringtempo.com), which reads each company's own careers page.
