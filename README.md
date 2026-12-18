@@ -1,12 +1,12 @@
 # New jobs today
 
-<!-- data: 2026-12-17 -->
+<!-- data: 2026-12-18 -->
 
-**2,189 new jobs** at 646 companies in the United States, posted yesterday or today. 352 are remote and 617 show their pay.
+**1,825 new jobs** at 610 companies in the United States, posted yesterday or today. 330 are remote and 619 show their pay.
 
-Last updated Thursday, Dec 17, 2026.
+Last updated Friday, Dec 18, 2026.
 
-Every job here comes straight from the company's own careers page. [Hiring Tempo](https://www.hiringtempo.com) reads the careers pages of 3,349 companies, so you will not find reposts from other job boards or jobs that closed weeks ago.
+Every job here comes straight from the company's own careers page. [Hiring Tempo](https://www.hiringtempo.com) reads the careers pages of 3,496 companies, so you will not find reposts from other job boards or jobs that closed weeks ago.
 
 This list is updated once a morning. The site checks the same pages every hour, so [the job board on Hiring Tempo](https://www.hiringtempo.com/jobs) shows new jobs sooner, and it has search, filters and email alerts.
 
@@ -14,314 +14,314 @@ Also here: [Who's hiring this week](WHOS-HIRING.md), the companies that posted t
 
 ## Jump to a team
 
-- [Engineering](#engineering) (418 new)
-- [Sales & GTM](#sales--gtm) (380 new)
-- [Operations](#operations) (117 new)
-- [Finance & Legal](#finance--legal) (112 new)
-- [Marketing](#marketing) (109 new)
+- [Engineering](#engineering) (384 new)
+- [Sales & GTM](#sales--gtm) (265 new)
+- [Operations](#operations) (103 new)
 - [Design](#design) (93 new)
-- [Customer Success & Support](#customer-success--support) (59 new)
-- [Product](#product) (40 new)
-- [People & Recruiting](#people--recruiting) (28 new)
-- [Data & Analytics](#data--analytics) (26 new)
-- [More jobs](#more-jobs) (807 new)
+- [Finance & Legal](#finance--legal) (75 new)
+- [Marketing](#marketing) (73 new)
+- [Customer Success & Support](#customer-success--support) (48 new)
+- [Product](#product) (34 new)
+- [Data & Analytics](#data--analytics) (29 new)
+- [People & Recruiting](#people--recruiting) (24 new)
+- [More jobs](#more-jobs) (697 new)
 
 ## Engineering
 
 | Company | Job | Where | Pay | Posted |
 | --- | --- | --- | --- | --- |
-| [Oracle](https://www.hiringtempo.com/company/oracle) | [Senior Director, Application Software Engineering](https://www.hiringtempo.com/company/oracle/jobs/senior-director-application-software-engineering-7feef0a0) | Nashville |  | Dec 16 |
+| [Oracle](https://www.hiringtempo.com/company/oracle) | [Senior Software Engineer, Core Infrastructure](https://www.hiringtempo.com/company/oracle/jobs/senior-software-engineer-core-infrastructure-e898f96c) | Nashville |  | Dec 17 |
 | [HP](https://www.hiringtempo.com/company/hp) | [Retail Software Engineer](https://www.hiringtempo.com/company/hp/jobs/retail-software-engineer-d3acc3c7) | Spring, TX |  | Dec 17 |
-| [AECOM](https://www.hiringtempo.com/company/aecom) | [Civil Engineer - Roadway/Highway](https://www.hiringtempo.com/company/aecom/jobs/civil-engineer-roadway-highway-a18492cb) | North Charleston, SC |  | Dec 16 |
-| [AECOM](https://www.hiringtempo.com/company/aecom) | [Entry-Level Civil Engineer](https://www.hiringtempo.com/company/aecom/jobs/entry-level-civil-engineer-5d6fc1bd) | Columbia, SC |  | Dec 16 |
-| [Intel](https://www.hiringtempo.com/company/intel) | [AI/LLM Engineering PhD Intern](https://www.hiringtempo.com/company/intel/jobs/ai-llm-engineering-phd-intern-443a0ddc) | US, Oregon, Hillsboro |  | Dec 17 |
-| [Intel](https://www.hiringtempo.com/company/intel) | [EDA Tools Hardware Engineer](https://www.hiringtempo.com/company/intel/jobs/eda-tools-hardware-engineer-eca68c80) | Santa Clara |  | Dec 17 |
-| [Hewlett Packard Enterprise](https://www.hiringtempo.com/company/hpe) | [Principal Engineering Program Manager](https://www.hiringtempo.com/company/hpe/jobs/principal-engineering-program-manager-5d1638c6) | Spring, TX |  | Dec 17 |
-| [Hewlett Packard Enterprise](https://www.hiringtempo.com/company/hpe) | [Senior Networking Systems Engineer - East New York](https://www.hiringtempo.com/company/hpe/jobs/senior-networking-systems-engineer-east-new-york-cecc790b) | NYC |  | Dec 17 |
-| [Salesforce](https://www.hiringtempo.com/company/salesforce) | [Principal Software Engineer - Edge Network](https://www.hiringtempo.com/company/salesforce/jobs/principal-software-engineer-edge-network-28f3c0e9) | SF |  | Dec 16 |
-| [Salesforce](https://www.hiringtempo.com/company/salesforce) | [Principal Solution Engineer](https://www.hiringtempo.com/company/salesforce/jobs/principal-solution-engineer-9beb7586) | NYC |  | Dec 16 |
-| [Turner & Townsend](https://www.hiringtempo.com/company/turner-townsend) | [Risk Engineer](https://www.hiringtempo.com/company/turner-townsend/jobs/risk-engineer-f89be86c) | Eunice, NM |  | Dec 16 |
-| [SpaceX](https://www.hiringtempo.com/company/spacex) | [Acoustics Engineer (Supercomputer)](https://www.hiringtempo.com/company/spacex/jobs/acoustics-engineer-supercomputer-f621c287) | Starbase, TX |  | Dec 16 |
-| [SpaceX](https://www.hiringtempo.com/company/spacex) | [Dynamics Engineer (Supercompute Power Generation)](https://www.hiringtempo.com/company/spacex/jobs/dynamics-engineer-supercompute-power-generation-a40ca9c6) | Starbase, TX |  | Dec 16 |
-| [DoorDash](https://www.hiringtempo.com/company/doordashusa) | [Corporate Infrastructure Engineer lll](https://www.hiringtempo.com/company/doordashusa/jobs/corporate-infrastructure-engineer-lll-80b58fc8) | 6 US cities |  | Dec 16 |
-| [Airbnb](https://www.hiringtempo.com/company/airbnb) | [Senior Integration Engineer](https://www.hiringtempo.com/company/airbnb/jobs/senior-integration-engineer-3eddd6b1) | SF | $106K to $125K | Dec 16 |
-| [Airbnb](https://www.hiringtempo.com/company/airbnb) | [Senior Software Engineer, Dev Tools](https://www.hiringtempo.com/company/airbnb/jobs/senior-software-engineer-dev-tools-4a2bfc75) | SF | $196K to $230K | Dec 16 |
-| [GE Vernova](https://www.hiringtempo.com/company/gevernova) | [Continuous Improvement Lean Engineer](https://www.hiringtempo.com/company/gevernova/jobs/continuous-improvement-lean-engineer-40507d72) | Pensacola |  | Dec 17 |
-| [GE Vernova](https://www.hiringtempo.com/company/gevernova) | [Development Engineering and Technical Director](https://www.hiringtempo.com/company/gevernova/jobs/development-engineering-and-technical-director-63d89830) | Stamford |  | Dec 17 |
-| [NVIDIA](https://www.hiringtempo.com/company/nvidia) | [Advanced Cooling Research Intern, Data Center Engineering - Summer 2027](https://www.hiringtempo.com/company/nvidia/jobs/advanced-cooling-research-intern-data-center-engineering-sum-8e83def4) | Santa Clara / Austin |  | Dec 17 |
-| [NVIDIA](https://www.hiringtempo.com/company/nvidia) | [Manager, Product Development Engineering - Qualification](https://www.hiringtempo.com/company/nvidia/jobs/manager-product-development-engineering-qualification-eb473aa8) | Santa Clara |  | Dec 17 |
+| [AECOM](https://www.hiringtempo.com/company/aecom) | [Electrical Engineer - Instrumentation & Controls](https://www.hiringtempo.com/company/aecom/jobs/electrical-engineer-instrumentation-controls-bad3accd) | Akron, OH |  | Dec 17 |
+| [AECOM](https://www.hiringtempo.com/company/aecom) | [Engineering Intern](https://www.hiringtempo.com/company/aecom/jobs/engineering-intern-18759fa5) | NYC |  | Dec 17 |
+| [Intel](https://www.hiringtempo.com/company/intel) | [AI Solutions Engineer](https://www.hiringtempo.com/company/intel/jobs/ai-solutions-engineer-7b36f1ae) | Santa Clara |  | Dec 18 |
+| [Intel](https://www.hiringtempo.com/company/intel) | [Co-Packaged Optics (CPO) Quality and Reliability Engineer](https://www.hiringtempo.com/company/intel/jobs/co-packaged-optics-cpo-quality-and-reliability-engineer-818c863b) | Phoenix |  | Dec 18 |
+| [Hewlett Packard Enterprise](https://www.hiringtempo.com/company/hpe) | [HPC & AI Performance Engineer](https://www.hiringtempo.com/company/hpe/jobs/hpc-ai-performance-engineer-9eabef1d) | Seattle / Houston |  | Dec 18 |
+| [Hewlett Packard Enterprise](https://www.hiringtempo.com/company/hpe) | [Network Software Test Engineer III](https://www.hiringtempo.com/company/hpe/jobs/network-software-test-engineer-iii-566d419e) | Roseville, CA |  | Dec 18 |
+| [Salesforce](https://www.hiringtempo.com/company/salesforce) | [Lead Solution Engineer, ECS, Public Sector](https://www.hiringtempo.com/company/salesforce/jobs/lead-solution-engineer-ecs-public-sector-b05798a8) | Virginia - Mclean |  | Dec 17 |
+| [Salesforce](https://www.hiringtempo.com/company/salesforce) | [Principal Solution Engineer](https://www.hiringtempo.com/company/salesforce/jobs/principal-solution-engineer-cc65edbc) | NYC |  | Dec 17 |
+| [SpaceX](https://www.hiringtempo.com/company/spacex) | [Electrical Engineer, Infrastructure (Palo Alto)](https://www.hiringtempo.com/company/spacex/jobs/electrical-engineer-infrastructure-palo-alto-5e8802fa) | Palo Alto | $130K to $185K | Dec 17 |
+| [SpaceX](https://www.hiringtempo.com/company/spacex) | [Manufacturing Engineering Specialist, V5 Assembly (Starlink)](https://www.hiringtempo.com/company/spacex/jobs/manufacturing-engineering-specialist-v5-assembly-starlink-a126820d) | Bastrop, TX |  | Dec 17 |
+| [Airbnb](https://www.hiringtempo.com/company/airbnb) | [Senior Fullstack Software Engineer](https://www.hiringtempo.com/company/airbnb/jobs/senior-fullstack-software-engineer-4cff7cb8) | SF | $196K to $230K | Dec 17 |
+| [GE Vernova](https://www.hiringtempo.com/company/gevernova) | [Controls Engineer](https://www.hiringtempo.com/company/gevernova/jobs/controls-engineer-39bcd1d4) | Greenville |  | Dec 18 |
+| [GE Vernova](https://www.hiringtempo.com/company/gevernova) | [GE Vernova - Schenectady Manufacturing Engineering Summer/Fall Co-Op (6-12 months)](https://www.hiringtempo.com/company/gevernova/jobs/ge-vernova-schenectady-manufacturing-engineering-summer-fall-628389e3) | Schenectady |  | Dec 18 |
+| [NVIDIA](https://www.hiringtempo.com/company/nvidia) | [Developer Technology Engineer, AI - New College Grad 2026](https://www.hiringtempo.com/company/nvidia/jobs/developer-technology-engineer-ai-new-college-grad-2026-5f7d6c7c) | Santa Clara / Austin |  | Dec 18 |
+| [NVIDIA](https://www.hiringtempo.com/company/nvidia) | [DSX Delivery Energy Engineer](https://www.hiringtempo.com/company/nvidia/jobs/dsx-delivery-energy-engineer-bb1fc957) | Santa Clara |  | Dec 18 |
+| [GE HealthCare](https://www.hiringtempo.com/company/gehealthcare) | [Field Service Engineer 1](https://www.hiringtempo.com/company/gehealthcare/jobs/field-service-engineer-1-caa47bfa) | Remote |  | Dec 17 |
+| [GE HealthCare](https://www.hiringtempo.com/company/gehealthcare) | [Field Service Engineer Apprentice](https://www.hiringtempo.com/company/gehealthcare/jobs/field-service-engineer-apprentice-4c2b7fee) | Remote |  | Dec 17 |
+| [Applied Materials](https://www.hiringtempo.com/company/appliedmaterials) | [CD-SEM Metrology Engineer III (Weekend Shift)](https://www.hiringtempo.com/company/appliedmaterials/jobs/cd-sem-metrology-engineer-iii-weekend-shift-de1488e0) | Gloucester, MA |  | Dec 18 |
 
-[See all 418 new jobs in Engineering](jobs/engineering.md)
+[See all 384 new jobs in Engineering](jobs/engineering.md)
 
 ## Sales & GTM
 
 | Company | Job | Where | Pay | Posted |
 | --- | --- | --- | --- | --- |
-| [Intel](https://www.hiringtempo.com/company/intel) | [Business Development Manager - Intel Foundry Business Group](https://www.hiringtempo.com/company/intel/jobs/business-development-manager-intel-foundry-business-group-59be55ba) | Santa Clara |  | Dec 16 |
-| [Hewlett Packard Enterprise](https://www.hiringtempo.com/company/hpe) | [Commercial Account Manager IV, Networking](https://www.hiringtempo.com/company/hpe/jobs/commercial-account-manager-iv-networking-17a448ae) | All, NC |  | Dec 17 |
-| [Hewlett Packard Enterprise](https://www.hiringtempo.com/company/hpe) | [Commercial Account Manager V, Networking](https://www.hiringtempo.com/company/hpe/jobs/commercial-account-manager-v-networking-56193ea6) | All, WI |  | Dec 17 |
-| [Salesforce](https://www.hiringtempo.com/company/salesforce) | [Cloud Account Executive 7 (NE) AMER](https://www.hiringtempo.com/company/salesforce/jobs/cloud-account-executive-7-ne-amer-38a9ab40) | Chicago |  | Dec 16 |
-| [Salesforce](https://www.hiringtempo.com/company/salesforce) | [Named Account Executive - State Government](https://www.hiringtempo.com/company/salesforce/jobs/named-account-executive-state-government-495b7786) | Mississippi - Remote |  | Dec 16 |
-| [SpaceX](https://www.hiringtempo.com/company/spacex) | [Supervisor, Field Sales (Starlink) - East](https://www.hiringtempo.com/company/spacex/jobs/supervisor-field-sales-starlink-east-b1bf2724) | Chesapeake, VA |  | Dec 17 |
-| [SpaceX](https://www.hiringtempo.com/company/spacex) | [Supervisor, Field Sales (Starlink) - Central](https://www.hiringtempo.com/company/spacex/jobs/supervisor-field-sales-starlink-central-b54a88e1) | Elk River, MN |  | Dec 16 |
-| [DoorDash](https://www.hiringtempo.com/company/doordashusa) | [Account Manager, CPG](https://www.hiringtempo.com/company/doordashusa/jobs/account-manager-cpg-d0c1924d) | 5 US cities |  | Dec 16 |
-| [DoorDash](https://www.hiringtempo.com/company/doordashusa) | [Account Manager, Retail - Enterprise Ad Sales](https://www.hiringtempo.com/company/doordashusa/jobs/account-manager-retail-enterprise-ad-sales-8cbd8503) | 4 US cities |  | Dec 16 |
-| [GE Vernova](https://www.hiringtempo.com/company/gevernova) | [Account Manager- Services & Engineering](https://www.hiringtempo.com/company/gevernova/jobs/account-manager-services-engineering-edc3cc9c) | Houston |  | Dec 16 |
-| [GE Vernova](https://www.hiringtempo.com/company/gevernova) | [Sr Sales Manager - Proposals](https://www.hiringtempo.com/company/gevernova/jobs/sr-sales-manager-proposals-3436e360) | Longmont |  | Dec 16 |
-| [PepsiCo](https://www.hiringtempo.com/company/pepsico) | [Delivery District Leader](https://www.hiringtempo.com/company/pepsico/jobs/delivery-district-leader-8db55b27) | Smyrna, TN |  | Dec 16 |
-| [PepsiCo](https://www.hiringtempo.com/company/pepsico) | [Delivery Driver - Beverages](https://www.hiringtempo.com/company/pepsico/jobs/delivery-driver-beverages-70e568f3) | Melbourne, FL |  | Dec 16 |
+| [HP](https://www.hiringtempo.com/company/hp) | [Inside Sales Rep (ISR)](https://www.hiringtempo.com/company/hp/jobs/inside-sales-rep-isr-778830ee) | Rio Rancho, NM |  | Dec 18 |
+| [HP](https://www.hiringtempo.com/company/hp) | [Account Executive](https://www.hiringtempo.com/company/hp/jobs/account-executive-cd94830b) | All Cities, IL |  | Dec 17 |
+| [Hewlett Packard Enterprise](https://www.hiringtempo.com/company/hpe) | [Data Protection Sales Specialist](https://www.hiringtempo.com/company/hpe/jobs/data-protection-sales-specialist-90e39294) | All, WA |  | Dec 18 |
+| [Hewlett Packard Enterprise](https://www.hiringtempo.com/company/hpe) | [HPE Networking - Strategic Account Manager - U.S. Navy & Marine Corps](https://www.hiringtempo.com/company/hpe/jobs/hpe-networking-strategic-account-manager-u-s-navy-marine-cor-ffb17532) | DC |  | Dec 18 |
+| [Salesforce](https://www.hiringtempo.com/company/salesforce) | [Business Development Representative - Data Foundation (New York)](https://www.hiringtempo.com/company/salesforce/jobs/business-development-representative-data-foundation-new-york-71046909) | NYC |  | Dec 17 |
+| [Salesforce](https://www.hiringtempo.com/company/salesforce) | [Enterprise & Mid-Market Account Executive - Agentic Analytics](https://www.hiringtempo.com/company/salesforce/jobs/enterprise-mid-market-account-executive-agentic-analytics-f68cf949) | Switzerland - Lausanne |  | Dec 17 |
+| [SpaceX](https://www.hiringtempo.com/company/spacex) | [Sr. Technical Account Manager (Supercompute)](https://www.hiringtempo.com/company/spacex/jobs/sr-technical-account-manager-supercompute-e62534cc) | Palo Alto |  | Dec 18 |
+| [SpaceX](https://www.hiringtempo.com/company/spacex) | [Supervisor, Field Sales (Starlink) - East](https://www.hiringtempo.com/company/spacex/jobs/supervisor-field-sales-starlink-east-b5173337) | Manchester Township, NJ |  | Dec 17 |
+| [DoorDash](https://www.hiringtempo.com/company/doordashusa) | [Account Executive Ad Sales, New Verticals](https://www.hiringtempo.com/company/doordashusa/jobs/account-executive-ad-sales-new-verticals-4c039b88) | 5 US cities |  | Dec 17 |
+| [DoorDash](https://www.hiringtempo.com/company/doordashusa) | [Account Executive Enterprise - Ad Sales](https://www.hiringtempo.com/company/doordashusa/jobs/account-executive-enterprise-ad-sales-6c687a56) | 4 US cities |  | Dec 17 |
+| [GE Vernova](https://www.hiringtempo.com/company/gevernova) | [Senior Sales Manager](https://www.hiringtempo.com/company/gevernova/jobs/senior-sales-manager-b4e2c590) | Remote |  | Dec 18 |
+| [GE Vernova](https://www.hiringtempo.com/company/gevernova) | [Senior Sales Manager - Key Account Chicago](https://www.hiringtempo.com/company/gevernova/jobs/senior-sales-manager-key-account-chicago-ebe7beba) | Chicago |  | Dec 18 |
 | [NVIDIA](https://www.hiringtempo.com/company/nvidia) | [Account Manager, Healthcare - MedTech](https://www.hiringtempo.com/company/nvidia/jobs/account-manager-healthcare-medtech-853ce131) | US, NC, Durham |  | Dec 17 |
-| [NVIDIA](https://www.hiringtempo.com/company/nvidia) | [Infrastructure Software - Enterprise Business Development Lead](https://www.hiringtempo.com/company/nvidia/jobs/infrastructure-software-enterprise-business-development-lead-38144fe4) | Santa Clara |  | Dec 16 |
-| [AbbVie](https://www.hiringtempo.com/company/abbvie) | [Business Development Manager](https://www.hiringtempo.com/company/abbvie/jobs/business-development-manager-46798635) | Remote |  | Dec 16 |
-| [AbbVie](https://www.hiringtempo.com/company/abbvie) | [Business Development Manager, Facial](https://www.hiringtempo.com/company/abbvie/jobs/business-development-manager-facial-947174eb) | Remote |  | Dec 16 |
-| [Mastercard](https://www.hiringtempo.com/company/mastercard) | [Sales Engineer](https://www.hiringtempo.com/company/mastercard/jobs/sales-engineer-7f95b34a) | Austin |  | Dec 16 |
-| [Mastercard](https://www.hiringtempo.com/company/mastercard) | [Sales Manager, Data & AI Sales, Ecommerce](https://www.hiringtempo.com/company/mastercard/jobs/sales-manager-data-ai-sales-ecommerce-539d7bb3) | 3 US cities |  | Dec 16 |
-| [Adobe](https://www.hiringtempo.com/company/adobe) | [Account Director, Enterprise Sales - HLS](https://www.hiringtempo.com/company/adobe/jobs/account-director-enterprise-sales-hls-00524049) | Remote Florida |  | Dec 16 |
+| [AbbVie](https://www.hiringtempo.com/company/abbvie) | [Area Sales Director (West), Allergan Aesthetics, Plastic Regenerative Medicine](https://www.hiringtempo.com/company/abbvie/jobs/area-sales-director-west-allergan-aesthetics-plastic-regener-a741b82b) | Remote |  | Dec 17 |
+| [AbbVie](https://www.hiringtempo.com/company/abbvie) | [Clinical Account Executive, Multiple Myeloma - Charlotte, NC](https://www.hiringtempo.com/company/abbvie/jobs/clinical-account-executive-multiple-myeloma-charlotte-nc-84bef744) | Remote |  | Dec 17 |
+| [Mastercard](https://www.hiringtempo.com/company/mastercard) | [Director, Business Development (International Institutions)](https://www.hiringtempo.com/company/mastercard/jobs/director-business-development-international-institutions-5744bcb1) | Arlington, VA |  | Dec 18 |
+| [Mastercard](https://www.hiringtempo.com/company/mastercard) | [Director, Regional Product Management - Sponsorships Sales Enablement](https://www.hiringtempo.com/company/mastercard/jobs/director-regional-product-management-sponsorships-sales-enab-68016064) | NYC |  | Dec 18 |
+| [Workday](https://www.hiringtempo.com/company/workday) | [Medium Enterprise, Customer Base, Account Executive, Tech & Media](https://www.hiringtempo.com/company/workday/jobs/medium-enterprise-customer-base-account-executive-tech-media-1ff3dfb5) | NYC / Boston |  | Dec 18 |
+| [Workday](https://www.hiringtempo.com/company/workday) | [Principal, Partner Account Manager](https://www.hiringtempo.com/company/workday/jobs/principal-partner-account-manager-90f9d45c) | Chicago / Portland |  | Dec 17 |
+| [EMD Group](https://www.hiringtempo.com/company/emdgroup) | [Innovation Strategy Execution Lead](https://www.hiringtempo.com/company/emdgroup/jobs/innovation-strategy-execution-lead-c73e8536) | Burlington, MA |  | Dec 17 |
 
-[See all 380 new jobs in Sales & GTM](jobs/sales-gtm.md)
+[See all 265 new jobs in Sales & GTM](jobs/sales-gtm.md)
 
 ## Operations
 
 | Company | Job | Where | Pay | Posted |
 | --- | --- | --- | --- | --- |
-| [Oracle](https://www.hiringtempo.com/company/oracle) | [Facilities Operations Technician II - MEP (OP2) Shackelford, TX](https://www.hiringtempo.com/company/oracle/jobs/facilities-operations-technician-ii-mep-op2-shackelford-tx-e58fe7ff) | TX |  | Dec 16 |
-| [Oracle](https://www.hiringtempo.com/company/oracle) | [Facilities Operations Technician III - MEP (OP3) Shackelford, TX](https://www.hiringtempo.com/company/oracle/jobs/facilities-operations-technician-iii-mep-op3-shackelford-tx-95bf3a7f) | TX |  | Dec 16 |
+| [HP](https://www.hiringtempo.com/company/hp) | [Principal, R&D Business Planning & Operations](https://www.hiringtempo.com/company/hp/jobs/principal-r-d-business-planning-operations-6d48d0bd) | Spring, TX |  | Dec 18 |
 | [Hewlett Packard Enterprise](https://www.hiringtempo.com/company/hpe) | [Supply Chain Order Manager Intern](https://www.hiringtempo.com/company/hpe/jobs/supply-chain-order-manager-intern-be2ffa79) | Chippewa Falls, WI |  | Dec 17 |
-| [SpaceX](https://www.hiringtempo.com/company/spacex) | [IT Operations Technician (OT)](https://www.hiringtempo.com/company/spacex/jobs/it-operations-technician-ot-0cdd52eb) | Memphis, TN |  | Dec 16 |
-| [Airbnb](https://www.hiringtempo.com/company/airbnb) | [Business Operations and Growth Lead](https://www.hiringtempo.com/company/airbnb/jobs/business-operations-and-growth-lead-d84aa81f) | United States | $168K to $203K | Dec 16 |
-| [GE Vernova](https://www.hiringtempo.com/company/gevernova) | [Enterprise Account Operations Engineering & Fleet Performance Leader](https://www.hiringtempo.com/company/gevernova/jobs/enterprise-account-operations-engineering-fleet-performance-6d7d466b) | Schenectady |  | Dec 16 |
-| [GE Vernova](https://www.hiringtempo.com/company/gevernova) | [Manufacturing Production Supervisor / Operations Leader (3rd Shift)](https://www.hiringtempo.com/company/gevernova/jobs/manufacturing-production-supervisor-operations-leader-3rd-sh-f77ec10c) | Schenectady |  | Dec 16 |
-| [PepsiCo](https://www.hiringtempo.com/company/pepsico) | [Maintenance Planner](https://www.hiringtempo.com/company/pepsico/jobs/maintenance-planner-ea9358af) | Indianapolis, IN |  | Dec 16 |
-| [PepsiCo](https://www.hiringtempo.com/company/pepsico) | [Material Handler - 2nd shift Shipping/Receiving](https://www.hiringtempo.com/company/pepsico/jobs/material-handler-2nd-shift-shipping-receiving-b0d0cee5) | Pennsauken, NJ |  | Dec 16 |
-| [NVIDIA](https://www.hiringtempo.com/company/nvidia) | [Product Data Operations Engineering Systems Analyst](https://www.hiringtempo.com/company/nvidia/jobs/product-data-operations-engineering-systems-analyst-a1ab570d) | Santa Clara |  | Dec 16 |
-| [NVIDIA](https://www.hiringtempo.com/company/nvidia) | [Senior Financial Analyst, Operations and Manufacturing](https://www.hiringtempo.com/company/nvidia/jobs/senior-financial-analyst-operations-and-manufacturing-271af9e7) | Santa Clara |  | Dec 16 |
-| [Carvana](https://www.hiringtempo.com/company/carvana) | [Operations Manager - Trenton](https://www.hiringtempo.com/company/carvana/jobs/operations-manager-trenton-4753f4b8) | Trenton, OH |  | Dec 16 |
-| [Lam Research](https://www.hiringtempo.com/company/lamresearch) | [Technical Program Manager 3](https://www.hiringtempo.com/company/lamresearch/jobs/technical-program-manager-3-8e052ad7) | Fremont, CA |  | Dec 16 |
-| [Analog Devices](https://www.hiringtempo.com/company/analogdevices) | [Principal Analyst, Supply Chain Planning](https://www.hiringtempo.com/company/analogdevices/jobs/principal-analyst-supply-chain-planning-d960225a) | US, OR, Beaverton |  | Dec 16 |
-| [Rivian](https://www.hiringtempo.com/company/rivian) | [Lead Global Supply Manager - Construction](https://www.hiringtempo.com/company/rivian/jobs/lead-global-supply-manager-construction-9ff72d16) | Atlanta |  | Dec 16 |
-| [Rivian](https://www.hiringtempo.com/company/rivian) | [Rail Group Leader](https://www.hiringtempo.com/company/rivian/jobs/rail-group-leader-c20e030f) | Normal, IL |  | Dec 16 |
-| [Aon](https://www.hiringtempo.com/company/aon) | [Operations Analyst, Commercial Risk Claims](https://www.hiringtempo.com/company/aon/jobs/operations-analyst-commercial-risk-claims-2978e120) | Chicago |  | Dec 16 |
-| [Goldman Sachs](https://www.hiringtempo.com/company/goldmansachs) | [Asset Management Operations-Salt Lake City-Associate-Trade Management](https://www.hiringtempo.com/company/goldmansachs/jobs/asset-management-operations-salt-lake-city-associate-trade-m-00db7693) | Salt Lake City |  | Dec 16 |
-| [Goldman Sachs](https://www.hiringtempo.com/company/goldmansachs) | [Wealth Management Operations-Salt Lake City-Associate-Trade Management & Settlement Operations](https://www.hiringtempo.com/company/goldmansachs/jobs/wealth-management-operations-salt-lake-city-associate-trade-204800c0) | Salt Lake City |  | Dec 16 |
-| [Intuitive](https://www.hiringtempo.com/company/intuitive) | [Service Operations Technician 2](https://www.hiringtempo.com/company/intuitive/jobs/service-operations-technician-2-c89ca24b) | Peachtree Corners, GA |  | Dec 17 |
+| [SpaceX](https://www.hiringtempo.com/company/spacex) | [Integration Technician (Dragon Operations) - Multiple Shifts](https://www.hiringtempo.com/company/spacex/jobs/integration-technician-dragon-operations-multiple-shifts-99b01db9) | Cape Canaveral, FL |  | Dec 17 |
+| [SpaceX](https://www.hiringtempo.com/company/spacex) | [Operations Engineer, Facilities (Starlink)](https://www.hiringtempo.com/company/spacex/jobs/operations-engineer-facilities-starlink-ce96af76) | Bastrop, TX |  | Dec 17 |
+| [DoorDash](https://www.hiringtempo.com/company/doordashusa) | [Associate Manager, DashPass Strategy & Operations](https://www.hiringtempo.com/company/doordashusa/jobs/associate-manager-dashpass-strategy-operations-735ac2ce) | 8 US cities |  | Dec 17 |
+| [DoorDash](https://www.hiringtempo.com/company/doordashusa) | [Associate Manager, Integrations Strategy & Operations](https://www.hiringtempo.com/company/doordashusa/jobs/associate-manager-integrations-strategy-operations-618aecc4) | 4 US cities |  | Dec 17 |
+| [Airbnb](https://www.hiringtempo.com/company/airbnb) | [Programs and Business Operations Lead, Partnerships](https://www.hiringtempo.com/company/airbnb/jobs/programs-and-business-operations-lead-partnerships-61ff8c74) | SF | $168K to $203K | Dec 17 |
+| [GE Vernova](https://www.hiringtempo.com/company/gevernova) | [Lead ITO Logistics Specialist - Americas](https://www.hiringtempo.com/company/gevernova/jobs/lead-ito-logistics-specialist-americas-5ebf3cc0) | Schenectady |  | Dec 18 |
+| [Applied Materials](https://www.hiringtempo.com/company/appliedmaterials) | [Customer Business Operations Specialist](https://www.hiringtempo.com/company/appliedmaterials/jobs/customer-business-operations-specialist-ff9b5d7a) | Austin |  | Dec 18 |
+| [AbbVie](https://www.hiringtempo.com/company/abbvie) | [Sr. Campaign Operations Specialist](https://www.hiringtempo.com/company/abbvie/jobs/sr-campaign-operations-specialist-a7e3c79a) | Mettawa, IL |  | Dec 17 |
+| [Carvana](https://www.hiringtempo.com/company/carvana) | [Logistics Associate](https://www.hiringtempo.com/company/carvana/jobs/logistics-associate-92ef5df9) | Rio Linda, CA | $19 to $21 an hour | Dec 17 |
+| [Carvana](https://www.hiringtempo.com/company/carvana) | [Team Lead, Market Operations - Baltimore, MD - Holabird](https://www.hiringtempo.com/company/carvana/jobs/team-lead-market-operations-baltimore-md-holabird-cc6184fd) | Baltimore, MD |  | Dec 17 |
+| [KLA](https://www.hiringtempo.com/company/kla) | [Regional Logistics Manager - North America](https://www.hiringtempo.com/company/kla/jobs/regional-logistics-manager-north-america-ab25adb8) | Malta, NY |  | Dec 18 |
+| [Workday](https://www.hiringtempo.com/company/workday) | [Partner Business Operations](https://www.hiringtempo.com/company/workday/jobs/partner-business-operations-1e3b993c) | Atlanta |  | Dec 18 |
+| [Bertelsmann](https://www.hiringtempo.com/company/bertelsmann) | [Warehouse Operations Supervisor - 3rd shift](https://www.hiringtempo.com/company/bertelsmann/jobs/warehouse-operations-supervisor-3rd-shift-c977fb19) | West Jordan, Utah (UT) |  | Dec 17 |
+| [Sony](https://www.hiringtempo.com/company/sony) | [Senior Payments Operations Analyst](https://www.hiringtempo.com/company/sony/jobs/senior-payments-operations-analyst-466d805d) | San Diego |  | Dec 18 |
+| [GlobalFoundries](https://www.hiringtempo.com/company/globalfoundries) | [Principle Engineer Manufacturing Operations (Days)](https://www.hiringtempo.com/company/globalfoundries/jobs/principle-engineer-manufacturing-operations-days-7b6e180f) | USA - New York - Malta |  | Dec 18 |
+| [OpenAI](https://www.hiringtempo.com/company/openai) | [Forward Deployment Strategy & Operations](https://www.hiringtempo.com/company/openai/jobs/forward-deployment-strategy-operations-e60b8dd8) | SF | $239K to $265K | Dec 17 |
+| [OpenAI](https://www.hiringtempo.com/company/openai) | [Global Safety Investigations Specialist](https://www.hiringtempo.com/company/openai/jobs/global-safety-investigations-specialist-eaf3472c) | SF | $189K to $210K | Dec 17 |
+| [Goldman Sachs](https://www.hiringtempo.com/company/goldmansachs) | [2027, Americas, Returnship Program, Dallas, Operations, Seasonal Intern](https://www.hiringtempo.com/company/goldmansachs/jobs/2027-americas-returnship-program-dallas-operations-seasonal-2ee9f30c) | Dallas |  | Dec 18 |
 
-[See all 117 new jobs in Operations](jobs/operations.md)
-
-## Finance & Legal
-
-| Company | Job | Where | Pay | Posted |
-| --- | --- | --- | --- | --- |
-| [Intel](https://www.hiringtempo.com/company/intel) | [APTM Finance Analyst](https://www.hiringtempo.com/company/intel/jobs/aptm-finance-analyst-ef82e585) | Phoenix |  | Dec 16 |
-| [Hewlett Packard Enterprise](https://www.hiringtempo.com/company/hpe) | [Technical Accounting Senior Analyst](https://www.hiringtempo.com/company/hpe/jobs/technical-accounting-senior-analyst-a108a953) | Spring, TX |  | Dec 17 |
-| [SpaceX](https://www.hiringtempo.com/company/spacex) | [Accountant, Revenue](https://www.hiringtempo.com/company/spacex/jobs/accountant-revenue-cad9844a) | Hawthorne, CA | $95K to $140K | Dec 16 |
-| [GE Vernova](https://www.hiringtempo.com/company/gevernova) | [Finance Intern - Cost & Operations Accounting](https://www.hiringtempo.com/company/gevernova/jobs/finance-intern-cost-operations-accounting-f1cf7436) | Schenectady |  | Dec 17 |
-| [GE Vernova](https://www.hiringtempo.com/company/gevernova) | [GE Vernova Finance Intern - Summer 2027](https://www.hiringtempo.com/company/gevernova/jobs/ge-vernova-finance-intern-summer-2027-fcf83566) | Wilmington NC USA |  | Dec 16 |
-| [NVIDIA](https://www.hiringtempo.com/company/nvidia) | [Associate General Counsel, Global Trade](https://www.hiringtempo.com/company/nvidia/jobs/associate-general-counsel-global-trade-4e2f1399) | Santa Clara |  | Dec 16 |
-| [NVIDIA](https://www.hiringtempo.com/company/nvidia) | [Director, Internal Audit - Financial Controls and SOX Compliance](https://www.hiringtempo.com/company/nvidia/jobs/director-internal-audit-financial-controls-and-sox-complianc-3dbe1f8e) | Santa Clara |  | Dec 16 |
-| [GE HealthCare](https://www.hiringtempo.com/company/gehealthcare) | [Head of Compliance, Pharmaceutical Diagnostics](https://www.hiringtempo.com/company/gehealthcare/jobs/head-of-compliance-pharmaceutical-diagnostics-d4b58756) | Chicago |  | Dec 17 |
-| [Applied Materials](https://www.hiringtempo.com/company/appliedmaterials) | [Operations Finance Analyst](https://www.hiringtempo.com/company/appliedmaterials/jobs/operations-finance-analyst-07eec8d3) | Gloucester, MA |  | Dec 17 |
-| [Mastercard](https://www.hiringtempo.com/company/mastercard) | [Director, Accounting](https://www.hiringtempo.com/company/mastercard/jobs/director-accounting-03351347) | O'Fallon, MO |  | Dec 16 |
-| [AMD](https://www.hiringtempo.com/company/amd) | [Sr. Manager Finance](https://www.hiringtempo.com/company/amd/jobs/sr-manager-finance-a7230846) | San Jose |  | Dec 16 |
-| [Workday](https://www.hiringtempo.com/company/workday) | [Principal Payroll & Benefits Accountant](https://www.hiringtempo.com/company/workday/jobs/principal-payroll-benefits-accountant-fa4e565d) | Remote |  | Dec 17 |
-| [Workday](https://www.hiringtempo.com/company/workday) | [Revenue Accounting Director](https://www.hiringtempo.com/company/workday/jobs/revenue-accounting-director-5c22449e) | Salt Lake City |  | Dec 17 |
-| [Rivian](https://www.hiringtempo.com/company/rivian) | [Manager, FP&A & Financial Systems](https://www.hiringtempo.com/company/rivian/jobs/manager-fp-a-financial-systems-1b9bb105) | Palo Alto |  | Dec 16 |
-| [Aon](https://www.hiringtempo.com/company/aon) | [2027 NFP Finance Intern (Hybrid)](https://www.hiringtempo.com/company/aon/jobs/2027-nfp-finance-intern-hybrid-38396ceb) | Bethesda, MD |  | Dec 16 |
-| [EchoStar](https://www.hiringtempo.com/company/echostar) | [Information Security Compliance Specialist](https://www.hiringtempo.com/company/echostar/jobs/information-security-compliance-specialist-35250605) | Englewood, CO |  | Dec 16 |
-| [Anthropic](https://www.hiringtempo.com/company/anthropic) | [Corporate Counsel, Global Entity Management](https://www.hiringtempo.com/company/anthropic/jobs/corporate-counsel-global-entity-management-d3fb8c87) | NYC / SF | $335K to $400K | Dec 16 |
-| [Anthropic](https://www.hiringtempo.com/company/anthropic) | [Corporate Finance & Strategy, Applied Research](https://www.hiringtempo.com/company/anthropic/jobs/corporate-finance-strategy-applied-research-8c824738) | SF | $245K to $325K | Dec 16 |
-| [Wabtec](https://www.hiringtempo.com/company/wabtec) | [Manager Financial Accounting, Corporate Finance - Wabtec](https://www.hiringtempo.com/company/wabtec/jobs/manager-financial-accounting-corporate-finance-wabtec-93758b6f) | Pittsburgh, PA |  | Dec 16 |
-| [Quanta Services](https://www.hiringtempo.com/company/quantaservices) | [Assistant Controller](https://www.hiringtempo.com/company/quantaservices/jobs/assistant-controller-1021e755) | Springville, UT |  | Dec 16 |
-
-[See all 112 new jobs in Finance & Legal](jobs/finance-legal.md)
-
-## Marketing
-
-| Company | Job | Where | Pay | Posted |
-| --- | --- | --- | --- | --- |
-| [Turner & Townsend](https://www.hiringtempo.com/company/turner-townsend) | [Project Manager - Communications](https://www.hiringtempo.com/company/turner-townsend/jobs/project-manager-communications-3e3af9eb) | Sacramento, CA |  | Dec 16 |
-| [SpaceX](https://www.hiringtempo.com/company/spacex) | [Full Stack Analyst, Marketing](https://www.hiringtempo.com/company/spacex/jobs/full-stack-analyst-marketing-897db590) | Bellevue, WA | $180K to $250K | Dec 16 |
-| [SpaceX](https://www.hiringtempo.com/company/spacex) | [Marketing Systems Engineer](https://www.hiringtempo.com/company/spacex/jobs/marketing-systems-engineer-b2de428f) | Bellevue, WA | $180K to $250K | Dec 16 |
-| [GE Vernova](https://www.hiringtempo.com/company/gevernova) | [Social Media Manager, Global Brand](https://www.hiringtempo.com/company/gevernova/jobs/social-media-manager-global-brand-72e6f53b) | NYC / Boston |  | Dec 17 |
-| [NVIDIA](https://www.hiringtempo.com/company/nvidia) | [Technical Marketing Engineering Intern, OpenShell for Robotics on Jetson - Summer 2027](https://www.hiringtempo.com/company/nvidia/jobs/technical-marketing-engineering-intern-openshell-for-robotic-5c0e838e) | Santa Clara |  | Dec 17 |
-| [NVIDIA](https://www.hiringtempo.com/company/nvidia) | [Global Communications Intern- Summer 2027](https://www.hiringtempo.com/company/nvidia/jobs/global-communications-intern-summer-2027-af42ed62) | Santa Clara |  | Dec 16 |
-| [Applied Materials](https://www.hiringtempo.com/company/appliedmaterials) | [Marketing Analyst, New College Grad- Master's (Santa Clara, CA)](https://www.hiringtempo.com/company/appliedmaterials/jobs/marketing-analyst-new-college-grad-master-s-santa-clara-ca-24f053fb) | Santa Clara |  | Dec 17 |
-| [Applied Materials](https://www.hiringtempo.com/company/appliedmaterials) | [NSO Product Marketing](https://www.hiringtempo.com/company/appliedmaterials/jobs/nso-product-marketing-8b6deedb) | Santa Clara |  | Dec 17 |
-| [Rivian](https://www.hiringtempo.com/company/rivian) | [Manager, Marketing Technology](https://www.hiringtempo.com/company/rivian/jobs/manager-marketing-technology-d8cf4f07) | El Segundo, CA |  | Dec 16 |
-| [EchoStar](https://www.hiringtempo.com/company/echostar) | [Jr Bilingual Copywriter - Spanish](https://www.hiringtempo.com/company/echostar/jobs/jr-bilingual-copywriter-spanish-d206253d) | Littleton, CO |  | Dec 16 |
-| [EchoStar](https://www.hiringtempo.com/company/echostar) | [Junior Content Producer](https://www.hiringtempo.com/company/echostar/jobs/junior-content-producer-a5c6c369) | Littleton, CO |  | Dec 16 |
-| [Keysight](https://www.hiringtempo.com/company/keysight) | [Industry GTM Marketing Manager](https://www.hiringtempo.com/company/keysight/jobs/industry-gtm-marketing-manager-666482d1) | Santa Rosa, CA |  | Dec 16 |
-| [NBCUniversal](https://www.hiringtempo.com/company/nbcuniversal) | [VP, B2B Marketing](https://www.hiringtempo.com/company/nbcuniversal/jobs/vp-b2b-marketing-67096600) | NYC |  | Dec 16 |
-| [Zillow](https://www.hiringtempo.com/company/zillow) | [Market Manager, Listing Marketing Adoption](https://www.hiringtempo.com/company/zillow/jobs/market-manager-listing-marketing-adoption-09fa4002) | Remote |  | Dec 17 |
-| [NielsenIQ](https://www.hiringtempo.com/company/nielseniq) | [Associate Manager, Partner and Event Marketing](https://www.hiringtempo.com/company/nielseniq/jobs/associate-manager-partner-and-event-marketing-6e422c5f) | Remote |  | Dec 16 |
-| [Verkada](https://www.hiringtempo.com/company/verkada) | [Regional Field Marketing Manager, Central](https://www.hiringtempo.com/company/verkada/jobs/regional-field-marketing-manager-central-eb5e3134) | Chicago | $130K to $170K | Dec 16 |
-| [Verkada](https://www.hiringtempo.com/company/verkada) | [Regional Field Marketing Manager, East](https://www.hiringtempo.com/company/verkada/jobs/regional-field-marketing-manager-east-e91f2fae) | Atlanta | $125K to $160K | Dec 16 |
-| [Notion](https://www.hiringtempo.com/company/notion) | [Internal Communications Lead, EPD](https://www.hiringtempo.com/company/notion/jobs/internal-communications-lead-epd-17b1fc88) | SF | $215K to $240K | Dec 16 |
-| [Notion](https://www.hiringtempo.com/company/notion) | [Video Lead](https://www.hiringtempo.com/company/notion/jobs/video-lead-6900c9b7) | SF | $213K to $238K | Dec 16 |
-| [Check Point Software](https://www.hiringtempo.com/company/check-point-software) | [Channel Marketing Manager](https://www.hiringtempo.com/company/check-point-software/jobs/channel-marketing-manager-41d44e16) | Remote |  | Dec 16 |
-
-[See all 109 new jobs in Marketing](jobs/marketing.md)
+[See all 103 new jobs in Operations](jobs/operations.md)
 
 ## Design
 
 | Company | Job | Where | Pay | Posted |
 | --- | --- | --- | --- | --- |
 | [HP](https://www.hiringtempo.com/company/hp) | [Experienced Mechanical Design Engineer](https://www.hiringtempo.com/company/hp/jobs/experienced-mechanical-design-engineer-3d2911f3) | Corvallis, OR |  | Dec 17 |
-| [AECOM](https://www.hiringtempo.com/company/aecom) | [Civil Engineer - Construction & Design](https://www.hiringtempo.com/company/aecom/jobs/civil-engineer-construction-design-02453ed6) | Philadelphia |  | Dec 16 |
-| [AECOM](https://www.hiringtempo.com/company/aecom) | [Civil Specialist IV - Airfield Transportation Design](https://www.hiringtempo.com/company/aecom/jobs/civil-specialist-iv-airfield-transportation-design-e98c3916) | Remote |  | Dec 16 |
-| [Intel](https://www.hiringtempo.com/company/intel) | [Memory Circuit Design Engineer](https://www.hiringtempo.com/company/intel/jobs/memory-circuit-design-engineer-14a772c1) | Austin |  | Dec 16 |
-| [Intel](https://www.hiringtempo.com/company/intel) | [Tool Equipment Install Engineer](https://www.hiringtempo.com/company/intel/jobs/tool-equipment-install-engineer-43960c11) | US, Oregon, Hillsboro |  | Dec 16 |
-| [Salesforce](https://www.hiringtempo.com/company/salesforce) | [Senior Motion Designer](https://www.hiringtempo.com/company/salesforce/jobs/senior-motion-designer-a13414f7) | SF |  | Dec 16 |
-| [SpaceX](https://www.hiringtempo.com/company/spacex) | [Sr. Equipment Engineer, Injection Molding (Starlink)](https://www.hiringtempo.com/company/spacex/jobs/sr-equipment-engineer-injection-molding-starlink-1b8e7267) | Bastrop, TX |  | Dec 16 |
-| [SpaceX](https://www.hiringtempo.com/company/spacex) | [Tooling Designer, Injection Molding](https://www.hiringtempo.com/company/spacex/jobs/tooling-designer-injection-molding-b1837b97) | Bastrop, TX |  | Dec 16 |
+| [AECOM](https://www.hiringtempo.com/company/aecom) | [Design Scope Change Manager](https://www.hiringtempo.com/company/aecom/jobs/design-scope-change-manager-ff5aff98) | Wilmington, DE |  | Dec 17 |
+| [AECOM](https://www.hiringtempo.com/company/aecom) | [Senior Roadway Design Engineer - Maintenance of Traffic (MOT)](https://www.hiringtempo.com/company/aecom/jobs/senior-roadway-design-engineer-maintenance-of-traffic-mot-9871f52b) | Franklin, TN |  | Dec 17 |
+| [Salesforce](https://www.hiringtempo.com/company/salesforce) | [Senior Product Designer](https://www.hiringtempo.com/company/salesforce/jobs/senior-product-designer-502fa087) | 3 US cities |  | Dec 17 |
+| [SpaceX](https://www.hiringtempo.com/company/spacex) | [Heavy Equipment Operator, Mobile Construction](https://www.hiringtempo.com/company/spacex/jobs/heavy-equipment-operator-mobile-construction-7bd302fc) | Starbase, TX |  | Dec 17 |
+| [SpaceX](https://www.hiringtempo.com/company/spacex) | [Sr. Electrical Design Engineer (Avionics)](https://www.hiringtempo.com/company/spacex/jobs/sr-electrical-design-engineer-avionics-c95c710d) | Hawthorne, CA | $165K to $230K | Dec 17 |
 | [GE Vernova](https://www.hiringtempo.com/company/gevernova) | [Heavy Equipment Operator-1](https://www.hiringtempo.com/company/gevernova/jobs/heavy-equipment-operator-1-fceb6ac8) | Schenectady |  | Dec 17 |
 | [GE Vernova](https://www.hiringtempo.com/company/gevernova) | [Heavy Equipment Operator-2](https://www.hiringtempo.com/company/gevernova/jobs/heavy-equipment-operator-2-4ec6d8d2) | Schenectady |  | Dec 17 |
 | [NVIDIA](https://www.hiringtempo.com/company/nvidia) | [Senior Linux Kernel Engineer](https://www.hiringtempo.com/company/nvidia/jobs/senior-linux-kernel-engineer-45f499c7) | Santa Clara |  | Dec 17 |
 | [NVIDIA](https://www.hiringtempo.com/company/nvidia) | [Surrogate Modeling Intern, AI Thermals, Fluids and Materials - Summer 2027](https://www.hiringtempo.com/company/nvidia/jobs/surrogate-modeling-intern-ai-thermals-fluids-and-materials-s-9ca96b4b) | Santa Clara |  | Dec 17 |
-| [GE HealthCare](https://www.hiringtempo.com/company/gehealthcare) | [Biomedical Equipment Technician 2](https://www.hiringtempo.com/company/gehealthcare/jobs/biomedical-equipment-technician-2-7d4a35d3) | Remote |  | Dec 17 |
-| [GE HealthCare](https://www.hiringtempo.com/company/gehealthcare) | [Global Leader - Business Continuity & Resiliency](https://www.hiringtempo.com/company/gehealthcare/jobs/global-leader-business-continuity-resiliency-fa2d0fb3) | Chicago |  | Dec 16 |
-| [Applied Materials](https://www.hiringtempo.com/company/appliedmaterials) | [Control Engineer - Building Automation Systems](https://www.hiringtempo.com/company/appliedmaterials/jobs/control-engineer-building-automation-systems-321e0b5b) | Gloucester, MA |  | Dec 16 |
-| [AbbVie](https://www.hiringtempo.com/company/abbvie) | [Account Specialist, Institutional & Pediatric Endocrinology - Louisiana](https://www.hiringtempo.com/company/abbvie/jobs/account-specialist-institutional-pediatric-endocrinology-lou-33965d8c) | Remote |  | Dec 16 |
+| [Eurofins](https://www.hiringtempo.com/company/eurofins) | [Design & Construction Intern](https://www.hiringtempo.com/company/eurofins/jobs/design-construction-intern-8f93ee67) | Lancaster, PA |  | Dec 17 |
+| [GE HealthCare](https://www.hiringtempo.com/company/gehealthcare) | [Biomedical Equipment Technician 1](https://www.hiringtempo.com/company/gehealthcare/jobs/biomedical-equipment-technician-1-917eb456) | Remote |  | Dec 18 |
+| [GE HealthCare](https://www.hiringtempo.com/company/gehealthcare) | [Biomedical Equipment Technician 2](https://www.hiringtempo.com/company/gehealthcare/jobs/biomedical-equipment-technician-2-e58049d3) | Remote |  | Dec 18 |
+| [AbbVie](https://www.hiringtempo.com/company/abbvie) | [Senior Project Engineer, Factory of the Future - New Builds](https://www.hiringtempo.com/company/abbvie/jobs/senior-project-engineer-factory-of-the-future-new-builds-6498d38f) | Chicago |  | Dec 17 |
+| [AbbVie](https://www.hiringtempo.com/company/abbvie) | [Specialty Representative, Psychiatry - Louisville, KY](https://www.hiringtempo.com/company/abbvie/jobs/specialty-representative-psychiatry-louisville-ky-eae75458) | Remote |  | Dec 17 |
 | [Adobe](https://www.hiringtempo.com/company/adobe) | [2027 Intern - Design Research](https://www.hiringtempo.com/company/adobe/jobs/2027-intern-design-research-32d49471) | SF / San Jose |  | Dec 17 |
-| [Adobe](https://www.hiringtempo.com/company/adobe) | [2027 University Graduate - Associate Product Designer](https://www.hiringtempo.com/company/adobe/jobs/2027-university-graduate-associate-product-designer-3f46119d) | SF |  | Dec 16 |
-| [AMD](https://www.hiringtempo.com/company/amd) | [FPGA Design Engineer](https://www.hiringtempo.com/company/amd/jobs/fpga-design-engineer-32e1eada) | San Jose |  | Dec 16 |
-| [AMD](https://www.hiringtempo.com/company/amd) | [Principal CPU Core RTL Design Engineer](https://www.hiringtempo.com/company/amd/jobs/principal-cpu-core-rtl-design-engineer-b87d9c13) | Boxborough, MA |  | Dec 16 |
+| [KLA](https://www.hiringtempo.com/company/kla) | [Mechanical Design Engineer](https://www.hiringtempo.com/company/kla/jobs/mechanical-design-engineer-c7538beb) | Totowa, NJ |  | Dec 18 |
+| [Analog Devices](https://www.hiringtempo.com/company/analogdevices) | [Principal Engineer, Analog Design Engineering](https://www.hiringtempo.com/company/analogdevices/jobs/principal-engineer-analog-design-engineering-8b42d5d3) | US, VT, Colchester |  | Dec 18 |
+| [Analog Devices](https://www.hiringtempo.com/company/analogdevices) | [RF Design Engineering Intern](https://www.hiringtempo.com/company/analogdevices/jobs/rf-design-engineering-intern-44db69e6) | US, MA, Wilmington |  | Dec 18 |
+| [EMD Group](https://www.hiringtempo.com/company/emdgroup) | [Equipment Engineer - Hybrid](https://www.hiringtempo.com/company/emdgroup/jobs/equipment-engineer-hybrid-86dec8f2) | Austin |  | Dec 17 |
 
 [See all 93 new jobs in Design](jobs/design.md)
+
+## Finance & Legal
+
+| Company | Job | Where | Pay | Posted |
+| --- | --- | --- | --- | --- |
+| [Hewlett Packard Enterprise](https://www.hiringtempo.com/company/hpe) | [VP, Deputy General Counsel, HPE Financial Services](https://www.hiringtempo.com/company/hpe/jobs/vp-deputy-general-counsel-hpe-financial-services-dcde136b) | San Jose |  | Dec 18 |
+| [Hewlett Packard Enterprise](https://www.hiringtempo.com/company/hpe) | [Technical Accounting Senior Analyst](https://www.hiringtempo.com/company/hpe/jobs/technical-accounting-senior-analyst-a108a953) | Spring, TX |  | Dec 17 |
+| [Turner & Townsend](https://www.hiringtempo.com/company/turner-townsend) | [Program Controller - Construction Management](https://www.hiringtempo.com/company/turner-townsend/jobs/program-controller-construction-management-06a0e2da) | Remote |  | Dec 17 |
+| [SpaceX](https://www.hiringtempo.com/company/spacex) | [Analyst II, Legal Operations (Law Enforcement Response Team)](https://www.hiringtempo.com/company/spacex/jobs/analyst-ii-legal-operations-law-enforcement-response-team-5b5da2fe) | Austin |  | Dec 17 |
+| [SpaceX](https://www.hiringtempo.com/company/spacex) | [Legal and Compliance Analyst, Litigation](https://www.hiringtempo.com/company/spacex/jobs/legal-and-compliance-analyst-litigation-9bc121e6) | Hawthorne, CA | $90K to $135K | Dec 17 |
+| [DoorDash](https://www.hiringtempo.com/company/doordashusa) | [Senior Corporate Counsel, Cybersecurity](https://www.hiringtempo.com/company/doordashusa/jobs/senior-corporate-counsel-cybersecurity-58ee66ea) | Remote |  | Dec 17 |
+| [GE Vernova](https://www.hiringtempo.com/company/gevernova) | [Managing Counsel, Litigation, Wind](https://www.hiringtempo.com/company/gevernova/jobs/managing-counsel-litigation-wind-0ff3e1fe) | Houston |  | Dec 18 |
+| [GE Vernova](https://www.hiringtempo.com/company/gevernova) | [Finance Intern - Cost & Operations Accounting](https://www.hiringtempo.com/company/gevernova/jobs/finance-intern-cost-operations-accounting-f1cf7436) | Schenectady |  | Dec 17 |
+| [GE HealthCare](https://www.hiringtempo.com/company/gehealthcare) | [Head of Compliance, Pharmaceutical Diagnostics](https://www.hiringtempo.com/company/gehealthcare/jobs/head-of-compliance-pharmaceutical-diagnostics-d4b58756) | Chicago |  | Dec 17 |
+| [Applied Materials](https://www.hiringtempo.com/company/appliedmaterials) | [Operations Finance Analyst](https://www.hiringtempo.com/company/appliedmaterials/jobs/operations-finance-analyst-07eec8d3) | Gloucester, MA |  | Dec 17 |
+| [AbbVie](https://www.hiringtempo.com/company/abbvie) | [Finance Manager, Corporate Financial Planning & Analysis](https://www.hiringtempo.com/company/abbvie/jobs/finance-manager-corporate-financial-planning-analysis-970cafed) | Mettawa, IL |  | Dec 17 |
+| [Lyft](https://www.hiringtempo.com/company/lyft) | [Customs Compliance Manager](https://www.hiringtempo.com/company/lyft/jobs/customs-compliance-manager-52295143) | NYC | $88K to $110K | Dec 17 |
+| [Analog Devices](https://www.hiringtempo.com/company/analogdevices) | [Senior Counsel, Intellectual Property/Patent](https://www.hiringtempo.com/company/analogdevices/jobs/senior-counsel-intellectual-property-patent-5982b1a4) | US, MA, Wilmington |  | Dec 18 |
+| [Workday](https://www.hiringtempo.com/company/workday) | [Corporate Accounting - Senior Accountant](https://www.hiringtempo.com/company/workday/jobs/corporate-accounting-senior-accountant-056f638c) | USA, CA, Pleasanton |  | Dec 18 |
+| [Workday](https://www.hiringtempo.com/company/workday) | [Principal Payroll & Benefits Accountant](https://www.hiringtempo.com/company/workday/jobs/principal-payroll-benefits-accountant-fa4e565d) | Remote |  | Dec 17 |
+| [GlobalFoundries](https://www.hiringtempo.com/company/globalfoundries) | [Principal Specialist, Trade Compliance](https://www.hiringtempo.com/company/globalfoundries/jobs/principal-specialist-trade-compliance-2e79bc8d) | OFFSITE |  | Dec 18 |
+| [Goldman Sachs](https://www.hiringtempo.com/company/goldmansachs) | [2027, Americas, Returnship Program, Dallas, Compliance, Seasonal Intern](https://www.hiringtempo.com/company/goldmansachs/jobs/2027-americas-returnship-program-dallas-compliance-seasonal-f7cd0b7d) | Dallas |  | Dec 18 |
+| [Stripe](https://www.hiringtempo.com/company/stripe) | [Finance & Strategy Analyst Rotational Program](https://www.hiringtempo.com/company/stripe/jobs/finance-strategy-analyst-rotational-program-650a8e69) | SF |  | Dec 17 |
+| [Stripe](https://www.hiringtempo.com/company/stripe) | [Finance & Strategy Intern](https://www.hiringtempo.com/company/stripe/jobs/finance-strategy-intern-abdf8508) | NYC / SF |  | Dec 17 |
+| [Expeditors](https://www.hiringtempo.com/company/expeditors) | [Senior Transportation Finance & Claims Analyst (Customer Onsite)](https://www.hiringtempo.com/company/expeditors/jobs/senior-transportation-finance-claims-analyst-customer-onsite-08178832) | Ellenwood, GA |  | Dec 17 |
+
+[See all 75 new jobs in Finance & Legal](jobs/finance-legal.md)
+
+## Marketing
+
+| Company | Job | Where | Pay | Posted |
+| --- | --- | --- | --- | --- |
+| [Hewlett Packard Enterprise](https://www.hiringtempo.com/company/hpe) | [Director of Creative Agency Operations, Brand & Creative](https://www.hiringtempo.com/company/hpe/jobs/director-of-creative-agency-operations-brand-creative-e250a7cf) | Sunnyvale |  | Dec 18 |
+| [Hewlett Packard Enterprise](https://www.hiringtempo.com/company/hpe) | [North America Field Marketing Demand Programs & Comms Specialist](https://www.hiringtempo.com/company/hpe/jobs/north-america-field-marketing-demand-programs-comms-speciali-ff916e50) | San Jose |  | Dec 18 |
+| [Salesforce](https://www.hiringtempo.com/company/salesforce) | [Developer Marketing Manager, Agent Fabric](https://www.hiringtempo.com/company/salesforce/jobs/developer-marketing-manager-agent-fabric-035ceee9) | 3 US cities |  | Dec 17 |
+| [Salesforce](https://www.hiringtempo.com/company/salesforce) | [Senior Director, Solutions Marketing](https://www.hiringtempo.com/company/salesforce/jobs/senior-director-solutions-marketing-dd50e47f) | SF |  | Dec 17 |
+| [DoorDash](https://www.hiringtempo.com/company/doordashusa) | [Senior Associate, B2B Integrated Marketing, Marketplace](https://www.hiringtempo.com/company/doordashusa/jobs/senior-associate-b2b-integrated-marketing-marketplace-e349cd33) | 12 US cities |  | Dec 17 |
+| [GE Vernova](https://www.hiringtempo.com/company/gevernova) | [Social Media Manager, Global Brand](https://www.hiringtempo.com/company/gevernova/jobs/social-media-manager-global-brand-72e6f53b) | NYC / Boston |  | Dec 17 |
+| [NVIDIA](https://www.hiringtempo.com/company/nvidia) | [Senior Technical Product Marketing Manager, NVIDIA Dynamo](https://www.hiringtempo.com/company/nvidia/jobs/senior-technical-product-marketing-manager-nvidia-dynamo-703b5c5f) | Santa Clara |  | Dec 18 |
+| [NVIDIA](https://www.hiringtempo.com/company/nvidia) | [Technical Marketing Engineering Intern, OpenShell for Robotics on Jetson - Summer 2027](https://www.hiringtempo.com/company/nvidia/jobs/technical-marketing-engineering-intern-openshell-for-robotic-5c0e838e) | Santa Clara |  | Dec 17 |
+| [Applied Materials](https://www.hiringtempo.com/company/appliedmaterials) | [Product Marketing V](https://www.hiringtempo.com/company/appliedmaterials/jobs/product-marketing-v-29dc04ad) | Santa Clara |  | Dec 18 |
+| [Applied Materials](https://www.hiringtempo.com/company/appliedmaterials) | [Marketing Analyst, New College Grad- Master's (Santa Clara, CA)](https://www.hiringtempo.com/company/appliedmaterials/jobs/marketing-analyst-new-college-grad-master-s-santa-clara-ca-24f053fb) | Santa Clara |  | Dec 17 |
+| [AbbVie](https://www.hiringtempo.com/company/abbvie) | [Associate Director, Marketing - Oncology](https://www.hiringtempo.com/company/abbvie/jobs/associate-director-marketing-oncology-6d083cd1) | Mettawa, IL |  | Dec 17 |
+| [AbbVie](https://www.hiringtempo.com/company/abbvie) | [Associate Director, Marketing - Rheumatology New Indications](https://www.hiringtempo.com/company/abbvie/jobs/associate-director-marketing-rheumatology-new-indications-5b1224d2) | Mettawa, IL |  | Dec 17 |
+| [Goldman Sachs](https://www.hiringtempo.com/company/goldmansachs) | [Marcus by Goldman Sachs, Marketing Copywriter, Associate - New York/Chicago](https://www.hiringtempo.com/company/goldmansachs/jobs/marcus-by-goldman-sachs-marketing-copywriter-associate-new-y-71c9d179) | NYC |  | Dec 18 |
+| [Goldman Sachs](https://www.hiringtempo.com/company/goldmansachs) | [Marcus by Goldman Sachs, Marketing, Front-End Developer, Associate - New York/Chicago](https://www.hiringtempo.com/company/goldmansachs/jobs/marcus-by-goldman-sachs-marketing-front-end-developer-associ-46bf74d9) | NYC |  | Dec 18 |
+| [Datadog](https://www.hiringtempo.com/company/datadog) | [Field Marketing Manager (TOLA)](https://www.hiringtempo.com/company/datadog/jobs/field-marketing-manager-tola-bc3af3a1) | SF | $98K to $131K | Dec 17 |
+| [Zillow](https://www.hiringtempo.com/company/zillow) | [Director, Listing Marketing Adoption GTM](https://www.hiringtempo.com/company/zillow/jobs/director-listing-marketing-adoption-gtm-bb4ed2c6) | Remote |  | Dec 18 |
+| [Zillow](https://www.hiringtempo.com/company/zillow) | [Market Manager, Listing Marketing Adoption](https://www.hiringtempo.com/company/zillow/jobs/market-manager-listing-marketing-adoption-09fa4002) | Remote |  | Dec 17 |
+| [Okta](https://www.hiringtempo.com/company/okta) | [Director, Product Marketing - Analyst Relations & Market Influence](https://www.hiringtempo.com/company/okta/jobs/director-product-marketing-analyst-relations-market-influenc-064c6692) | SF |  | Dec 17 |
+| [Okta](https://www.hiringtempo.com/company/okta) | [Partner Marketing Manager, Cloud Service Providers](https://www.hiringtempo.com/company/okta/jobs/partner-marketing-manager-cloud-service-providers-885d18fa) | Chicago |  | Dec 17 |
+| [PTC](https://www.hiringtempo.com/company/ptc) | [Onshape Marketing Intern](https://www.hiringtempo.com/company/ptc/jobs/onshape-marketing-intern-9968f011) | Boston |  | Dec 18 |
+
+[See all 73 new jobs in Marketing](jobs/marketing.md)
 
 ## Customer Success & Support
 
 | Company | Job | Where | Pay | Posted |
 | --- | --- | --- | --- | --- |
+| [AECOM](https://www.hiringtempo.com/company/aecom) | [Procurement & Contracts Project Manager Support III](https://www.hiringtempo.com/company/aecom/jobs/procurement-contracts-project-manager-support-iii-059d1128) | LA |  | Dec 17 |
+| [Intel](https://www.hiringtempo.com/company/intel) | [Customer Success Engineer - Intel Foundry](https://www.hiringtempo.com/company/intel/jobs/customer-success-engineer-intel-foundry-2c3545bb) | Santa Clara |  | Dec 17 |
+| [Hewlett Packard Enterprise](https://www.hiringtempo.com/company/hpe) | [Customer Success Manager](https://www.hiringtempo.com/company/hpe/jobs/customer-success-manager-ec14ba5b) | Herndon, VA |  | Dec 17 |
+| [DoorDash](https://www.hiringtempo.com/company/doordashusa) | [Associate Manager, Strategy & Operations - Catering Growth & Customer Experience (DoorDash for Business)](https://www.hiringtempo.com/company/doordashusa/jobs/associate-manager-strategy-operations-catering-growth-custom-515c55f8) | NYC / SF |  | Dec 18 |
 | [NVIDIA](https://www.hiringtempo.com/company/nvidia) | [Senior Staff Executive Support Engineer](https://www.hiringtempo.com/company/nvidia/jobs/senior-staff-executive-support-engineer-c103de57) | Santa Clara |  | Dec 17 |
-| [Eurofins](https://www.hiringtempo.com/company/eurofins) | [Sample Milling Operations Support Laboratory Technician](https://www.hiringtempo.com/company/eurofins/jobs/sample-milling-operations-support-laboratory-technician-1d26d9a4) | Columbia, MO |  | Dec 16 |
-| [Applied Materials](https://www.hiringtempo.com/company/appliedmaterials) | [EPI Process Support Engineer](https://www.hiringtempo.com/company/appliedmaterials/jobs/epi-process-support-engineer-3303c98a) | Dallas |  | Dec 16 |
-| [AMD](https://www.hiringtempo.com/company/amd) | [Finance Manager](https://www.hiringtempo.com/company/amd/jobs/finance-manager-20aff3f7) | Austin |  | Dec 16 |
-| [Workday](https://www.hiringtempo.com/company/workday) | [Workday Education Operations Support Analyst](https://www.hiringtempo.com/company/workday/jobs/workday-education-operations-support-analyst-0cfb0351) | USA, CA, Pleasanton |  | Dec 16 |
-| [OpenAI](https://www.hiringtempo.com/company/openai) | [Technical Program Manager, Hardware NPI Lab Operations & Support](https://www.hiringtempo.com/company/openai/jobs/technical-program-manager-hardware-npi-lab-operations-suppor-fe1e805f) | SF | $226K to $285K | Dec 16 |
-| [EchoStar](https://www.hiringtempo.com/company/echostar) | [Field Resource Coordinator](https://www.hiringtempo.com/company/echostar/jobs/field-resource-coordinator-963f8c8e) | Phoenix |  | Dec 16 |
-| [EchoStar](https://www.hiringtempo.com/company/echostar) | [Inventory Specialist](https://www.hiringtempo.com/company/echostar/jobs/inventory-specialist-b526117f) | Mokena, IL |  | Dec 16 |
-| [Lucid Motors](https://www.hiringtempo.com/company/lucidmotors) | [Event Support Technician](https://www.hiringtempo.com/company/lucidmotors/jobs/event-support-technician-258a0a9b) | Fremont, CA |  | Dec 16 |
+| [Applied Materials](https://www.hiringtempo.com/company/appliedmaterials) | [HW Qualification and Development Support Team (DST) Engineer III](https://www.hiringtempo.com/company/appliedmaterials/jobs/hw-qualification-and-development-support-team-dst-engineer-i-49a53f89) | Santa Clara |  | Dec 18 |
+| [Applied Materials](https://www.hiringtempo.com/company/appliedmaterials) | [Process Support Engineer](https://www.hiringtempo.com/company/appliedmaterials/jobs/process-support-engineer-56daed96) | Malta, NY |  | Dec 18 |
+| [Carvana](https://www.hiringtempo.com/company/carvana) | [ADESA Customer Experience Advocate](https://www.hiringtempo.com/company/carvana/jobs/adesa-customer-experience-advocate-67e2fd2e) | Tempe, AZ |  | Dec 17 |
+| [KLA](https://www.hiringtempo.com/company/kla) | [Customer Support Engineer 3](https://www.hiringtempo.com/company/kla/jobs/customer-support-engineer-3-702f23d5) | USA-TX-Taylor-KLA |  | Dec 18 |
+| [KLA](https://www.hiringtempo.com/company/kla) | [Program Manager, Tech Support Operations](https://www.hiringtempo.com/company/kla/jobs/program-manager-tech-support-operations-e8ef0e47) | Milpitas, CA |  | Dec 18 |
+| [OpenAI](https://www.hiringtempo.com/company/openai) | [AI Support Engineer, Ads - San Francisco](https://www.hiringtempo.com/company/openai/jobs/ai-support-engineer-ads-san-francisco-5d3a8556) | SF | $180K to $260K | Dec 17 |
 | [General Motors](https://www.hiringtempo.com/company/gm) | [CX Customer Experience Research Analyst](https://www.hiringtempo.com/company/gm/jobs/cx-customer-experience-research-analyst-9c8d7912) | Warren, MI |  | Dec 17 |
-| [Boston Scientific](https://www.hiringtempo.com/company/boston-scientific) | [Account Resolution Specialist II](https://www.hiringtempo.com/company/boston-scientific/jobs/account-resolution-specialist-ii-059a3049) | Houston |  | Dec 16 |
-| [Boston Scientific](https://www.hiringtempo.com/company/boston-scientific) | [Insurance Collections Specialist III](https://www.hiringtempo.com/company/boston-scientific/jobs/insurance-collections-specialist-iii-382fb956) | Houston |  | Dec 16 |
-| [Paychex](https://www.hiringtempo.com/company/paychex) | [Client HR Business Partner II](https://www.hiringtempo.com/company/paychex/jobs/client-hr-business-partner-ii-ef55ab77) | Rochester, NY |  | Dec 16 |
-| [NBCUniversal](https://www.hiringtempo.com/company/nbcuniversal) | [Sr Analyst, Application Support](https://www.hiringtempo.com/company/nbcuniversal/jobs/sr-analyst-application-support-2c3031d4) | Orlando, FL |  | Dec 16 |
-| [Datadog](https://www.hiringtempo.com/company/datadog) | [Senior Enterprise Customer Success Manager](https://www.hiringtempo.com/company/datadog/jobs/senior-enterprise-customer-success-manager-48cc6151) | Chicago / Denver | $110K to $130K | Dec 16 |
-| [Experian](https://www.hiringtempo.com/company/experian) | [Client Onboarding Consultant](https://www.hiringtempo.com/company/experian/jobs/client-onboarding-consultant-8437891c) | Costa Mesa, CA |  | Dec 16 |
-| [First Citizens BancShares](https://www.hiringtempo.com/company/first-citizens-bancshares) | [Operations Services Supervisor (Teller Manager)](https://www.hiringtempo.com/company/first-citizens-bancshares/jobs/operations-services-supervisor-teller-manager-b3248cea) | Monroe, NC |  | Dec 16 |
-| [Logitech](https://www.hiringtempo.com/company/logitech) | [Site Support Supervisor- Americas](https://www.hiringtempo.com/company/logitech/jobs/site-support-supervisor-americas-afaeba94) | San Jose |  | Dec 16 |
 | [PTC](https://www.hiringtempo.com/company/ptc) | [Technical Support Specialist](https://www.hiringtempo.com/company/ptc/jobs/technical-support-specialist-a518960c) | Boston |  | Dec 17 |
-| [Toast](https://www.hiringtempo.com/company/toast) | [Enterprise Onboarding Consultant III, Sports & Entertainment](https://www.hiringtempo.com/company/toast/jobs/enterprise-onboarding-consultant-iii-sports-entertainment-f1d918d8) | Remote |  | Dec 16 |
+| [Toast](https://www.hiringtempo.com/company/toast) | [Onboarding Consultant I, SMB MLO (Spanish)](https://www.hiringtempo.com/company/toast/jobs/onboarding-consultant-i-smb-mlo-spanish-bc7aa19a) | Remote |  | Dec 17 |
+| [Freshworks](https://www.hiringtempo.com/company/freshworks) | [Vice President - Customer Success](https://www.hiringtempo.com/company/freshworks/jobs/vice-president-customer-success-1d3101b9) | Boston |  | Dec 17 |
+| [Axiom Space](https://www.hiringtempo.com/company/axiomspace) | [Ground Support Equipment Safety Engineer](https://www.hiringtempo.com/company/axiomspace/jobs/ground-support-equipment-safety-engineer-e232833f) | Houston |  | Dec 18 |
+| [Adyen](https://www.hiringtempo.com/company/adyen) | [Team Lead, Sub Customer Onboarding](https://www.hiringtempo.com/company/adyen/jobs/team-lead-sub-customer-onboarding-d7af5fcd) | Chicago | $125K to $170K | Dec 18 |
+| [Fluidstack](https://www.hiringtempo.com/company/fluidstack) | [Vendor Onboarding Specialist](https://www.hiringtempo.com/company/fluidstack/jobs/vendor-onboarding-specialist-7b937b43) | SF | $97K to $124K | Dec 17 |
+| [Barnes & Thornburg](https://www.hiringtempo.com/company/barnes) | [Litigation Project Assistant](https://www.hiringtempo.com/company/barnes/jobs/litigation-project-assistant-18a5f126) | LA | $38.46 to $43.58 an hour | Dec 17 |
+| [Datavant](https://www.hiringtempo.com/company/datavant) | [CPC- Processor Customer Support- 9160](https://www.hiringtempo.com/company/datavant/jobs/cpc-processor-customer-support-9160-bbde5223) | Remote |  | Dec 17 |
 
-[See all 59 new jobs in Customer Success & Support](jobs/customer-success.md)
+[See all 48 new jobs in Customer Success & Support](jobs/customer-success.md)
 
 ## Product
 
 | Company | Job | Where | Pay | Posted |
 | --- | --- | --- | --- | --- |
-| [Oracle](https://www.hiringtempo.com/company/oracle) | [Principal Product Manager](https://www.hiringtempo.com/company/oracle/jobs/principal-product-manager-ba5f43ed) | Nashville |  | Dec 16 |
+| [HP](https://www.hiringtempo.com/company/hp) | [Sr. Product Manager, Consumer Digital Services](https://www.hiringtempo.com/company/hp/jobs/sr-product-manager-consumer-digital-services-8c33b720) | Palo Alto |  | Dec 18 |
 | [HP](https://www.hiringtempo.com/company/hp) | [Planning Product Manager](https://www.hiringtempo.com/company/hp/jobs/planning-product-manager-bfaeac06) | Austin |  | Dec 17 |
 | [Hewlett Packard Enterprise](https://www.hiringtempo.com/company/hpe) | [AIOps Product Manager Graduate](https://www.hiringtempo.com/company/hpe/jobs/aiops-product-manager-graduate-0febb88c) | Sunnyvale |  | Dec 17 |
-| [Salesforce](https://www.hiringtempo.com/company/salesforce) | [Senior Product Manager, AI-Native Customer Insights & Feedback](https://www.hiringtempo.com/company/salesforce/jobs/senior-product-manager-ai-native-customer-insights-feedback-b1cd6b05) | SF |  | Dec 16 |
+| [Hewlett Packard Enterprise](https://www.hiringtempo.com/company/hpe) | [Senior Product Manager - AMD Processors & CXL Devices](https://www.hiringtempo.com/company/hpe/jobs/senior-product-manager-amd-processors-cxl-devices-34e991a2) | Spring, TX |  | Dec 17 |
 | [GE Vernova](https://www.hiringtempo.com/company/gevernova) | [Senior Principal Product Owner - Field Service Automation](https://www.hiringtempo.com/company/gevernova/jobs/senior-principal-product-owner-field-service-automation-a6ae12c5) | Remote |  | Dec 17 |
 | [NVIDIA](https://www.hiringtempo.com/company/nvidia) | [CUDA Distribution Technical Product Manager](https://www.hiringtempo.com/company/nvidia/jobs/cuda-distribution-technical-product-manager-7b07dff5) | Santa Clara |  | Dec 17 |
-| [NVIDIA](https://www.hiringtempo.com/company/nvidia) | [Industrial Automation and Simulation Intern, Omniverse Product Management - Summer 2027](https://www.hiringtempo.com/company/nvidia/jobs/industrial-automation-and-simulation-intern-omniverse-produc-415907ac) | Santa Clara |  | Dec 16 |
-| [AbbVie](https://www.hiringtempo.com/company/abbvie) | [Associate Director, Enterprise Forecasting Platform Product Owner](https://www.hiringtempo.com/company/abbvie/jobs/associate-director-enterprise-forecasting-platform-product-o-614c6207) | Mettawa, IL |  | Dec 16 |
 | [Mastercard](https://www.hiringtempo.com/company/mastercard) | [Vice President, Product Management, Data and Analytics](https://www.hiringtempo.com/company/mastercard/jobs/vice-president-product-management-data-and-analytics-1f7f7511) | Purchase, NY |  | Dec 17 |
 | [Mastercard](https://www.hiringtempo.com/company/mastercard) | [Vice President, Regional Product Management, Cybersecurity (North America)](https://www.hiringtempo.com/company/mastercard/jobs/vice-president-regional-product-management-cybersecurity-nor-8bf01ab2) | NYC |  | Dec 17 |
-| [Lyft](https://www.hiringtempo.com/company/lyft) | [Product Manager, Rider App](https://www.hiringtempo.com/company/lyft/jobs/product-manager-rider-app-010fbf4c) | SF | $128K to $160K | Dec 16 |
-| [Sony](https://www.hiringtempo.com/company/sony) | [Associate Product Manager](https://www.hiringtempo.com/company/sony/jobs/associate-product-manager-f3df728e) | San Diego |  | Dec 16 |
+| [Bertelsmann](https://www.hiringtempo.com/company/bertelsmann) | [Sr. Product Manager, Mobile App](https://www.hiringtempo.com/company/bertelsmann/jobs/sr-product-manager-mobile-app-ffbb3d29) | Remote |  | Dec 17 |
+| [Expeditors](https://www.hiringtempo.com/company/expeditors) | [Technical Product Manager, Global Technology - Legacy Export](https://www.hiringtempo.com/company/expeditors/jobs/technical-product-manager-global-technology-legacy-export-2d6ca28a) | Seattle |  | Dec 17 |
+| [Trimble](https://www.hiringtempo.com/company/trimble) | [Product Management Intern](https://www.hiringtempo.com/company/trimble/jobs/product-management-intern-093e1996) | US - CO, Westminster |  | Dec 18 |
 | [Trimble](https://www.hiringtempo.com/company/trimble) | [Software Product Manager (Summer 2027)](https://www.hiringtempo.com/company/trimble/jobs/software-product-manager-summer-2027-ee891f61) | US - CO, Westminster |  | Dec 17 |
-| [Trimble](https://www.hiringtempo.com/company/trimble) | [Sr. Manager, Product Management & Portfolio Operations](https://www.hiringtempo.com/company/trimble/jobs/sr-manager-product-management-portfolio-operations-3314781d) | Remote |  | Dec 17 |
-| [NBCUniversal](https://www.hiringtempo.com/company/nbcuniversal) | [Product Manager](https://www.hiringtempo.com/company/nbcuniversal/jobs/product-manager-03e23816) | Universal City, CALIFORNIA |  | Dec 16 |
-| [Riot Games](https://www.hiringtempo.com/company/riotgames) | [Esports Product Manager III - VCT Americas](https://www.hiringtempo.com/company/riotgames/jobs/esports-product-manager-iii-vct-americas-82c13b77) | LA |  | Dec 16 |
+| [Genesys](https://www.hiringtempo.com/company/genesys) | [Senior Director, Product Management - Identity & Access Management](https://www.hiringtempo.com/company/genesys/jobs/senior-director-product-management-identity-access-managemen-d7c714d9) | NYC |  | Dec 18 |
 | [PTC](https://www.hiringtempo.com/company/ptc) | [Technical Product Manager](https://www.hiringtempo.com/company/ptc/jobs/technical-product-manager-a9e87bba) | Boston |  | Dec 17 |
-| [Charles Schwab](https://www.hiringtempo.com/company/schwab) | [Data Product Owner](https://www.hiringtempo.com/company/schwab/jobs/data-product-owner-5550b3ba) | Austin |  | Dec 16 |
-| [Charles Schwab](https://www.hiringtempo.com/company/schwab) | [Digital Product Management - Chat & Secure Messaging Manager](https://www.hiringtempo.com/company/schwab/jobs/digital-product-management-chat-secure-messaging-manager-aa756691) | Austin |  | Dec 16 |
-| [Natera](https://www.hiringtempo.com/company/natera) | [Sr Product Manager, Billing](https://www.hiringtempo.com/company/natera/jobs/sr-product-manager-billing-4247657a) | Remote |  | Dec 16 |
+| [Toast](https://www.hiringtempo.com/company/toast) | [Senior Product Manager, Payments](https://www.hiringtempo.com/company/toast/jobs/senior-product-manager-payments-f916368f) | Remote |  | Dec 17 |
+| [Samsara](https://www.hiringtempo.com/company/samsara) | [Applied Product Manager, AI Agents](https://www.hiringtempo.com/company/samsara/jobs/applied-product-manager-ai-agents-7ce126ea) | Remote | $100.3K to $168.5K | Dec 17 |
+| [Coinbase](https://www.hiringtempo.com/company/coinbase) | [Senior Product Manager, Derivatives](https://www.hiringtempo.com/company/coinbase/jobs/senior-product-manager-derivatives-0fa6b31c) | Remote |  | Dec 17 |
+| [Bloomberg](https://www.hiringtempo.com/company/bloomberg) | [Technical Product Manager, BQL Language - CTO Office](https://www.hiringtempo.com/company/bloomberg/jobs/technical-product-manager-bql-language-cto-office-da003145) | NYC |  | Dec 18 |
+| [Motive](https://www.hiringtempo.com/company/gomotive) | [Sr Product Manager - Connected Devices](https://www.hiringtempo.com/company/gomotive/jobs/sr-product-manager-connected-devices-2da44944) | Remote | $150K to $200K | Dec 17 |
+| [Reddit](https://www.hiringtempo.com/company/reddit) | [Senior Product Manager, Ads Ranking](https://www.hiringtempo.com/company/reddit/jobs/senior-product-manager-ads-ranking-bea97136) | Remote | $190.8K to $267.1K | Dec 17 |
 
-[See all 40 new jobs in Product](jobs/product.md)
-
-## People & Recruiting
-
-| Company | Job | Where | Pay | Posted |
-| --- | --- | --- | --- | --- |
-| [SpaceX](https://www.hiringtempo.com/company/spacex) | [Sr. Recruiter, Go-To-Market (SpaceXSI)](https://www.hiringtempo.com/company/spacex/jobs/sr-recruiter-go-to-market-spacexsi-764b6053) | Hawthorne, CA | $130K to $176K | Dec 16 |
-| [SpaceX](https://www.hiringtempo.com/company/spacex) | [Technical Recruiter](https://www.hiringtempo.com/company/spacex/jobs/technical-recruiter-35fed502) | Pecan Island, LA |  | Dec 16 |
-| [GE HealthCare](https://www.hiringtempo.com/company/gehealthcare) | [Human Resourcesc Manager ROC](https://www.hiringtempo.com/company/gehealthcare/jobs/human-resourcesc-manager-roc-c6e425c2) | Oak Creek |  | Dec 16 |
-| [Rivian](https://www.hiringtempo.com/company/rivian) | [Team Lead, Talent Acquisition - Field Service](https://www.hiringtempo.com/company/rivian/jobs/team-lead-talent-acquisition-field-service-288e9128) | Atlanta |  | Dec 16 |
-| [Rocket Lab](https://www.hiringtempo.com/company/rocketlab) | [Senior Talent Acquisition Partner I](https://www.hiringtempo.com/company/rocketlab/jobs/senior-talent-acquisition-partner-i-f5833e54) | Albuquerque, NM |  | Dec 16 |
-| [Quanta Services](https://www.hiringtempo.com/company/quantaservices) | [Employee Experience Specialist (EES)](https://www.hiringtempo.com/company/quantaservices/jobs/employee-experience-specialist-ees-3249ef5e) | Des Moines, IA |  | Dec 16 |
-| [Charles Schwab](https://www.hiringtempo.com/company/schwab) | [Talent Advisor](https://www.hiringtempo.com/company/schwab/jobs/talent-advisor-d698affe) | Austin |  | Dec 16 |
-| [DEPT](https://www.hiringtempo.com/company/dept) | [Freelance, Talent Acquisition Manager](https://www.hiringtempo.com/company/dept/jobs/freelance-talent-acquisition-manager-996ce655) | 8 US cities |  | Dec 16 |
-| [Appian](https://www.hiringtempo.com/company/appian) | [Talent Acquisition Partner - GTM](https://www.hiringtempo.com/company/appian/jobs/talent-acquisition-partner-gtm-39178887) | McLean, VA | $50K to $125K | Dec 16 |
-| [Quince](https://www.hiringtempo.com/company/quince) | [Senior HRBP](https://www.hiringtempo.com/company/quince/jobs/senior-hrbp-050a57ff) | Remote | $160K to $238K | Dec 16 |
-| [OneTrust](https://www.hiringtempo.com/company/onetrust) | [Senior Sales Recruiter](https://www.hiringtempo.com/company/onetrust/jobs/senior-sales-recruiter-20844caf) | Atlanta |  | Dec 16 |
-| [Path Robotics](https://www.hiringtempo.com/company/pathrobotics) | [Technical Recruiter](https://www.hiringtempo.com/company/pathrobotics/jobs/technical-recruiter-8c642f7f) | Columbus, OH |  | Dec 16 |
-| [Sensor Tower](https://www.hiringtempo.com/company/sensortower) | [People Operations & Systems Manager](https://www.hiringtempo.com/company/sensortower/jobs/people-operations-systems-manager-10de51a6) | Salt Lake City | $100K to $130K | Dec 16 |
-| [Juniper Square](https://www.hiringtempo.com/company/junipersquare) | [People Operations Manager](https://www.hiringtempo.com/company/junipersquare/jobs/people-operations-manager-05356e66) | Remote | $90K to $112.5K | Dec 16 |
-| [vCluster](https://www.hiringtempo.com/company/vclusterlabs) | [Sr. Talent Acquisition Partner (Customer Engineering)](https://www.hiringtempo.com/company/vclusterlabs/jobs/sr-talent-acquisition-partner-customer-engineering-d27159d6) | Remote |  | Dec 16 |
-| [Avalara](https://www.hiringtempo.com/company/avalara) | [People Operations & AI Transformation Architect](https://www.hiringtempo.com/company/avalara/jobs/people-operations-ai-transformation-architect-1df77354) | Remote |  | Dec 16 |
-| [Mark43](https://www.hiringtempo.com/company/mark43) | [Talent Acquisition & Development Specialist](https://www.hiringtempo.com/company/mark43/jobs/talent-acquisition-development-specialist-ceec7c78) | NYC |  | Dec 16 |
-| [Abridge](https://www.hiringtempo.com/company/abridge) | [Lead GTM Recruiter](https://www.hiringtempo.com/company/abridge/jobs/lead-gtm-recruiter-601c35e7) | SF Office | $170K to $215K | Dec 16 |
-| [Speak](https://www.hiringtempo.com/company/speak) | [Technical Recruiter](https://www.hiringtempo.com/company/speak/jobs/technical-recruiter-cf26d775) | SF | $120K to $155K | Dec 16 |
-| [Genius AI](https://www.hiringtempo.com/company/geniusai) | [Technical Recruiter](https://www.hiringtempo.com/company/geniusai/jobs/technical-recruiter-ac97f888) | NYC | $150K to $190K | Dec 16 |
-
-[See all 28 new jobs in People & Recruiting](jobs/people-recruiting.md)
+[See all 34 new jobs in Product](jobs/product.md)
 
 ## Data & Analytics
 
 | Company | Job | Where | Pay | Posted |
 | --- | --- | --- | --- | --- |
-| [Intel](https://www.hiringtempo.com/company/intel) | [Agentic AI - Data Science & Analytics (Graduate Intern)](https://www.hiringtempo.com/company/intel/jobs/agentic-ai-data-science-analytics-graduate-intern-2356b551) | US, Oregon, Hillsboro |  | Dec 16 |
+| [HP](https://www.hiringtempo.com/company/hp) | [Data Engineer](https://www.hiringtempo.com/company/hp/jobs/data-engineer-9f93d28c) | Palo Alto |  | Dec 18 |
 | [Applied Materials](https://www.hiringtempo.com/company/appliedmaterials) | [Summer 2027 AI/Machine Learning Engineering Intern- Master's/PhD (Santa Clara, CA)](https://www.hiringtempo.com/company/appliedmaterials/jobs/summer-2027-ai-machine-learning-engineering-intern-master-s-3e69bc7e) | Santa Clara |  | Dec 17 |
-| [Lyft](https://www.hiringtempo.com/company/lyft) | [Data Scientist, Algorithms - Integrity & Identity](https://www.hiringtempo.com/company/lyft/jobs/data-scientist-algorithms-integrity-identity-2fb2ac4d) | SF | $128K to $160K | Dec 16 |
-| [Analog Devices](https://www.hiringtempo.com/company/analogdevices) | [Finance and Analytics AI Intern](https://www.hiringtempo.com/company/analogdevices/jobs/finance-and-analytics-ai-intern-e979374d) | US, MA, Wilmington |  | Dec 17 |
-| [Sony](https://www.hiringtempo.com/company/sony) | [Director, A&R Research & Analytics](https://www.hiringtempo.com/company/sony/jobs/director-a-r-research-analytics-769d30c6) | NYC |  | Dec 16 |
-| [General Motors](https://www.hiringtempo.com/company/gm) | [People Analytics Data Engineer](https://www.hiringtempo.com/company/gm/jobs/people-analytics-data-engineer-21bf19a4) | Remote - United States |  | Dec 16 |
-| [General Motors](https://www.hiringtempo.com/company/gm) | [Warranty & Quality Analytics Engineer](https://www.hiringtempo.com/company/gm/jobs/warranty-quality-analytics-engineer-d99db2c4) | Warren, MI |  | Dec 16 |
-| [Experian](https://www.hiringtempo.com/company/experian) | [Director, Agentic AI Credit Risk Analytics](https://www.hiringtempo.com/company/experian/jobs/director-agentic-ai-credit-risk-analytics-4b15da09) | United States, UNITED STATES |  | Dec 16 |
-| [Waymo](https://www.hiringtempo.com/company/waymo) | [Staff Machine Learning Engineer, Special Vehicle Compliance](https://www.hiringtempo.com/company/waymo/jobs/staff-machine-learning-engineer-special-vehicle-compliance-a3283dec) | Mountain View | $251K to $310K | Dec 16 |
-| [ZS Associates](https://www.hiringtempo.com/company/zs-associates) | [Cloud Data Engineering Consultant - AWS](https://www.hiringtempo.com/company/zs-associates/jobs/cloud-data-engineering-consultant-aws-f44d660a) | SF |  | Dec 16 |
+| [AbbVie](https://www.hiringtempo.com/company/abbvie) | [Associate Manager - Omnichannel Analytics](https://www.hiringtempo.com/company/abbvie/jobs/associate-manager-omnichannel-analytics-19ae01a5) | Mettawa, IL |  | Dec 17 |
+| [AbbVie](https://www.hiringtempo.com/company/abbvie) | [Lead BI and Analytics Engineer](https://www.hiringtempo.com/company/abbvie/jobs/lead-bi-and-analytics-engineer-ef5cf55e) | Mettawa, IL |  | Dec 17 |
+| [Lyft](https://www.hiringtempo.com/company/lyft) | [Staff Data Scientist, Rider Experience](https://www.hiringtempo.com/company/lyft/jobs/staff-data-scientist-rider-experience-de41b40b) | NYC | $176K to $220K | Dec 17 |
+| [General Motors](https://www.hiringtempo.com/company/gm) | [Staff Data Engineer - Agentic AI & Databricks](https://www.hiringtempo.com/company/gm/jobs/staff-data-engineer-agentic-ai-databricks-4c9994fe) | Austin |  | Dec 18 |
+| [NielsenIQ](https://www.hiringtempo.com/company/nielseniq) | [Senior Data Scientist](https://www.hiringtempo.com/company/nielseniq/jobs/senior-data-scientist-84a1e0e2) | Chicago |  | Dec 17 |
+| [Roblox](https://www.hiringtempo.com/company/roblox) | [\[2027\] Analytics Data Product Intern](https://www.hiringtempo.com/company/roblox/jobs/2027-analytics-data-product-intern-f58ff46f) | San Mateo |  | Dec 17 |
 | [Unity](https://www.hiringtempo.com/company/unity) | [Staff Machine Learning Engineer](https://www.hiringtempo.com/company/unity/jobs/staff-machine-learning-engineer-b6d59d57) | Mountain View |  | Dec 17 |
-| [Charles Schwab](https://www.hiringtempo.com/company/schwab) | [Machine Learning Ops Data Engineer](https://www.hiringtempo.com/company/schwab/jobs/machine-learning-ops-data-engineer-c503c61c) | Austin / Phoenix |  | Dec 16 |
-| [Charles Schwab](https://www.hiringtempo.com/company/schwab) | [Sr Manager, Business Data & Analytics](https://www.hiringtempo.com/company/schwab/jobs/sr-manager-business-data-analytics-744f64d1) | Lone Tree, CO |  | Dec 16 |
-| [The Wonderful Company](https://www.hiringtempo.com/company/the-wonderful-company) | [Wonderful CSR Internship, Health and Wellness Data and Analytics](https://www.hiringtempo.com/company/the-wonderful-company/jobs/wonderful-csr-internship-health-and-wellness-data-and-analyt-76697e3d) | LA |  | Dec 16 |
-| [Navistar](https://www.hiringtempo.com/company/navistar) | [Data Scientist Lead Senior](https://www.hiringtempo.com/company/navistar/jobs/data-scientist-lead-senior-0dd5ff3f) | Lisle, IL |  | Dec 16 |
-| [Grafana Labs](https://www.hiringtempo.com/company/grafanalabs) | [Staff Machine Learning Engineer - AI Models, Grafana AI/ML, USA, Remote](https://www.hiringtempo.com/company/grafanalabs/jobs/staff-machine-learning-engineer-ai-models-grafana-ai-ml-usa-ed53c91c) | Remote |  | Dec 16 |
-| [Gen Digital](https://www.hiringtempo.com/company/gendigital) | [Staff Engineer, Machine Learning Engineering](https://www.hiringtempo.com/company/gendigital/jobs/staff-engineer-machine-learning-engineering-aec54d4c) | NYC | $210K to $240K | Dec 16 |
-| [Grimco](https://www.hiringtempo.com/company/grimco) | [Senior Data Engineer](https://www.hiringtempo.com/company/grimco/jobs/senior-data-engineer-059f1288) | Sunset Hills, MO |  | Dec 16 |
-| [Avalara](https://www.hiringtempo.com/company/avalara) | [People Analytics Data Partner](https://www.hiringtempo.com/company/avalara/jobs/people-analytics-data-partner-20f97aa3) | Remote |  | Dec 16 |
-| [Fingerpaint Group](https://www.hiringtempo.com/company/fingerpaint) | [Associate Media Director](https://www.hiringtempo.com/company/fingerpaint/jobs/associate-media-director-d292144a) | Cedar Knolls, NJ |  | Dec 16 |
+| [Xometry](https://www.hiringtempo.com/company/xometry) | [Data Science Analyst II, Product Analytics](https://www.hiringtempo.com/company/xometry/jobs/data-science-analyst-ii-product-analytics-311c34dd) | Denver | $100K to $130K | Dec 17 |
+| [Power Digital](https://www.hiringtempo.com/company/powerdigital) | [Analytics Account Director, Healthcare](https://www.hiringtempo.com/company/powerdigital/jobs/analytics-account-director-healthcare-65920380) | Remote |  | Dec 17 |
+| [FanDuel](https://www.hiringtempo.com/company/fanduel) | [Senior Machine Learning Engineer](https://www.hiringtempo.com/company/fanduel/jobs/senior-machine-learning-engineer-561e774f) | Atlanta | $138K to $173K | Dec 17 |
+| [Commonwealth Fusion Systems](https://www.hiringtempo.com/company/cfsenergy) | [Senior Power Business Research and Analytics Manager](https://www.hiringtempo.com/company/cfsenergy/jobs/senior-power-business-research-and-analytics-manager-abc0a517) | Devens, MA | $134K to $205K | Dec 17 |
+| [Plaid](https://www.hiringtempo.com/company/plaid) | [Senior Data Scientist - ML Forecasting](https://www.hiringtempo.com/company/plaid/jobs/senior-data-scientist-ml-forecasting-bdd8d81a) | NYC | $190.8K to $262.8K | Dec 17 |
+| [Bill.com](https://www.hiringtempo.com/company/billcom) | [Principal Product Data Analyst](https://www.hiringtempo.com/company/billcom/jobs/principal-product-data-analyst-83733cc1) | United States |  | Dec 17 |
+| [Hasbro](https://www.hiringtempo.com/company/hasbro) | [Manager, Logistics Data & Analytics](https://www.hiringtempo.com/company/hasbro/jobs/manager-logistics-data-analytics-96b19106) | Boston | $110.5K to $165.8K | Dec 17 |
+| [StubHub](https://www.hiringtempo.com/company/stubhub) | [Analytics Engineer I - FinTech](https://www.hiringtempo.com/company/stubhub/jobs/analytics-engineer-i-fintech-933aefe5) | NYC | $120K to $180K | Dec 17 |
+| [Hopper](https://www.hiringtempo.com/company/hopper) | [Staff Machine Learning Engineer, Pricing and Customization](https://www.hiringtempo.com/company/hopper/jobs/staff-machine-learning-engineer-pricing-and-customization-b07ad5b1) | Remote | $250K to $300K | Dec 17 |
+| [Bounteous](https://www.hiringtempo.com/company/bounteous) | [Experimentation Manager](https://www.hiringtempo.com/company/bounteous/jobs/experimentation-manager-63115e43) | Dallas |  | Dec 17 |
+| [Strive Health](https://www.hiringtempo.com/company/strivehealth) | [Sr. Associate, Network Analytics & Performance](https://www.hiringtempo.com/company/strivehealth/jobs/sr-associate-network-analytics-performance-8f5e9682) | Denver | $74K to $90K | Dec 17 |
 
-[See all 26 new jobs in Data & Analytics](jobs/data-analytics.md)
+[See all 29 new jobs in Data & Analytics](jobs/data-analytics.md)
+
+## People & Recruiting
+
+| Company | Job | Where | Pay | Posted |
+| --- | --- | --- | --- | --- |
+| [AbbVie](https://www.hiringtempo.com/company/abbvie) | [Senior Recruiter, Strategic Recruitment Team (SRT)](https://www.hiringtempo.com/company/abbvie/jobs/senior-recruiter-strategic-recruitment-team-srt-5ad292c4) | Chicago |  | Dec 17 |
+| [AbbVie](https://www.hiringtempo.com/company/abbvie) | [Senior Sourcer, Talent Acquisition](https://www.hiringtempo.com/company/abbvie/jobs/senior-sourcer-talent-acquisition-fba43343) | Irvine, CA |  | Dec 17 |
+| [Verkada](https://www.hiringtempo.com/company/verkada) | [Associate Recruiter - Marketing](https://www.hiringtempo.com/company/verkada/jobs/associate-recruiter-marketing-7042b166) | San Mateo | $70K to $110K | Dec 17 |
+| [Relativity Space](https://www.hiringtempo.com/company/relativity) | [Senior Recruiter, Internal Mobility & Contingent Workforce](https://www.hiringtempo.com/company/relativity/jobs/senior-recruiter-internal-mobility-contingent-workforce-0d1d6350) | Long Beach, CA |  | Dec 17 |
+| [Cornerstone Building Brands](https://www.hiringtempo.com/company/cornerstone-building-brands) | [Human Resources Business Partner - Onsite](https://www.hiringtempo.com/company/cornerstone-building-brands/jobs/human-resources-business-partner-onsite-7d880669) | Auburn, WA |  | Dec 17 |
+| [Samsara](https://www.hiringtempo.com/company/samsara) | [Technical Recruiter](https://www.hiringtempo.com/company/samsara/jobs/technical-recruiter-bb376335) | Remote | $86.3K to $130.5K | Dec 17 |
+| [Mistral AI](https://www.hiringtempo.com/company/mistral) | [Talent Acquisition, Solutions](https://www.hiringtempo.com/company/mistral/jobs/talent-acquisition-solutions-46045c4f) | Palo Alto |  | Dec 17 |
+| [Axiom Space](https://www.hiringtempo.com/company/axiomspace) | [Senior Recruiter](https://www.hiringtempo.com/company/axiomspace/jobs/senior-recruiter-2baaca0d) | Houston |  | Dec 18 |
+| [monday.com](https://www.hiringtempo.com/company/monday) | [People Operations Specialist](https://www.hiringtempo.com/company/monday/jobs/people-operations-specialist-5cd25a2d) | NYC | $65K to $115K | Dec 17 |
+| [CookUnity](https://www.hiringtempo.com/company/cookunity) | [Chef Recruiting Associate](https://www.hiringtempo.com/company/cookunity/jobs/chef-recruiting-associate-ea4e861a) | Remote | $90K | Dec 17 |
+| [Planet Labs](https://www.hiringtempo.com/company/planet-labs) | [Intern, Human Resources & Tech Enablement](https://www.hiringtempo.com/company/planet-labs/jobs/intern-human-resources-tech-enablement-0ed7a5ee) | SF |  | Dec 17 |
+| [Northwood Space](https://www.hiringtempo.com/company/northwoodspace) | [Technical Recruiter](https://www.hiringtempo.com/company/northwoodspace/jobs/technical-recruiter-f66e1da9) | Torrance, CA | $115K to $145K | Dec 17 |
+| [Samsung Semiconductor](https://www.hiringtempo.com/company/samsungsemiconductor) | [Human Resources Business Partner](https://www.hiringtempo.com/company/samsungsemiconductor/jobs/human-resources-business-partner-bd256637) | San Jose | $141K to $219K | Dec 17 |
+| [Riveron](https://www.hiringtempo.com/company/riveron) | [Human Resources Business Partner](https://www.hiringtempo.com/company/riveron/jobs/human-resources-business-partner-2be1294b) | Chicago | $100K to $150K | Dec 17 |
+| [FuriosaAI](https://www.hiringtempo.com/company/furiosaai) | [Founding People Operations Generalist - US](https://www.hiringtempo.com/company/furiosaai/jobs/founding-people-operations-generalist-us-2eb2028b) | Santa Clara |  | Dec 18 |
+| [TensorWave](https://www.hiringtempo.com/company/tensorwave) | [Senior Data Analyst, Recruiting Analytics](https://www.hiringtempo.com/company/tensorwave/jobs/senior-data-analyst-recruiting-analytics-e820a390) | Las Vegas, NV |  | Dec 17 |
+| [Brain Co.](https://www.hiringtempo.com/company/brainco) | [Full Cycle Recruiter, Business & Product](https://www.hiringtempo.com/company/brainco/jobs/full-cycle-recruiter-business-product-63101bf0) | SF | $150K to $200K | Dec 17 |
+| [Aaru](https://www.hiringtempo.com/company/aaru) | [GTM Recruiter](https://www.hiringtempo.com/company/aaru/jobs/gtm-recruiter-b4c7132f) | NYC |  | Dec 17 |
+| [Scribe](https://www.hiringtempo.com/company/scribe) | [Senior Technical Recruiter (Product, Design, Data)](https://www.hiringtempo.com/company/scribe/jobs/senior-technical-recruiter-product-design-data-cdab0dec) | SF | $125K to $205K | Dec 17 |
+| [Lattice](https://www.hiringtempo.com/company/lattice) | [Recruiter](https://www.hiringtempo.com/company/lattice/jobs/recruiter-e371a8fe) | Remote | $109K to $136.5K | Dec 17 |
+
+[See all 24 new jobs in People & Recruiting](jobs/people-recruiting.md)
 
 ## More jobs
 
 | Company | Job | Where | Pay | Posted |
 | --- | --- | --- | --- | --- |
-| [Oracle](https://www.hiringtempo.com/company/oracle) | [Director, Clinical Terminology](https://www.hiringtempo.com/company/oracle/jobs/director-clinical-terminology-51f22e5e) | United States |  | Dec 16 |
-| [Oracle](https://www.hiringtempo.com/company/oracle) | [IC5 Senior Principal Data Center Delivery Program Manager](https://www.hiringtempo.com/company/oracle/jobs/ic5-senior-principal-data-center-delivery-program-manager-674badd9) | United States |  | Dec 16 |
-| [HP](https://www.hiringtempo.com/company/hp) | [International Captain](https://www.hiringtempo.com/company/hp/jobs/international-captain-42f205e8) | Palo Alto |  | Dec 17 |
-| [AECOM](https://www.hiringtempo.com/company/aecom) | [Construction QC/QA Manager](https://www.hiringtempo.com/company/aecom/jobs/construction-qc-qa-manager-0ac545ad) | Salt Lake City |  | Dec 16 |
-| [AECOM](https://www.hiringtempo.com/company/aecom) | [Electrical & Instrumentation Inspector](https://www.hiringtempo.com/company/aecom/jobs/electrical-instrumentation-inspector-2671433a) | Dallas |  | Dec 16 |
-| [Intel](https://www.hiringtempo.com/company/intel) | [Facilities Mechanical Technician](https://www.hiringtempo.com/company/intel/jobs/facilities-mechanical-technician-e554a5cc) | Phoenix |  | Dec 17 |
-| [Intel](https://www.hiringtempo.com/company/intel) | [Facilities Technician Intern](https://www.hiringtempo.com/company/intel/jobs/facilities-technician-intern-3c853860) | Phoenix |  | Dec 17 |
-| [Hewlett Packard Enterprise](https://www.hiringtempo.com/company/hpe) | [Business Planning Manager 2](https://www.hiringtempo.com/company/hpe/jobs/business-planning-manager-2-703b108a) | Sunnyvale |  | Dec 17 |
-| [Hewlett Packard Enterprise](https://www.hiringtempo.com/company/hpe) | [Client Management Leader - Cloud Provider Strategic Cloud](https://www.hiringtempo.com/company/hpe/jobs/client-management-leader-cloud-provider-strategic-cloud-d11863a0) | Sunnyvale |  | Dec 17 |
-| [Salesforce](https://www.hiringtempo.com/company/salesforce) | [Analyst, Federal Affairs](https://www.hiringtempo.com/company/salesforce/jobs/analyst-federal-affairs-6cb61fef) | DC |  | Dec 16 |
-| [Salesforce](https://www.hiringtempo.com/company/salesforce) | [Business Consultant 7](https://www.hiringtempo.com/company/salesforce/jobs/business-consultant-7-d426bb19) | Chicago |  | Dec 16 |
-| [Turner & Townsend](https://www.hiringtempo.com/company/turner-townsend) | [AD Project Manager - Commercial Construction](https://www.hiringtempo.com/company/turner-townsend/jobs/ad-project-manager-commercial-construction-4c655e0f) | SF |  | Dec 16 |
-| [Turner & Townsend](https://www.hiringtempo.com/company/turner-townsend) | [Associate Director - Cost Manager / Quantity Surveyor](https://www.hiringtempo.com/company/turner-townsend/jobs/associate-director-cost-manager-quantity-surveyor-aa3062df) | New Albany, OH |  | Dec 16 |
-| [SpaceX](https://www.hiringtempo.com/company/spacex) | [Fiber Supervisor - 2nd Shift](https://www.hiringtempo.com/company/spacex/jobs/fiber-supervisor-2nd-shift-ec22571f) | Starbase, TX |  | Dec 16 |
-| [SpaceX](https://www.hiringtempo.com/company/spacex) | [Food Services Specialist](https://www.hiringtempo.com/company/spacex/jobs/food-services-specialist-52616f58) | Vandenberg, CA |  | Dec 16 |
-| [DoorDash](https://www.hiringtempo.com/company/doordashusa) | [Representative, Marketplace Quality](https://www.hiringtempo.com/company/doordashusa/jobs/representative-marketplace-quality-bc5edc9b) | Tempe, AZ |  | Dec 17 |
-| [DoorDash](https://www.hiringtempo.com/company/doordashusa) | [Associate, Retail Partnerships](https://www.hiringtempo.com/company/doordashusa/jobs/associate-retail-partnerships-a9ffb773) | 4 US cities |  | Dec 16 |
-| [Airbnb](https://www.hiringtempo.com/company/airbnb) | [Market Associate](https://www.hiringtempo.com/company/airbnb/jobs/market-associate-d1641d77) | US | $88K to $103K | Dec 16 |
-| [Airbnb](https://www.hiringtempo.com/company/airbnb) | [Market Manager](https://www.hiringtempo.com/company/airbnb/jobs/market-manager-e3921adf) | Tennessee | $111K to $123K | Dec 16 |
-| [GE Vernova](https://www.hiringtempo.com/company/gevernova) | [Global MSD Fulfillment Team Lead](https://www.hiringtempo.com/company/gevernova/jobs/global-msd-fulfillment-team-lead-8d989dea) | Atlanta |  | Dec 17 |
+| [Oracle](https://www.hiringtempo.com/company/oracle) | [Program Manager 3](https://www.hiringtempo.com/company/oracle/jobs/program-manager-3-4844608c) | Austin / Nashville |  | Dec 17 |
+| [HP](https://www.hiringtempo.com/company/hp) | [ACS Senior Director of System Management, 3LS and Quality](https://www.hiringtempo.com/company/hp/jobs/acs-senior-director-of-system-management-3ls-and-quality-d3948b43) | Spring, TX |  | Dec 18 |
+| [HP](https://www.hiringtempo.com/company/hp) | [Competitive Intelligence Lead - Personal Systems Strategy](https://www.hiringtempo.com/company/hp/jobs/competitive-intelligence-lead-personal-systems-strategy-c75a4edd) | Palo Alto |  | Dec 18 |
+| [AECOM](https://www.hiringtempo.com/company/aecom) | [Airport Concessions Construction Project Manager](https://www.hiringtempo.com/company/aecom/jobs/airport-concessions-construction-project-manager-13cd9641) | Orlando, FL |  | Dec 17 |
+| [AECOM](https://www.hiringtempo.com/company/aecom) | [CAD Specialist III](https://www.hiringtempo.com/company/aecom/jobs/cad-specialist-iii-ae201042) | Traverse City, MI |  | Dec 17 |
+| [Intel](https://www.hiringtempo.com/company/intel) | [Real Estate and Workplace Services Global Dining Program Owner](https://www.hiringtempo.com/company/intel/jobs/real-estate-and-workplace-services-global-dining-program-own-4507ff93) | Santa Clara |  | Dec 18 |
+| [Intel](https://www.hiringtempo.com/company/intel) | [Real Estate and Workplace Services Global Program Owner](https://www.hiringtempo.com/company/intel/jobs/real-estate-and-workplace-services-global-program-owner-fe85ccfc) | US, Oregon, Hillsboro |  | Dec 18 |
+| [Hewlett Packard Enterprise](https://www.hiringtempo.com/company/hpe) | [Customer Engagement Advisor, Silicon Valley Customer Innovation Center](https://www.hiringtempo.com/company/hpe/jobs/customer-engagement-advisor-silicon-valley-customer-innovati-2e87ca07) | San Jose / Sunnyvale |  | Dec 18 |
+| [Hewlett Packard Enterprise](https://www.hiringtempo.com/company/hpe) | [Global SE Lab Technician Services Manager](https://www.hiringtempo.com/company/hpe/jobs/global-se-lab-technician-services-manager-6ce9d7f9) | Sunnyvale |  | Dec 18 |
+| [Salesforce](https://www.hiringtempo.com/company/salesforce) | [Community Manager, Recognition Programs](https://www.hiringtempo.com/company/salesforce/jobs/community-manager-recognition-programs-dd46f865) | Atlanta |  | Dec 17 |
+| [Salesforce](https://www.hiringtempo.com/company/salesforce) | [Data Quality & Reliability Lead, Media Intelligence](https://www.hiringtempo.com/company/salesforce/jobs/data-quality-reliability-lead-media-intelligence-977ec1d6) | Seattle |  | Dec 17 |
+| [Turner & Townsend](https://www.hiringtempo.com/company/turner-townsend) | [Assistant Project Manager - Construction Management](https://www.hiringtempo.com/company/turner-townsend/jobs/assistant-project-manager-construction-management-f687ad05) | SF |  | Dec 17 |
+| [Turner & Townsend](https://www.hiringtempo.com/company/turner-townsend) | [Associate Director - Construction Cost Manager / Quantity Surveyor](https://www.hiringtempo.com/company/turner-townsend/jobs/associate-director-construction-cost-manager-quantity-survey-43879989) | Seattle |  | Dec 17 |
+| [SpaceX](https://www.hiringtempo.com/company/spacex) | [Combo Welder, Travel](https://www.hiringtempo.com/company/spacex/jobs/combo-welder-travel-aa6248d8) | Cape Canaveral, FL |  | Dec 18 |
+| [SpaceX](https://www.hiringtempo.com/company/spacex) | [Combo Welder, Mobile Construction - Multiple Shifts](https://www.hiringtempo.com/company/spacex/jobs/combo-welder-mobile-construction-multiple-shifts-bb8cc50b) | Cape Canaveral, FL |  | Dec 17 |
+| [DoorDash](https://www.hiringtempo.com/company/doordashusa) | [Manager, Retail Partnerships](https://www.hiringtempo.com/company/doordashusa/jobs/manager-retail-partnerships-f7d33933) | 6 US cities |  | Dec 18 |
+| [DoorDash](https://www.hiringtempo.com/company/doordashusa) | [Assistant Site Manager - \[NAS-1\]](https://www.hiringtempo.com/company/doordashusa/jobs/assistant-site-manager-nas-1-8a8476e7) | Nashville |  | Dec 17 |
+| [Airbnb](https://www.hiringtempo.com/company/airbnb) | [Complex Claims Manager](https://www.hiringtempo.com/company/airbnb/jobs/complex-claims-manager-9f8b3025) | SF | $100K to $115K | Dec 17 |
+| [GE Vernova](https://www.hiringtempo.com/company/gevernova) | [Cariste - Réception et expédition](https://www.hiringtempo.com/company/gevernova/jobs/cariste-r-ception-et-exp-dition-642f9b51) | Longueuil QC CA 2 |  | Dec 18 |
+| [GE Vernova](https://www.hiringtempo.com/company/gevernova) | [CNC Machinist - VTL Operator](https://www.hiringtempo.com/company/gevernova/jobs/cnc-machinist-vtl-operator-708a067b) | Erlanger |  | Dec 18 |
 
-[See all 807 new jobs in More jobs](jobs/other.md)
+[See all 697 new jobs in More jobs](jobs/other.md)
 
 ---
 
