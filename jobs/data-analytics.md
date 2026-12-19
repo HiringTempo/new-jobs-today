@@ -1,40 +1,32 @@
 # New jobs today: Data & Analytics
 
-**29 new jobs** in the United States, posted yesterday or today. Last updated Friday, Dec 18, 2026.
+**21 new jobs** in the United States, posted yesterday or today. Last updated Saturday, Dec 19, 2026.
 
 [Back to all teams](../README.md)
 
 | Company | Job | Where | Pay | Posted |
 | --- | --- | --- | --- | --- |
-| [AbbVie](https://www.hiringtempo.com/company/abbvie) | [Associate Manager - Omnichannel Analytics](https://www.hiringtempo.com/company/abbvie/jobs/associate-manager-omnichannel-analytics-19ae01a5) | Mettawa, IL |  | Dec 17 |
-| [AbbVie](https://www.hiringtempo.com/company/abbvie) | [Lead BI and Analytics Engineer](https://www.hiringtempo.com/company/abbvie/jobs/lead-bi-and-analytics-engineer-ef5cf55e) | Mettawa, IL |  | Dec 17 |
-| [AbbVie](https://www.hiringtempo.com/company/abbvie) | [Manager Analytics - Oncology](https://www.hiringtempo.com/company/abbvie/jobs/manager-analytics-oncology-abf7c835) | Mettawa, IL |  | Dec 17 |
-| [Applied Materials](https://www.hiringtempo.com/company/appliedmaterials) | [Summer 2027 AI/Machine Learning Engineering Intern- Master's/PhD (Santa Clara, CA)](https://www.hiringtempo.com/company/appliedmaterials/jobs/summer-2027-ai-machine-learning-engineering-intern-master-s-3e69bc7e) | Santa Clara |  | Dec 17 |
-| [BetterHelp](https://www.hiringtempo.com/company/betterhelp) | [Staff Data Engineer](https://www.hiringtempo.com/company/betterhelp/jobs/staff-data-engineer-c1c94765) | Remote | $180K to $240K | Dec 17 |
-| [Bill.com](https://www.hiringtempo.com/company/billcom) | [Principal Product Data Analyst](https://www.hiringtempo.com/company/billcom/jobs/principal-product-data-analyst-83733cc1) | United States |  | Dec 17 |
-| [Bounteous](https://www.hiringtempo.com/company/bounteous) | [Experimentation Manager](https://www.hiringtempo.com/company/bounteous/jobs/experimentation-manager-63115e43) | Dallas |  | Dec 17 |
-| [Commonwealth Fusion Systems](https://www.hiringtempo.com/company/cfsenergy) | [Senior Power Business Research and Analytics Manager](https://www.hiringtempo.com/company/cfsenergy/jobs/senior-power-business-research-and-analytics-manager-abc0a517) | Devens, MA | $134K to $205K | Dec 17 |
-| [FanDuel](https://www.hiringtempo.com/company/fanduel) | [Senior Machine Learning Engineer](https://www.hiringtempo.com/company/fanduel/jobs/senior-machine-learning-engineer-561e774f) | Atlanta | $138K to $173K | Dec 17 |
-| [fomo](https://www.hiringtempo.com/company/fomo-labs) | [Staff Data Scientist](https://www.hiringtempo.com/company/fomo-labs/jobs/staff-data-scientist-fabd7f09) | NYC | $275K to $325K | Dec 17 |
+| [Arcadia](https://www.hiringtempo.com/company/arcadia) | [Senior Director of Data Engineering](https://www.hiringtempo.com/company/arcadia/jobs/senior-director-of-data-engineering-3c5673ab) | Remote | $200K to $240K | Dec 18 |
+| [Cohere Health](https://www.hiringtempo.com/company/coherehealth) | [Sr. Data Scientist](https://www.hiringtempo.com/company/coherehealth/jobs/sr-data-scientist-602168ab) | United States | $135K to $155K | Dec 18 |
+| [Doma](https://www.hiringtempo.com/company/doma) | [Senior Data Analyst](https://www.hiringtempo.com/company/doma/jobs/senior-data-analyst-7c7c4435) | Remote | $92K to $120K | Dec 18 |
+| [Duranta](https://www.hiringtempo.com/company/getduranta) | [AI Data Engineer](https://www.hiringtempo.com/company/getduranta/jobs/ai-data-engineer-af3299c2) | Seattle / Toronto | $140K to $200K | Dec 19 |
+| [FanDuel](https://www.hiringtempo.com/company/fanduel) | [Media Analytics Manager](https://www.hiringtempo.com/company/fanduel/jobs/media-analytics-manager-586bdf3f) | 3 US cities | $126K to $158K | Dec 18 |
+| [Flatiron Health](https://www.hiringtempo.com/company/flatironhealth) | [Applied AI Data Scientist](https://www.hiringtempo.com/company/flatironhealth/jobs/applied-ai-data-scientist-5e39f075) | NY office | $139.2K to $191.4K | Dec 18 |
+| [General Motors](https://www.hiringtempo.com/company/gm) | [Energy Procurement Analytics and Demand Management Lead](https://www.hiringtempo.com/company/gm/jobs/energy-procurement-analytics-and-demand-management-lead-30e7af24) | Warren, MI |  | Dec 19 |
 | [General Motors](https://www.hiringtempo.com/company/gm) | [Staff Data Engineer - Agentic AI & Databricks](https://www.hiringtempo.com/company/gm/jobs/staff-data-engineer-agentic-ai-databricks-4c9994fe) | Austin |  | Dec 18 |
-| [Hasbro](https://www.hiringtempo.com/company/hasbro) | [Manager, Logistics Data & Analytics](https://www.hiringtempo.com/company/hasbro/jobs/manager-logistics-data-analytics-96b19106) | Boston | $110.5K to $165.8K | Dec 17 |
-| [Hopper](https://www.hiringtempo.com/company/hopper) | [Staff Machine Learning Engineer, Pricing and Customization](https://www.hiringtempo.com/company/hopper/jobs/staff-machine-learning-engineer-pricing-and-customization-b07ad5b1) | Remote | $250K to $300K | Dec 17 |
+| [Goldman Sachs](https://www.hiringtempo.com/company/goldmansachs) | [The Core Engineering, Shared Services, Data Engineering, Associate, Dallas:](https://www.hiringtempo.com/company/goldmansachs/jobs/the-core-engineering-shared-services-data-engineering-associ-8eee1919) | Dallas |  | Dec 19 |
 | [HP](https://www.hiringtempo.com/company/hp) | [Data Engineer](https://www.hiringtempo.com/company/hp/jobs/data-engineer-9f93d28c) | Palo Alto |  | Dec 18 |
-| [Lyft](https://www.hiringtempo.com/company/lyft) | [Staff Data Scientist, Rider Experience](https://www.hiringtempo.com/company/lyft/jobs/staff-data-scientist-rider-experience-de41b40b) | NYC | $176K to $220K | Dec 17 |
-| [Lyft](https://www.hiringtempo.com/company/lyft) | [Staff Data Scientist, Rider Experience](https://www.hiringtempo.com/company/lyft/jobs/staff-data-scientist-rider-experience-45c9ef76) | SF | $176K to $220K | Dec 17 |
-| [NielsenIQ](https://www.hiringtempo.com/company/nielseniq) | [Senior Data Scientist](https://www.hiringtempo.com/company/nielseniq/jobs/senior-data-scientist-84a1e0e2) | Chicago |  | Dec 17 |
-| [Peak Credit Union](https://www.hiringtempo.com/company/peakcreditunion) | [Data Engineer 2](https://www.hiringtempo.com/company/peakcreditunion/jobs/data-engineer-2-6e1eed57) | United States | $106.6K to $159.8K | Dec 17 |
-| [Plaid](https://www.hiringtempo.com/company/plaid) | [Senior Data Scientist - ML Forecasting](https://www.hiringtempo.com/company/plaid/jobs/senior-data-scientist-ml-forecasting-bdd8d81a) | NYC | $190.8K to $262.8K | Dec 17 |
-| [Power Digital](https://www.hiringtempo.com/company/powerdigital) | [Analytics Account Director, Healthcare](https://www.hiringtempo.com/company/powerdigital/jobs/analytics-account-director-healthcare-65920380) | Remote |  | Dec 17 |
-| [Roblox](https://www.hiringtempo.com/company/roblox) | [\[2027\] Analytics Data Product Intern](https://www.hiringtempo.com/company/roblox/jobs/2027-analytics-data-product-intern-f58ff46f) | San Mateo |  | Dec 17 |
-| [RVO Health](https://www.hiringtempo.com/company/rvohealth) | [Data Analyst](https://www.hiringtempo.com/company/rvohealth/jobs/data-analyst-8a1309e2) | Remote | $70K to $95K | Dec 17 |
-| [Strive Health](https://www.hiringtempo.com/company/strivehealth) | [Sr. Associate, Network Analytics & Performance](https://www.hiringtempo.com/company/strivehealth/jobs/sr-associate-network-analytics-performance-8f5e9682) | Denver | $74K to $90K | Dec 17 |
-| [StubHub](https://www.hiringtempo.com/company/stubhub) | [Analytics Engineer I - FinTech](https://www.hiringtempo.com/company/stubhub/jobs/analytics-engineer-i-fintech-933aefe5) | NYC | $120K to $180K | Dec 17 |
-| [Unity](https://www.hiringtempo.com/company/unity) | [Staff Machine Learning Engineer](https://www.hiringtempo.com/company/unity/jobs/staff-machine-learning-engineer-b6d59d57) | Mountain View |  | Dec 17 |
-| [Xometry](https://www.hiringtempo.com/company/xometry) | [Data Science Analyst II, Product Analytics](https://www.hiringtempo.com/company/xometry/jobs/data-science-analyst-ii-product-analytics-311c34dd) | Denver | $100K to $130K | Dec 17 |
-| [Xometry](https://www.hiringtempo.com/company/xometry) | [Data Science Analyst II, Product Analytics](https://www.hiringtempo.com/company/xometry/jobs/data-science-analyst-ii-product-analytics-d2332640) | Waltham, MA | $100K to $130K | Dec 17 |
-| [Xometry](https://www.hiringtempo.com/company/xometry) | [Data Science Analyst II, Product Analytics](https://www.hiringtempo.com/company/xometry/jobs/data-science-analyst-ii-product-analytics-1574c269) | Lexington, KY |  | Dec 17 |
-| [Xometry](https://www.hiringtempo.com/company/xometry) | [Data Science Analyst II, Product Analytics](https://www.hiringtempo.com/company/xometry/jobs/data-science-analyst-ii-product-analytics-2d70d90c) | North Bethesda, MD | $100K to $130K | Dec 17 |
+| [Ibotta](https://www.hiringtempo.com/company/ibotta) | [Decision Scientist](https://www.hiringtempo.com/company/ibotta/jobs/decision-scientist-d566b84b) | Denver | $89K to $101K | Dec 18 |
+| [Ibotta](https://www.hiringtempo.com/company/ibotta) | [Senior Decision Scientist](https://www.hiringtempo.com/company/ibotta/jobs/senior-decision-scientist-4ebb749a) | Denver | $97K to $118K | Dec 18 |
+| [Interplay Learning](https://www.hiringtempo.com/company/interplaylearning) | [Director of Data Analytics and AI](https://www.hiringtempo.com/company/interplaylearning/jobs/director-of-data-analytics-and-ai-710bd08b) | Remote |  | Dec 18 |
+| [NielsenIQ](https://www.hiringtempo.com/company/nielseniq) | [Client Manager - Insights and Analytics](https://www.hiringtempo.com/company/nielseniq/jobs/client-manager-insights-and-analytics-e61d3952) | Remote |  | Dec 18 |
+| [NVIDIA](https://www.hiringtempo.com/company/nvidia) | [Senior Physical AI Data Engineer](https://www.hiringtempo.com/company/nvidia/jobs/senior-physical-ai-data-engineer-39a84bec) | Santa Clara |  | Dec 19 |
+| [Pearl Health](https://www.hiringtempo.com/company/pearlhealth) | [Principal Data Analyst](https://www.hiringtempo.com/company/pearlhealth/jobs/principal-data-analyst-659abc7d) | Remote | $230K to $275K | Dec 18 |
+| [Root Insurance](https://www.hiringtempo.com/company/joinroot) | [Staff Data Scientist / ML Engineer](https://www.hiringtempo.com/company/joinroot/jobs/staff-data-scientist-ml-engineer-c74992d1) | Remote |  | Dec 18 |
+| [SoundCloud](https://www.hiringtempo.com/company/soundcloud71) | [Director, Data Science & Analytics](https://www.hiringtempo.com/company/soundcloud71/jobs/director-data-science-analytics-b17d2292) | NYC | $230K to $270K | Dec 18 |
+| [Tanium](https://www.hiringtempo.com/company/tanium) | [AI Data Scientist Intern - Summer 2027](https://www.hiringtempo.com/company/tanium/jobs/ai-data-scientist-intern-summer-2027-2ea018ae) | Durham, NC (Hybrid) |  | Dec 18 |
+| [Toast](https://www.hiringtempo.com/company/toast) | [Senior Analytics Engineer, Product Analytics](https://www.hiringtempo.com/company/toast/jobs/senior-analytics-engineer-product-analytics-3018ad1e) | Remote |  | Dec 18 |
+| [UnitX](https://www.hiringtempo.com/company/unitxlabs) | [Machine Learning Engineer](https://www.hiringtempo.com/company/unitxlabs/jobs/machine-learning-engineer-6a232f06) | Milpitas, CA - HQ |  | Dec 18 |
 
 ---
 

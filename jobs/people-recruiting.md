@@ -1,35 +1,37 @@
 # New jobs today: People & Recruiting
 
-**24 new jobs** in the United States, posted yesterday or today. Last updated Friday, Dec 18, 2026.
+**26 new jobs** in the United States, posted yesterday or today. Last updated Saturday, Dec 19, 2026.
 
 [Back to all teams](../README.md)
 
 | Company | Job | Where | Pay | Posted |
 | --- | --- | --- | --- | --- |
-| [Aaru](https://www.hiringtempo.com/company/aaru) | [GTM Recruiter](https://www.hiringtempo.com/company/aaru/jobs/gtm-recruiter-b4c7132f) | NYC |  | Dec 17 |
-| [AbbVie](https://www.hiringtempo.com/company/abbvie) | [Senior Recruiter, Strategic Recruitment Team (SRT)](https://www.hiringtempo.com/company/abbvie/jobs/senior-recruiter-strategic-recruitment-team-srt-5ad292c4) | Chicago |  | Dec 17 |
-| [AbbVie](https://www.hiringtempo.com/company/abbvie) | [Senior Sourcer, Talent Acquisition](https://www.hiringtempo.com/company/abbvie/jobs/senior-sourcer-talent-acquisition-fba43343) | Irvine, CA |  | Dec 17 |
-| [AbbVie](https://www.hiringtempo.com/company/abbvie) | [Senior Sourcer, Talent Acquisition](https://www.hiringtempo.com/company/abbvie/jobs/senior-sourcer-talent-acquisition-bebd29b1) | Chicago |  | Dec 17 |
-| [ALSO](https://www.hiringtempo.com/company/ridealso) | [Director of People Operations](https://www.hiringtempo.com/company/ridealso/jobs/director-of-people-operations-51fa07b2) | Palo Alto | $180K to $230K | Dec 17 |
+| [Allen Institute for AI](https://www.hiringtempo.com/company/allenai) | [Recruiting Coordinator, Temporary](https://www.hiringtempo.com/company/allenai/jobs/recruiting-coordinator-temporary-bc23254f) | Seattle | $59K to $88.5K | Dec 18 |
+| [Anthropic](https://www.hiringtempo.com/company/anthropic) | [Recruiter, Public Sector](https://www.hiringtempo.com/company/anthropic/jobs/recruiter-public-sector-28506075) | DC | $240K | Dec 18 |
+| [AnySignal](https://www.hiringtempo.com/company/anysignal) | [People Operations Coordinator](https://www.hiringtempo.com/company/anysignal/jobs/people-operations-coordinator-a5b7c238) | LA | $90K to $110K | Dec 18 |
+| [AnySignal](https://www.hiringtempo.com/company/anysignal) | [Senior Technical Recruiter](https://www.hiringtempo.com/company/anysignal/jobs/senior-technical-recruiter-967e80ea) | LA | $130K to $170K | Dec 18 |
+| [AnySignal](https://www.hiringtempo.com/company/anysignal) | [Technical Recruiting Lead](https://www.hiringtempo.com/company/anysignal/jobs/technical-recruiting-lead-4fc0c9e4) | LA | $160K to $200K | Dec 18 |
+| [Appian](https://www.hiringtempo.com/company/appian) | [Senior Talent Acquisition Partner](https://www.hiringtempo.com/company/appian/jobs/senior-talent-acquisition-partner-5de45dc0) | McLean, VA | $75K to $175K | Dec 18 |
+| [Apptronik](https://www.hiringtempo.com/company/apptronik) | [Talent Acquisition Partner](https://www.hiringtempo.com/company/apptronik/jobs/talent-acquisition-partner-defd3309) | Austin |  | Dec 18 |
 | [Axiom Space](https://www.hiringtempo.com/company/axiomspace) | [Senior Recruiter](https://www.hiringtempo.com/company/axiomspace/jobs/senior-recruiter-2baaca0d) | Houston |  | Dec 18 |
-| [Brain Co.](https://www.hiringtempo.com/company/brainco) | [Full Cycle Recruiter, Business & Product](https://www.hiringtempo.com/company/brainco/jobs/full-cycle-recruiter-business-product-63101bf0) | SF | $150K to $200K | Dec 17 |
-| [CookUnity](https://www.hiringtempo.com/company/cookunity) | [Chef Recruiting Associate](https://www.hiringtempo.com/company/cookunity/jobs/chef-recruiting-associate-ea4e861a) | Remote | $90K | Dec 17 |
-| [Cornerstone Building Brands](https://www.hiringtempo.com/company/cornerstone-building-brands) | [Human Resources Business Partner - Onsite](https://www.hiringtempo.com/company/cornerstone-building-brands/jobs/human-resources-business-partner-onsite-7d880669) | Auburn, WA |  | Dec 17 |
+| [Coinbase](https://www.hiringtempo.com/company/coinbase) | [People Operations Associate Generalist](https://www.hiringtempo.com/company/coinbase/jobs/people-operations-associate-generalist-cb7ce8de) | Remote |  | Dec 18 |
 | [FuriosaAI](https://www.hiringtempo.com/company/furiosaai) | [Founding People Operations Generalist - US](https://www.hiringtempo.com/company/furiosaai/jobs/founding-people-operations-generalist-us-2eb2028b) | Santa Clara |  | Dec 18 |
-| [Lattice](https://www.hiringtempo.com/company/lattice) | [Recruiter](https://www.hiringtempo.com/company/lattice/jobs/recruiter-e371a8fe) | Remote | $109K to $136.5K | Dec 17 |
-| [Mistral AI](https://www.hiringtempo.com/company/mistral) | [Talent Acquisition, Solutions](https://www.hiringtempo.com/company/mistral/jobs/talent-acquisition-solutions-46045c4f) | Palo Alto |  | Dec 17 |
-| [monday.com](https://www.hiringtempo.com/company/monday) | [People Operations Specialist](https://www.hiringtempo.com/company/monday/jobs/people-operations-specialist-5cd25a2d) | NYC | $65K to $115K | Dec 17 |
-| [Northwood Space](https://www.hiringtempo.com/company/northwoodspace) | [Technical Recruiter](https://www.hiringtempo.com/company/northwoodspace/jobs/technical-recruiter-f66e1da9) | Torrance, CA | $115K to $145K | Dec 17 |
-| [Planet Labs](https://www.hiringtempo.com/company/planet-labs) | [Intern, Human Resources & Tech Enablement](https://www.hiringtempo.com/company/planet-labs/jobs/intern-human-resources-tech-enablement-0ed7a5ee) | SF |  | Dec 17 |
-| [Radical Numerics](https://www.hiringtempo.com/company/radicalnumerics) | [Technical Recruiter](https://www.hiringtempo.com/company/radicalnumerics/jobs/technical-recruiter-99bba991) | SF |  | Dec 17 |
-| [Relativity Space](https://www.hiringtempo.com/company/relativity) | [Senior Recruiter, Internal Mobility & Contingent Workforce](https://www.hiringtempo.com/company/relativity/jobs/senior-recruiter-internal-mobility-contingent-workforce-0d1d6350) | Long Beach, CA |  | Dec 17 |
-| [Riveron](https://www.hiringtempo.com/company/riveron) | [Human Resources Business Partner](https://www.hiringtempo.com/company/riveron/jobs/human-resources-business-partner-2be1294b) | Chicago | $100K to $150K | Dec 17 |
-| [Samsara](https://www.hiringtempo.com/company/samsara) | [Technical Recruiter](https://www.hiringtempo.com/company/samsara/jobs/technical-recruiter-bb376335) | Remote | $86.3K to $130.5K | Dec 17 |
-| [Samsung Semiconductor](https://www.hiringtempo.com/company/samsungsemiconductor) | [Human Resources Business Partner](https://www.hiringtempo.com/company/samsungsemiconductor/jobs/human-resources-business-partner-bd256637) | San Jose | $141K to $219K | Dec 17 |
-| [Scribe](https://www.hiringtempo.com/company/scribe) | [Senior Technical Recruiter (Product, Design, Data)](https://www.hiringtempo.com/company/scribe/jobs/senior-technical-recruiter-product-design-data-cdab0dec) | SF | $125K to $205K | Dec 17 |
-| [Standard Bots](https://www.hiringtempo.com/company/standardbots) | [On-Site HR Business Partner - Glen Cove](https://www.hiringtempo.com/company/standardbots/jobs/on-site-hr-business-partner-glen-cove-27b4845a) | Glen Cove, NY | $138K to $166.5K | Dec 17 |
-| [TensorWave](https://www.hiringtempo.com/company/tensorwave) | [Senior Data Analyst, Recruiting Analytics](https://www.hiringtempo.com/company/tensorwave/jobs/senior-data-analyst-recruiting-analytics-e820a390) | Las Vegas, NV |  | Dec 17 |
-| [Verkada](https://www.hiringtempo.com/company/verkada) | [Associate Recruiter - Marketing](https://www.hiringtempo.com/company/verkada/jobs/associate-recruiter-marketing-7042b166) | San Mateo | $70K to $110K | Dec 17 |
+| [Heritage Holding](https://www.hiringtempo.com/company/heritage-holding) | [Talent Acquisition Specialist](https://www.hiringtempo.com/company/heritage-holding/jobs/talent-acquisition-specialist-0af3ab50) | Boston |  | Dec 18 |
+| [HighLevel](https://www.hiringtempo.com/company/gohighlevel) | [People Operations Lead](https://www.hiringtempo.com/company/gohighlevel/jobs/people-operations-lead-4b3e4f38) | Remote |  | Dec 19 |
+| [NFL](https://www.hiringtempo.com/company/nfl) | [Manager, Human Resources](https://www.hiringtempo.com/company/nfl/jobs/manager-human-resources-ec146bcc) | Inglewood, CA |  | Dec 18 |
+| [OpenAI](https://www.hiringtempo.com/company/openai) | [Executive Recruiter, AMER](https://www.hiringtempo.com/company/openai/jobs/executive-recruiter-amer-0ddb0499) | SF | $216K to $295K | Dec 18 |
+| [Percepta](https://www.hiringtempo.com/company/percepta) | [People Operations Specialist](https://www.hiringtempo.com/company/percepta/jobs/people-operations-specialist-6dbfd0aa) | NYC | $120K to $160K | Dec 18 |
+| [Percepta](https://www.hiringtempo.com/company/percepta) | [People Partner](https://www.hiringtempo.com/company/percepta/jobs/people-partner-094f40a6) | NYC | $200K to $250K | Dec 18 |
+| [Perplexity](https://www.hiringtempo.com/company/perplexity) | [Sr. Technical Recruiter](https://www.hiringtempo.com/company/perplexity/jobs/sr-technical-recruiter-3a546fbb) | NYC | $165K to $200K | Dec 18 |
+| [Precision AQ](https://www.hiringtempo.com/company/precisionaq) | [Vice President, Human Resources](https://www.hiringtempo.com/company/precisionaq/jobs/vice-president-human-resources-15d5350a) | Remote |  | Dec 18 |
+| [Precision Medicine Group](https://www.hiringtempo.com/company/precisionmedicinegroup) | [Vice President, Human Resources](https://www.hiringtempo.com/company/precisionmedicinegroup/jobs/vice-president-human-resources-d5ee7435) | Remote |  | Dec 18 |
+| [Rescale](https://www.hiringtempo.com/company/rescale) | [Recruiter, GTM](https://www.hiringtempo.com/company/rescale/jobs/recruiter-gtm-fc14aa70) | Remote | $121.5K to $178.7K | Dec 18 |
+| [StubHub](https://www.hiringtempo.com/company/stubhub) | [Senior Recruiter II](https://www.hiringtempo.com/company/stubhub/jobs/senior-recruiter-ii-62664b3e) | LA | $165K to $180K | Dec 18 |
+| [Tennr](https://www.hiringtempo.com/company/tennr) | [Senior Technical Talent Acquisition Partner](https://www.hiringtempo.com/company/tennr/jobs/senior-technical-talent-acquisition-partner-9bc8cb34) | NYC | $150K to $200K | Dec 18 |
+| [The Wonderful Company](https://www.hiringtempo.com/company/the-wonderful-company) | [Global Human Resources Manager](https://www.hiringtempo.com/company/the-wonderful-company/jobs/global-human-resources-manager-80499797) | LA |  | Dec 18 |
+| [Vast.ai](https://www.hiringtempo.com/company/vastai) | [Head of People](https://www.hiringtempo.com/company/vastai/jobs/head-of-people-c2733807) | LA |  | Dec 18 |
+| [Voya Energy](https://www.hiringtempo.com/company/voya-energy) | [People Operations Partner](https://www.hiringtempo.com/company/voya-energy/jobs/people-operations-partner-3e1cc52c) | Hayward | $140K to $165K | Dec 18 |
+| [Voya Energy](https://www.hiringtempo.com/company/voya-energy) | [Senior Technical Recruiter (Contract)](https://www.hiringtempo.com/company/voya-energy/jobs/senior-technical-recruiter-contract-a11430a8) | Remote | $50 to $80 an hour | Dec 18 |
 
 ---
 
