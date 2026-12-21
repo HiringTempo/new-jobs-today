@@ -1,12 +1,13 @@
 # New jobs today: People & Recruiting
 
-**1 new job** in the United States, posted yesterday or today. Last updated Sunday, Dec 20, 2026.
+**2 new jobs** in the United States, posted yesterday or today. Last updated Monday, Dec 21, 2026.
 
 [Back to all teams](../README.md)
 
 | Company | Job | Where | Pay | Posted |
 | --- | --- | --- | --- | --- |
-| [HighLevel](https://www.hiringtempo.com/company/gohighlevel) | [People Operations Lead](https://www.hiringtempo.com/company/gohighlevel/jobs/people-operations-lead-4b3e4f38) | Remote |  | Dec 19 |
+| [Emerson](https://www.hiringtempo.com/company/emerson) | [Human Resources Business Partner](https://www.hiringtempo.com/company/emerson/jobs/human-resources-business-partner-5d10756f) | Sherman, TX |  | Dec 20 |
+| [Videa](https://www.hiringtempo.com/company/videaai) | [Business Recruiter](https://www.hiringtempo.com/company/videaai/jobs/business-recruiter-7dbc2a29) | Remote | $55 to $70 an hour | Dec 20 |
 
 ---
 
