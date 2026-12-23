@@ -1,41 +1,30 @@
 # New jobs today: Data & Analytics
 
-**30 new jobs** in the United States, posted yesterday or today. Last updated Tuesday, Dec 22, 2026.
+**19 new jobs** in the United States, posted yesterday or today. Last updated Wednesday, Dec 23, 2026.
 
 [Back to all teams](../README.md)
 
 | Company | Job | Where | Pay | Posted |
 | --- | --- | --- | --- | --- |
-| [84.51](https://www.hiringtempo.com/company/8451) | [Lead AI/ML Engineer (P4023)](https://www.hiringtempo.com/company/8451/jobs/lead-ai-ml-engineer-p4023-fb1d9f54) | Chicago | $125K to $207K | Dec 21 |
-| [Abacus Insights](https://www.hiringtempo.com/company/abacusinsights) | [Data Scientist (Healthcare)](https://www.hiringtempo.com/company/abacusinsights/jobs/data-scientist-healthcare-0f668b88) | United States |  | Dec 21 |
-| [AbbVie](https://www.hiringtempo.com/company/abbvie) | [Data Scientist (Computer Vision & Machine Learning)](https://www.hiringtempo.com/company/abbvie/jobs/data-scientist-computer-vision-machine-learning-c557fe02) | Irvine, CA |  | Dec 21 |
-| [AbbVie](https://www.hiringtempo.com/company/abbvie) | [Senior Director, Data Science, Advanced Analytics, and AI](https://www.hiringtempo.com/company/abbvie/jobs/senior-director-data-science-advanced-analytics-and-ai-76c78898) | Mettawa, IL |  | Dec 21 |
-| [Airwallex](https://www.hiringtempo.com/company/airwallex) | [Senior Data Engineer T:0](https://www.hiringtempo.com/company/airwallex/jobs/senior-data-engineer-t-0-76d5c9a1) | SF | $160K to $260K | Dec 21 |
-| [Aledade](https://www.hiringtempo.com/company/aledade) | [BI Lead Analyst - Enterprise](https://www.hiringtempo.com/company/aledade/jobs/bi-lead-analyst-enterprise-2788fb79) | Remote |  | Dec 21 |
-| [Aledade](https://www.hiringtempo.com/company/aledade) | [Sr Research Scientist - Cost Grouper & Episode Models](https://www.hiringtempo.com/company/aledade/jobs/sr-research-scientist-cost-grouper-episode-models-c5fd375b) | Remote |  | Dec 21 |
-| [Aledade](https://www.hiringtempo.com/company/aledade) | [Staff BI Analyst](https://www.hiringtempo.com/company/aledade/jobs/staff-bi-analyst-c33a3970) | Remote |  | Dec 21 |
-| [Anthropic](https://www.hiringtempo.com/company/anthropic) | [Community Platform & Analytics Architect](https://www.hiringtempo.com/company/anthropic/jobs/community-platform-analytics-architect-84a425ce) | NYC / SF | $260K to $325K | Dec 21 |
-| [CapTech](https://www.hiringtempo.com/company/captech) | [Data Engineering Associate Consultant (Graduating Dec 2026 - Summer 2027)](https://www.hiringtempo.com/company/captech/jobs/data-engineering-associate-consultant-graduating-dec-2026-su-df8bce2e) | Richmond, VA |  | Dec 21 |
-| [ClickHouse](https://www.hiringtempo.com/company/clickhouse) | [GTM Data Lead](https://www.hiringtempo.com/company/clickhouse/jobs/gtm-data-lead-72b8d7f6) | Remote | $150K to $220K | Dec 21 |
-| [Electra](https://www.hiringtempo.com/company/electraaero) | [AI/ML Engineer](https://www.hiringtempo.com/company/electraaero/jobs/ai-ml-engineer-95ba9667) | Manassas, VA | $145K to $180K | Dec 21 |
-| [Expeditors](https://www.hiringtempo.com/company/expeditors) | [Cloud Data Engineer (Azure)](https://www.hiringtempo.com/company/expeditors/jobs/cloud-data-engineer-azure-e6d4f1d9) | Bellevue, WA |  | Dec 21 |
-| [Great Sky](https://www.hiringtempo.com/company/greatsky) | [Machine Learning Engineer](https://www.hiringtempo.com/company/greatsky/jobs/machine-learning-engineer-3fd2cc42) | Boulder | $175K to $290K | Dec 21 |
-| [Hopper](https://www.hiringtempo.com/company/hopper) | [Senior Machine Learning Engineer, Pricing & Customization](https://www.hiringtempo.com/company/hopper/jobs/senior-machine-learning-engineer-pricing-customization-d74b4ad0) | Remote |  | Dec 21 |
-| [Intuitive](https://www.hiringtempo.com/company/intuitive) | [Senior Machine Learning Engineer](https://www.hiringtempo.com/company/intuitive/jobs/senior-machine-learning-engineer-38ed0708) | Sunnyvale |  | Dec 21 |
-| [Latitude AI](https://www.hiringtempo.com/company/latitude) | [Machine Learning Engineer, Perception and Autonomy](https://www.hiringtempo.com/company/latitude/jobs/machine-learning-engineer-perception-and-autonomy-bb1a3fe9) | Remote | $128.1K to $276.2K | Dec 21 |
-| [Newsela](https://www.hiringtempo.com/company/newsela) | [Educational Data Analyst](https://www.hiringtempo.com/company/newsela/jobs/educational-data-analyst-e05f52de) | Remote | $110K to $120K | Dec 21 |
+| [Adswerve](https://www.hiringtempo.com/company/adswerveinc) | [Sr. Director, Enterprise Demand Analytics](https://www.hiringtempo.com/company/adswerveinc/jobs/sr-director-enterprise-demand-analytics-80003109) | Remote | $160K to $180K | Dec 22 |
+| [Bold Orange](https://www.hiringtempo.com/company/bold-orange) | [Snowflake Data Engineer](https://www.hiringtempo.com/company/bold-orange/jobs/snowflake-data-engineer-b2f4dbb1) | Remote | $95K to $130K | Dec 22 |
+| [Conga](https://www.hiringtempo.com/company/conga) | [Staff Data Engineer](https://www.hiringtempo.com/company/conga/jobs/staff-data-engineer-343560b9) | Remote | $159.1K to $229.9K | Dec 22 |
+| [Dragos](https://www.hiringtempo.com/company/dragos) | [Senior Principal AI/ML Engineer](https://www.hiringtempo.com/company/dragos/jobs/senior-principal-ai-ml-engineer-e56438f5) | United States |  | Dec 22 |
+| [Fictiv](https://www.hiringtempo.com/company/fictiv) | [Data Scientist](https://www.hiringtempo.com/company/fictiv/jobs/data-scientist-aeb88ab0) | Schaumburg, IL | $95K to $135K | Dec 23 |
+| [Fictiv](https://www.hiringtempo.com/company/fictiv) | [Senior Data Scientist](https://www.hiringtempo.com/company/fictiv/jobs/senior-data-scientist-a283734c) | Oakland, CA Office | $165K to $205K | Dec 23 |
+| [Forward Financing](https://www.hiringtempo.com/company/forward-financing) | [Senior Technical Analyst, Decision Engine](https://www.hiringtempo.com/company/forward-financing/jobs/senior-technical-analyst-decision-engine-9ece93b0) | Remote | $136K to $172K | Dec 22 |
+| [General Motors](https://www.hiringtempo.com/company/gm) | [Senior Machine Learning Engineer - Mapping](https://www.hiringtempo.com/company/gm/jobs/senior-machine-learning-engineer-mapping-39808f43) | 3 US cities |  | Dec 23 |
+| [Goldman Sachs](https://www.hiringtempo.com/company/goldmansachs) | [Asset & Wealth Management- Data Engineering - Cloud Architect - Software Engineer - Vice President - Dallas](https://www.hiringtempo.com/company/goldmansachs/jobs/asset-wealth-management-data-engineering-cloud-architect-sof-aaeed158) | Dallas |  | Dec 23 |
+| [Imprint](https://www.hiringtempo.com/company/imprint) | [Staff Data Engineer](https://www.hiringtempo.com/company/imprint/jobs/staff-data-engineer-ad18709e) | NYC | $200K to $235K | Dec 22 |
+| [Jerry.ai](https://www.hiringtempo.com/company/jerry) | [Senior Manager, Business Operations (Org Transformation)](https://www.hiringtempo.com/company/jerry/jobs/senior-manager-business-operations-org-transformation-abc559c6) | Remote | $200K to $230K | Dec 22 |
+| [Logitech](https://www.hiringtempo.com/company/logitech) | [Senior AI/ML Engineer, Technology Innovation](https://www.hiringtempo.com/company/logitech/jobs/senior-ai-ml-engineer-technology-innovation-6fb3dc65) | Lausanne, Switzerland |  | Dec 23 |
 | [Nuro](https://www.hiringtempo.com/company/nuro) | [Senior Machine Learning Engineer, Unusual Scenes](https://www.hiringtempo.com/company/nuro/jobs/senior-machine-learning-engineer-unusual-scenes-fec20376) | Mountain View | $193.9K to $291.1K | Dec 22 |
 | [OpenAI](https://www.hiringtempo.com/company/openai) | [Data Scientist, Identity](https://www.hiringtempo.com/company/openai/jobs/data-scientist-identity-839dfd72) | SF | $293K to $515K | Dec 22 |
-| [Peloton](https://www.hiringtempo.com/company/peloton) | [Machine Learning Engineer, CV](https://www.hiringtempo.com/company/peloton/jobs/machine-learning-engineer-cv-bf337320) | NYC | $176.7K to $229.8K | Dec 21 |
-| [Resend](https://www.hiringtempo.com/company/resend) | [Data Engineer](https://www.hiringtempo.com/company/resend/jobs/data-engineer-4697b48c) | Remote |  | Dec 21 |
-| [Revolution Medicines](https://www.hiringtempo.com/company/revolution-medicines) | [Associate Director, Compliance Monitoring & Data Analytics](https://www.hiringtempo.com/company/revolution-medicines/jobs/associate-director-compliance-monitoring-data-analytics-ea4011e6) | Remote | $177K to $221K | Dec 21 |
-| [Rippling](https://www.hiringtempo.com/company/rippling) | [Senior Data Analyst, GTM](https://www.hiringtempo.com/company/rippling/jobs/senior-data-analyst-gtm-9678e489) | NYC / SF |  | Dec 21 |
-| [Robinhood](https://www.hiringtempo.com/company/robinhood) | [Analytics Engineer, Finance & Strategy](https://www.hiringtempo.com/company/robinhood/jobs/analytics-engineer-finance-strategy-6354a5d3) | Menlo Park |  | Dec 21 |
-| [Robinhood](https://www.hiringtempo.com/company/robinhood) | [Senior Data Scientist, Brokerage](https://www.hiringtempo.com/company/robinhood/jobs/senior-data-scientist-brokerage-e867df2e) | NYC / Menlo Park |  | Dec 21 |
-| [Strata Decision Technology](https://www.hiringtempo.com/company/stratacareers) | [Senior Data Engineer](https://www.hiringtempo.com/company/stratacareers/jobs/senior-data-engineer-c5594291) | Chicago | $115K to $135K | Dec 21 |
-| [Turner & Townsend](https://www.hiringtempo.com/company/turner-townsend) | [Senior Consultant, Data Analytics (Power BI)](https://www.hiringtempo.com/company/turner-townsend/jobs/senior-consultant-data-analytics-power-bi-f13e1d0d) | Houston |  | Dec 21 |
-| [Wabtec](https://www.hiringtempo.com/company/wabtec) | [Principal Data Scientist](https://www.hiringtempo.com/company/wabtec/jobs/principal-data-scientist-fa361a06) | Erie, PA |  | Dec 21 |
-| [Wikimedia Foundation](https://www.hiringtempo.com/company/wikimedia) | [Data Scientist II, Community Growth](https://www.hiringtempo.com/company/wikimedia/jobs/data-scientist-ii-community-growth-64455d01) | Remote |  | Dec 21 |
+| [Robinhood](https://www.hiringtempo.com/company/robinhood) | [Analytics Engineer, Platforms Data Science](https://www.hiringtempo.com/company/robinhood/jobs/analytics-engineer-platforms-data-science-fd8a6e96) | Menlo Park |  | Dec 22 |
+| [Sardine](https://www.hiringtempo.com/company/sardine) | [Fraud Ops Analyst](https://www.hiringtempo.com/company/sardine/jobs/fraud-ops-analyst-01e3e69b) | Remote | $95K to $120K | Dec 22 |
+| [SpaceX](https://www.hiringtempo.com/company/spacex) | [Machine Learning Engineer, Ads](https://www.hiringtempo.com/company/spacex/jobs/machine-learning-engineer-ads-a6f862de) | Palo Alto | $140K to $225K | Dec 22 |
+| [SpaceX](https://www.hiringtempo.com/company/spacex) | [Machine Learning Engineer, Recommendation Systems](https://www.hiringtempo.com/company/spacex/jobs/machine-learning-engineer-recommendation-systems-b66318fa) | Palo Alto | $140K to $225K | Dec 22 |
+| [Tebra](https://www.hiringtempo.com/company/tebra) | [Senior Machine Learning Engineer](https://www.hiringtempo.com/company/tebra/jobs/senior-machine-learning-engineer-01fd4f08) | Remote |  | Dec 22 |
 
 ---
 

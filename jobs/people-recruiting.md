@@ -1,41 +1,40 @@
 # New jobs today: People & Recruiting
 
-**30 new jobs** in the United States, posted yesterday or today. Last updated Tuesday, Dec 22, 2026.
+**29 new jobs** in the United States, posted yesterday or today. Last updated Wednesday, Dec 23, 2026.
 
 [Back to all teams](../README.md)
 
 | Company | Job | Where | Pay | Posted |
 | --- | --- | --- | --- | --- |
-| [ARCO/Murray](https://www.hiringtempo.com/company/amn) | [Talent Acquisition Manager - Mission Critical](https://www.hiringtempo.com/company/amn/jobs/talent-acquisition-manager-mission-critical-e44cd0cc) | Chicago | $110K to $140K | Dec 21 |
-| [Centerfield](https://www.hiringtempo.com/company/centerfield) | [HR Generalist](https://www.hiringtempo.com/company/centerfield/jobs/hr-generalist-44e21aad) | Remote | $85K to $100K | Dec 21 |
-| [CesiumAstro](https://www.hiringtempo.com/company/cesiumastro) | [Senior Human Resources Generalist](https://www.hiringtempo.com/company/cesiumastro/jobs/senior-human-resources-generalist-8119fc3e) | Austin |  | Dec 21 |
-| [Compass Pathways](https://www.hiringtempo.com/company/compasspathways) | [Manager, People Operations](https://www.hiringtempo.com/company/compasspathways/jobs/manager-people-operations-c7fb44d5) | United States | $130K to $170K | Dec 21 |
-| [Confido](https://www.hiringtempo.com/company/confido) | [Senior Technical Recruiter](https://www.hiringtempo.com/company/confido/jobs/senior-technical-recruiter-907c98ed) | NYC | $170K to $220K | Dec 21 |
-| [CoreWeave](https://www.hiringtempo.com/company/coreweave) | [Technical Recruiter (Contract)](https://www.hiringtempo.com/company/coreweave/jobs/technical-recruiter-contract-d5096239) | Dallas |  | Dec 21 |
-| [Faire](https://www.hiringtempo.com/company/faire) | [Recruiting Coordinator (6 Month Temporary)](https://www.hiringtempo.com/company/faire/jobs/recruiting-coordinator-6-month-temporary-aaa27729) | SF | $72K to $99K | Dec 21 |
-| [Flexential](https://www.hiringtempo.com/company/flexentialcorp) | [Sr Talent Acquisition Partner](https://www.hiringtempo.com/company/flexentialcorp/jobs/sr-talent-acquisition-partner-baa604af) | Denver | $96K to $110K | Dec 21 |
+| [Aleph](https://www.hiringtempo.com/company/aleph) | [Business Recruiter](https://www.hiringtempo.com/company/aleph/jobs/business-recruiter-c9e32a71) | Remote | $130K to $170K | Dec 22 |
+| [Avery Dennison](https://www.hiringtempo.com/company/avery-dennison) | [Talent Acquisition Manager - Operations & Supply Chain](https://www.hiringtempo.com/company/avery-dennison/jobs/talent-acquisition-manager-operations-supply-chain-5e13c515) | Mentor, OH |  | Dec 22 |
+| [Bertelsmann](https://www.hiringtempo.com/company/bertelsmann) | [Human Resources Manager (Bilingual English Spanish)](https://www.hiringtempo.com/company/bertelsmann/jobs/human-resources-manager-bilingual-english-spanish-1f1910ba) | Rialto, CA |  | Dec 22 |
+| [Bertelsmann](https://www.hiringtempo.com/company/bertelsmann) | [Talent Acquisition Supervisor](https://www.hiringtempo.com/company/bertelsmann/jobs/talent-acquisition-supervisor-a5ee13ab) | Denton, Texas (TX) |  | Dec 22 |
+| [Bertelsmann](https://www.hiringtempo.com/company/bertelsmann) | [Talent Acquisition Supervisor](https://www.hiringtempo.com/company/bertelsmann/jobs/talent-acquisition-supervisor-eba05f60) | Louisville, Kentucky (KY) |  | Dec 22 |
+| [Burgess & Niple](https://www.hiringtempo.com/company/burgessniple) | [Human Resources Benefits & Operations Lead](https://www.hiringtempo.com/company/burgessniple/jobs/human-resources-benefits-operations-lead-54b4ccfd) | Columbus, OH |  | Dec 22 |
+| [BusPatrol](https://www.hiringtempo.com/company/buspatrol) | [Talent Partner](https://www.hiringtempo.com/company/buspatrol/jobs/talent-partner-be9c051d) | Austin |  | Dec 22 |
+| [Celonis](https://www.hiringtempo.com/company/celonis) | [People Operations Partner](https://www.hiringtempo.com/company/celonis/jobs/people-operations-partner-fe5eee42) | Raleigh, US, North Carolina |  | Dec 22 |
+| [Concourse](https://www.hiringtempo.com/company/concoursetech) | [Recruiter](https://www.hiringtempo.com/company/concoursetech/jobs/recruiter-19af826e) | NYC | $95K to $120K | Dec 22 |
+| [EVERSANA](https://www.hiringtempo.com/company/eversana) | [Talent Acquisition Specialist](https://www.hiringtempo.com/company/eversana/jobs/talent-acquisition-specialist-d7172b9c) | Remote |  | Dec 22 |
 | [GE Vernova](https://www.hiringtempo.com/company/gevernova) | [Talent Acquisition Partner](https://www.hiringtempo.com/company/gevernova/jobs/talent-acquisition-partner-1da88174) | Remote |  | Dec 22 |
-| [Howmet Aerospace](https://www.hiringtempo.com/company/howmet) | [Talent Acquisition Specialist](https://www.hiringtempo.com/company/howmet/jobs/talent-acquisition-specialist-47be990e) | Torrance, CA |  | Dec 21 |
-| [LinkedIn](https://www.hiringtempo.com/company/linkedin) | [Manager 1, Recruiting Consultants](https://www.hiringtempo.com/company/linkedin/jobs/manager-1-recruiting-consultants-aea47084) | Chicago |  | Dec 21 |
-| [LinkedIn](https://www.hiringtempo.com/company/linkedin) | [Manager 1, Recruiting Consultants](https://www.hiringtempo.com/company/linkedin/jobs/manager-1-recruiting-consultants-387891d8) | Omaha, NE |  | Dec 21 |
-| [Machinify](https://www.hiringtempo.com/company/machinify) | [Senior Recruiter - high volume (contract)](https://www.hiringtempo.com/company/machinify/jobs/senior-recruiter-high-volume-contract-ee68c48a) | US |  | Dec 21 |
-| [Mapbox](https://www.hiringtempo.com/company/mapbox) | [Global Compensation Manager](https://www.hiringtempo.com/company/mapbox/jobs/global-compensation-manager-672ca2f3) | Mapbox US | $172.1K to $232.9K | Dec 21 |
-| [Midi Health](https://www.hiringtempo.com/company/midihealth) | [Senior People Operations Analyst](https://www.hiringtempo.com/company/midihealth/jobs/senior-people-operations-analyst-9279f8ae) | Remote | $115K to $130K | Dec 21 |
-| [Mitsubishi Motors North America](https://www.hiringtempo.com/company/mitsubishimotors) | [Human Resources Intern](https://www.hiringtempo.com/company/mitsubishimotors/jobs/human-resources-intern-07856fff) | Franklin, TN (Hybrid Position) |  | Dec 21 |
-| [Northwood Space](https://www.hiringtempo.com/company/northwoodspace) | [People Operations Specialist](https://www.hiringtempo.com/company/northwoodspace/jobs/people-operations-specialist-0aaa39fc) | Torrance, CA | $75K to $115K | Dec 21 |
-| [Northwood Space](https://www.hiringtempo.com/company/northwoodspace) | [People Partner](https://www.hiringtempo.com/company/northwoodspace/jobs/people-partner-0fa6e109) | Torrance, CA | $100K to $135K | Dec 21 |
-| [Odys Aviation](https://www.hiringtempo.com/company/odys-aviation) | [Senior Technical Recruiter](https://www.hiringtempo.com/company/odys-aviation/jobs/senior-technical-recruiter-c5a727ab) | Long Beach CA | $145K to $185K | Dec 21 |
-| [Okta](https://www.hiringtempo.com/company/okta) | [Lead Recruiting Coordinator](https://www.hiringtempo.com/company/okta/jobs/lead-recruiting-coordinator-dc56ff93) | SF |  | Dec 21 |
-| [OpenAI](https://www.hiringtempo.com/company/openai) | [Senior Sourcer, High Value Talent](https://www.hiringtempo.com/company/openai/jobs/senior-sourcer-high-value-talent-2698edb3) | SF | $216K to $240K | Dec 21 |
-| [Pinterest](https://www.hiringtempo.com/company/pinterest) | [HRBP Sr. Lead](https://www.hiringtempo.com/company/pinterest/jobs/hrbp-sr-lead-76bb43ff) | Remote |  | Dec 21 |
-| [Qualitate](https://www.hiringtempo.com/company/qualitate) | [Recruiter](https://www.hiringtempo.com/company/qualitate/jobs/recruiter-55fca2bf) | NYC | $100K to $160K | Dec 21 |
-| [Qualitate](https://www.hiringtempo.com/company/qualitate) | [Technical Sourcer & Recruiting Coordinator](https://www.hiringtempo.com/company/qualitate/jobs/technical-sourcer-recruiting-coordinator-9f1112ba) | NYC | $70K to $110K | Dec 21 |
-| [Resend](https://www.hiringtempo.com/company/resend) | [Recruiter](https://www.hiringtempo.com/company/resend/jobs/recruiter-b2903cae) | Remote |  | Dec 21 |
-| [Roadrunner](https://www.hiringtempo.com/company/roadrunner) | [Recruiting Coordinator](https://www.hiringtempo.com/company/roadrunner/jobs/recruiting-coordinator-54df6afd) | SF |  | Dec 21 |
-| [SpaceX](https://www.hiringtempo.com/company/spacex) | [Recruiter, SpaceX Legal and Regulatory (Bastrop)](https://www.hiringtempo.com/company/spacex/jobs/recruiter-spacex-legal-and-regulatory-bastrop-8df8ce3a) | Bastrop, TX |  | Dec 21 |
-| [Talkiatry](https://www.hiringtempo.com/company/talkiatry) | [Recruiting Coordinator](https://www.hiringtempo.com/company/talkiatry/jobs/recruiting-coordinator-98afb22d) | Remote | $50K to $60K | Dec 21 |
-| [Upside](https://www.hiringtempo.com/company/upside) | [Lead Technical Recruiter](https://www.hiringtempo.com/company/upside/jobs/lead-technical-recruiter-a7f30c2a) | NYC / Austin | $150K to $180K | Dec 21 |
-| [Vast](https://www.hiringtempo.com/company/vast) | [Technical Recruiter](https://www.hiringtempo.com/company/vast/jobs/technical-recruiter-672120fb) | Long Beach, CA | $116K to $164K | Dec 21 |
+| [Giga](https://www.hiringtempo.com/company/gigaml) | [Recruiting Coordinator (Contractor)](https://www.hiringtempo.com/company/gigaml/jobs/recruiting-coordinator-contractor-c3187e29) | SF |  | Dec 22 |
+| [HexArmor](https://www.hiringtempo.com/company/hexarmor) | [Talent Acquisition Specialist (Temporary)](https://www.hiringtempo.com/company/hexarmor/jobs/talent-acquisition-specialist-temporary-80d9c6bc) | Grand Rapids, MI |  | Dec 22 |
+| [Kevin's Natural Foods](https://www.hiringtempo.com/company/kevins-natural-foods) | [HR Business Partner](https://www.hiringtempo.com/company/kevins-natural-foods/jobs/hr-business-partner-dea88cc0) | Stockton, CA | $130K to $165K | Dec 22 |
+| [Mark43](https://www.hiringtempo.com/company/mark43) | [GTM Recruiter](https://www.hiringtempo.com/company/mark43/jobs/gtm-recruiter-ca79d445) | NYC |  | Dec 22 |
+| [MediaAlpha](https://www.hiringtempo.com/company/mediaalpha) | [Senior Manager, Talent Acquisition](https://www.hiringtempo.com/company/mediaalpha/jobs/senior-manager-talent-acquisition-7c926ebb) | LA | $130K to $170K | Dec 22 |
+| [MeridianLink](https://www.hiringtempo.com/company/meridianlink) | [Technical Recruiting Coordinator and Sourcer](https://www.hiringtempo.com/company/meridianlink/jobs/technical-recruiting-coordinator-and-sourcer-75f22839) | Remote | $40 to $50 an hour | Dec 22 |
+| [Meriton](https://www.hiringtempo.com/company/meriton) | [Talent Acquisition Associate](https://www.hiringtempo.com/company/meriton/jobs/talent-acquisition-associate-7b9e3b4c) | Irving, TX | $60K to $65K | Dec 22 |
+| [Nextdoor](https://www.hiringtempo.com/company/nextdoor) | [Fixed-Term Recruiter](https://www.hiringtempo.com/company/nextdoor/jobs/fixed-term-recruiter-b65801f7) | Dallas | $125K to $140K | Dec 22 |
+| [Nextdoor](https://www.hiringtempo.com/company/nextdoor) | [Fixed-Term Recruiter](https://www.hiringtempo.com/company/nextdoor/jobs/fixed-term-recruiter-b502f8ad) | SF | $125K to $140K | Dec 22 |
+| [Protex AI](https://www.hiringtempo.com/company/protexai) | [Commercial Talent Acquisition Partner](https://www.hiringtempo.com/company/protexai/jobs/commercial-talent-acquisition-partner-1e20b071) | Boston |  | Dec 22 |
+| [RevolutionParts](https://www.hiringtempo.com/company/revolutionparts) | [People Enablement Coordinator](https://www.hiringtempo.com/company/revolutionparts/jobs/people-enablement-coordinator-a74e6a77) | Tempe |  | Dec 22 |
+| [Samsung Research America](https://www.hiringtempo.com/company/samsungresearchamerica) | [Talent Acquisition Coordinator (Contract)](https://www.hiringtempo.com/company/samsungresearchamerica/jobs/talent-acquisition-coordinator-contract-40c551e2) | Mountain View |  | Dec 22 |
+| [Shipmonk](https://www.hiringtempo.com/company/shipmonk) | [Recruiter](https://www.hiringtempo.com/company/shipmonk/jobs/recruiter-8740ba15) | Fort Worth, TX |  | Dec 22 |
+| [SoFi](https://www.hiringtempo.com/company/sofi) | [People Operations Transformation & M&A Lead](https://www.hiringtempo.com/company/sofi/jobs/people-operations-transformation-m-a-lead-a97fdcb7) | NYC / SF |  | Dec 22 |
+| [Verkada](https://www.hiringtempo.com/company/verkada) | [Sales Recruiter, Mid-Market (NYC)](https://www.hiringtempo.com/company/verkada/jobs/sales-recruiter-mid-market-nyc-789a89ad) | NYC |  | Dec 22 |
+| [Wabtec](https://www.hiringtempo.com/company/wabtec) | [Human Resources Manager - Mining Equipment Manufacturing Facility](https://www.hiringtempo.com/company/wabtec/jobs/human-resources-manager-mining-equipment-manufacturing-facil-ae7a2508) | Fort Worth, TX |  | Dec 22 |
+| [Yotpo](https://www.hiringtempo.com/company/yotpo) | [Senior Talent Acquisition Partner, GTM](https://www.hiringtempo.com/company/yotpo/jobs/senior-talent-acquisition-partner-gtm-433ff343) | NYC | $130K to $150K | Dec 22 |
+| [Zip](https://www.hiringtempo.com/company/zip) | [GTM Recruiter](https://www.hiringtempo.com/company/zip/jobs/gtm-recruiter-8409c42a) | Remote | $120K to $190K | Dec 22 |
 
 ---
 
