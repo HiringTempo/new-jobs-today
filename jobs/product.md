@@ -1,36 +1,42 @@
 # New jobs today: Product
 
-**25 new jobs** in the United States, posted yesterday or today. Last updated Wednesday, Dec 23, 2026.
+**31 new jobs** in the United States, posted yesterday or today. Last updated Thursday, Dec 24, 2026.
 
 [Back to all teams](../README.md)
 
 | Company | Job | Where | Pay | Posted |
 | --- | --- | --- | --- | --- |
-| [Addepar](https://www.hiringtempo.com/company/addepar) | [Senior Product Manager - Platform Infrastructure](https://www.hiringtempo.com/company/addepar/jobs/senior-product-manager-platform-infrastructure-0099ef5f) | NYC | $142K to $223K | Dec 22 |
-| [Applied Materials](https://www.hiringtempo.com/company/appliedmaterials) | [Data Product Manager](https://www.hiringtempo.com/company/appliedmaterials/jobs/data-product-manager-870a48f4) | Austin |  | Dec 22 |
-| [Avery Dennison](https://www.hiringtempo.com/company/avery-dennison) | [Associate Product Manager, Media Solutions](https://www.hiringtempo.com/company/avery-dennison/jobs/associate-product-manager-media-solutions-a79fa6d2) | Remote |  | Dec 22 |
-| [Avery Dennison](https://www.hiringtempo.com/company/avery-dennison) | [Product Manager, Media Solutions](https://www.hiringtempo.com/company/avery-dennison/jobs/product-manager-media-solutions-71afc211) | Remote |  | Dec 22 |
-| [ClickHouse](https://www.hiringtempo.com/company/clickhouse) | [Staff Product Manager, Compliance](https://www.hiringtempo.com/company/clickhouse/jobs/staff-product-manager-compliance-2d78fff4) | Remote | $200K to $290K | Dec 22 |
-| [CoreWeave](https://www.hiringtempo.com/company/coreweave) | [Staff Product Manager - Data Center Hardware Platforms](https://www.hiringtempo.com/company/coreweave/jobs/staff-product-manager-data-center-hardware-platforms-2a3544fb) | Sunnyvale | $188K to $275K | Dec 22 |
-| [Dockwa](https://www.hiringtempo.com/company/dockwa) | [Senior Product Manager, Boater](https://www.hiringtempo.com/company/dockwa/jobs/senior-product-manager-boater-d34d8428) | Remote |  | Dec 22 |
-| [Gen Digital](https://www.hiringtempo.com/company/gendigital) | [Lead Data Product Manager](https://www.hiringtempo.com/company/gendigital/jobs/lead-data-product-manager-cdc92d44) | NYC / Mountain View | $190K to $220K | Dec 22 |
+| [Adobe](https://www.hiringtempo.com/company/adobe) | [2027 Intern - GTM AI Product Management Intern](https://www.hiringtempo.com/company/adobe/jobs/2027-intern-gtm-ai-product-management-intern-97fd5518) | San Jose |  | Dec 24 |
+| [Aledade](https://www.hiringtempo.com/company/aledade) | [VP, Product (AI Go-to-Market)](https://www.hiringtempo.com/company/aledade/jobs/vp-product-ai-go-to-market-0e083a92) | Remote | $260K to $330K | Dec 23 |
+| [American Express](https://www.hiringtempo.com/company/americanexpress) | [Senior Managers, Digital Product Management](https://www.hiringtempo.com/company/americanexpress/jobs/senior-managers-digital-product-management-c75ac2b6) | Phoenix |  | Dec 23 |
+| [Applied Materials](https://www.hiringtempo.com/company/appliedmaterials) | [EPI SBU Product Management V (E5)](https://www.hiringtempo.com/company/appliedmaterials/jobs/epi-sbu-product-management-v-e5-546f3c2b) | Santa Clara |  | Dec 24 |
+| [Astera Labs](https://www.hiringtempo.com/company/asteralabs) | [Senior Principal Product Manager](https://www.hiringtempo.com/company/asteralabs/jobs/senior-principal-product-manager-4d3d0815) | San Jose | $220K to $275K | Dec 23 |
+| [Axon](https://www.hiringtempo.com/company/axon) | [Manager, Product Management](https://www.hiringtempo.com/company/axon/jobs/manager-product-management-65e4912b) | NYC | $145K to $180K | Dec 23 |
+| [Charlie Health](https://www.hiringtempo.com/company/charliehealth) | [Senior/Staff Product Manager, Care Capacity](https://www.hiringtempo.com/company/charliehealth/jobs/senior-staff-product-manager-care-capacity-abbb00c8) | NYC | $125K to $225K | Dec 23 |
+| [Collibra](https://www.hiringtempo.com/company/collibra) | [Director, Product Management, AI](https://www.hiringtempo.com/company/collibra/jobs/director-product-management-ai-b29bcc89) | NYC | $224K to $280K | Dec 23 |
 | [Goldman Sachs](https://www.hiringtempo.com/company/goldmansachs) | [Corporate Planning & Management-Dallas-Vice President-Product Management](https://www.hiringtempo.com/company/goldmansachs/jobs/corporate-planning-management-dallas-vice-president-product-2e2015f4) | Dallas |  | Dec 23 |
-| [Grindr](https://www.hiringtempo.com/company/grindr-llc) | [Principal Technical Product Manager, Security & Privacy Infrastructure](https://www.hiringtempo.com/company/grindr-llc/jobs/principal-technical-product-manager-security-privacy-infrast-3d14a96b) | 4 US cities | $195.4K to $295K | Dec 22 |
-| [Instacart](https://www.hiringtempo.com/company/instacart) | [Senior Product Manager - Agentic Commerce](https://www.hiringtempo.com/company/instacart/jobs/senior-product-manager-agentic-commerce-fafeae1b) | Remote |  | Dec 22 |
+| [Harvey](https://www.hiringtempo.com/company/harvey) | [Senior Group Product Manager](https://www.hiringtempo.com/company/harvey/jobs/senior-group-product-manager-b8084cf8) | SF | $240K to $325K | Dec 23 |
+| [INFICON](https://www.hiringtempo.com/company/inficon) | [Product Manager](https://www.hiringtempo.com/company/inficon/jobs/product-manager-cf8b528c) | Remote |  | Dec 23 |
 | [Intel](https://www.hiringtempo.com/company/intel) | [Edge Agentic AI and Models Product Manager](https://www.hiringtempo.com/company/intel/jobs/edge-agentic-ai-and-models-product-manager-a2ce8cdc) | Santa Clara / Phoenix |  | Dec 23 |
-| [Loop Returns](https://www.hiringtempo.com/company/loopreturns) | [Senior Product Manager](https://www.hiringtempo.com/company/loopreturns/jobs/senior-product-manager-a6ddb024) | Remote | $150K to $200K | Dec 22 |
-| [Mirantis](https://www.hiringtempo.com/company/mirantis) | [Senior Product Manager - AI Infrastructure Management](https://www.hiringtempo.com/company/mirantis/jobs/senior-product-manager-ai-infrastructure-management-2f1b155b) | Remote |  | Dec 22 |
-| [Nourish](https://www.hiringtempo.com/company/nourish) | [Product Lead, Clinical Intelligence](https://www.hiringtempo.com/company/nourish/jobs/product-lead-clinical-intelligence-88e24b9b) | NYC |  | Dec 22 |
-| [Rox](https://www.hiringtempo.com/company/rox) | [Product Manager](https://www.hiringtempo.com/company/rox/jobs/product-manager-4c0dbe53) | SF |  | Dec 22 |
-| [SandboxAQ](https://www.hiringtempo.com/company/sandboxaq) | [Lead Product Manager, Medical Devices](https://www.hiringtempo.com/company/sandboxaq/jobs/lead-product-manager-medical-devices-4e829b60) | Remote | $163K to $306K | Dec 22 |
-| [Snorkel AI](https://www.hiringtempo.com/company/snorkelai) | [Staff Product Manager, Platform](https://www.hiringtempo.com/company/snorkelai/jobs/staff-product-manager-platform-1fbf58e0) | SF | $289.2K to $378K | Dec 22 |
-| [Spotnana](https://www.hiringtempo.com/company/spotnana) | [Product Manager II, Profile and Travel Companion](https://www.hiringtempo.com/company/spotnana/jobs/product-manager-ii-profile-and-travel-companion-4cb7c2ca) | NYC |  | Dec 22 |
-| [Spring Health](https://www.hiringtempo.com/company/springhealth) | [Principal Product Manager, Network & Care Quality](https://www.hiringtempo.com/company/springhealth/jobs/principal-product-manager-network-care-quality-26f7c776) | NYC / SF | $214K to $245K | Dec 22 |
-| [TheGuarantors](https://www.hiringtempo.com/company/theguarantors-open-positions) | [Product Manager](https://www.hiringtempo.com/company/theguarantors-open-positions/jobs/product-manager-1bc1d663) | NYC |  | Dec 22 |
-| [Traba](https://www.hiringtempo.com/company/traba) | [Senior Product Manager (Marketplace)](https://www.hiringtempo.com/company/traba/jobs/senior-product-manager-marketplace-16e695fd) | NYC / SF | $180K to $210K | Dec 22 |
-| [Turing](https://www.hiringtempo.com/company/turing) | [Product Owner, Client Data & Analytics](https://www.hiringtempo.com/company/turing/jobs/product-owner-client-data-analytics-850c8c12) | NYC |  | Dec 22 |
-| [Xometry](https://www.hiringtempo.com/company/xometry) | [Principal Product Manager, Strategic Partnerships Platform](https://www.hiringtempo.com/company/xometry/jobs/principal-product-manager-strategic-partnerships-platform-ab315126) | Waltham, MA | $200K to $240K | Dec 22 |
-| [Xometry](https://www.hiringtempo.com/company/xometry) | [Principal Product Manager, Strategic Partnerships Platform](https://www.hiringtempo.com/company/xometry/jobs/principal-product-manager-strategic-partnerships-platform-a2c71451) | North Bethesda, MD | $200K to $240K | Dec 22 |
+| [Lower](https://www.hiringtempo.com/company/lower-llc) | [Sr. Product Manager, Mortgage Automation & AI](https://www.hiringtempo.com/company/lower-llc/jobs/sr-product-manager-mortgage-automation-ai-f506bff7) | Columbus |  | Dec 23 |
+| [Monstro](https://www.hiringtempo.com/company/monstro) | [Senior Product Manager](https://www.hiringtempo.com/company/monstro/jobs/senior-product-manager-83e970b7) | NYC | $220K to $320K | Dec 23 |
+| [Motional](https://www.hiringtempo.com/company/motional) | [Principal Product Manager, Operations Tooling (On-Mission)](https://www.hiringtempo.com/company/motional/jobs/principal-product-manager-operations-tooling-on-mission-ca0c2a51) | Pittsburgh, PA | $176K to $242K | Dec 23 |
+| [Motional](https://www.hiringtempo.com/company/motional) | [Principal Product Manager, Operations Tooling (On-Mission)](https://www.hiringtempo.com/company/motional/jobs/principal-product-manager-operations-tooling-on-mission-85f40933) | Las Vegas, NV | $176K to $242K | Dec 23 |
+| [Numeral](https://www.hiringtempo.com/company/numeral) | [Product Manager, Core](https://www.hiringtempo.com/company/numeral/jobs/product-manager-core-948bd809) | SF | $130K to $205K | Dec 23 |
+| [Nuro](https://www.hiringtempo.com/company/nuro) | [Staff Product Manager, Autonomous Vehicle Routing](https://www.hiringtempo.com/company/nuro/jobs/staff-product-manager-autonomous-vehicle-routing-d78b83cc) | Mountain View | $193.9K to $291.1K | Dec 23 |
+| [Ocrolus](https://www.hiringtempo.com/company/ocrolus) | [Senior Product Manager](https://www.hiringtempo.com/company/ocrolus/jobs/senior-product-manager-5972e4b6) | Remote | $180K to $210K | Dec 23 |
+| [Ocrolus](https://www.hiringtempo.com/company/ocrolus) | [Senior Product Manager - SMB](https://www.hiringtempo.com/company/ocrolus/jobs/senior-product-manager-smb-ac9aa71b) | Remote | $170K to $190K | Dec 23 |
+| [Osmo](https://www.hiringtempo.com/company/osmo) | [Principal Senior Product Manager, Internal Tools](https://www.hiringtempo.com/company/osmo/jobs/principal-senior-product-manager-internal-tools-0e713cd0) | Elizabeth, NJ | $201K to $231K | Dec 23 |
+| [Osmo](https://www.hiringtempo.com/company/osmo) | [Principal Software Technical Product Manager](https://www.hiringtempo.com/company/osmo/jobs/principal-software-technical-product-manager-667abc67) | Elizabeth, NJ | $201K to $231K | Dec 23 |
+| [Proton.ai](https://www.hiringtempo.com/company/protonai) | [Product Manager](https://www.hiringtempo.com/company/protonai/jobs/product-manager-92cd6993) | Cambridge, MA |  | Dec 23 |
+| [Proton.ai](https://www.hiringtempo.com/company/protonai) | [Product Manager (EU)](https://www.hiringtempo.com/company/protonai/jobs/product-manager-eu-73101f86) | Remote |  | Dec 23 |
+| [QuEra Computing](https://www.hiringtempo.com/company/queracomputing) | [Technical Product Manager - QPU Platform](https://www.hiringtempo.com/company/queracomputing/jobs/technical-product-manager-qpu-platform-cafccf30) | Boston | $142K to $230K | Dec 23 |
+| [Quo](https://www.hiringtempo.com/company/quo) | [Senior Product Manager, Mobile](https://www.hiringtempo.com/company/quo/jobs/senior-product-manager-mobile-993c670a) | Remote |  | Dec 23 |
+| [RigUp](https://www.hiringtempo.com/company/rigup) | [Product Manager](https://www.hiringtempo.com/company/rigup/jobs/product-manager-d6997ffc) | Austin |  | Dec 23 |
+| [RVO Health](https://www.hiringtempo.com/company/rvohealth) | [Senior Director, Product Management](https://www.hiringtempo.com/company/rvohealth/jobs/senior-director-product-management-ae1ccfcf) | Minneapolis, MN | $172.5K to $195K | Dec 23 |
+| [RVO Health](https://www.hiringtempo.com/company/rvohealth) | [Senior Director, Product Management](https://www.hiringtempo.com/company/rvohealth/jobs/senior-director-product-management-9eab9959) | Charlotte, NC | $172.5K to $195K | Dec 23 |
+| [Saviynt](https://www.hiringtempo.com/company/saviynt) | [Senior Director, Product Management - Foundation Services](https://www.hiringtempo.com/company/saviynt/jobs/senior-director-product-management-foundation-services-086bdd93) | Milpitas, CA | $270K to $284K | Dec 23 |
+| [Smartsheet](https://www.hiringtempo.com/company/smartsheet) | [Senior Product Manager I - Finance & Procurement Systems (Remote Eligible)](https://www.hiringtempo.com/company/smartsheet/jobs/senior-product-manager-i-finance-procurement-systems-remote-b8f5d76c) | Remote | $135K to $176.2K | Dec 23 |
 
 ---
 
