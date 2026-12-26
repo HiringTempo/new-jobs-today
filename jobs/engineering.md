@@ -1,34 +1,14 @@
 # New jobs today: Engineering
 
-**60 new jobs** in the United States, posted yesterday or today. Last updated Friday, Dec 25, 2026.
+**11 new jobs** in the United States, posted yesterday or today. Last updated Saturday, Dec 26, 2026.
 
 [Back to all teams](../README.md)
 
 | Company | Job | Where | Pay | Posted |
 | --- | --- | --- | --- | --- |
-| [Adobe](https://www.hiringtempo.com/company/adobe) | [2027 Intern - GTM AI Engineer Intern](https://www.hiringtempo.com/company/adobe/jobs/2027-intern-gtm-ai-engineer-intern-b0c77b9b) | San Jose |  | Dec 24 |
-| [Analog Devices](https://www.hiringtempo.com/company/analogdevices) | [AI and Agentic Engineering Intern (PhD)](https://www.hiringtempo.com/company/analogdevices/jobs/ai-and-agentic-engineering-intern-phd-e68c0cf8) | San Jose |  | Dec 24 |
-| [Analog Devices](https://www.hiringtempo.com/company/analogdevices) | [AI and Agentic Engineering Intern (PhD)](https://www.hiringtempo.com/company/analogdevices/jobs/ai-and-agentic-engineering-intern-phd-1dbe4b5b) | Boston |  | Dec 24 |
-| [Analog Devices](https://www.hiringtempo.com/company/analogdevices) | [Systems Integration Engineer](https://www.hiringtempo.com/company/analogdevices/jobs/systems-integration-engineer-f5964c23) | US, MA, Wilmington |  | Dec 24 |
 | [Applied Materials](https://www.hiringtempo.com/company/appliedmaterials) | [Product Safety Engineer](https://www.hiringtempo.com/company/appliedmaterials/jobs/product-safety-engineer-732aea13) | Austin |  | Dec 25 |
-| [Atoms](https://www.hiringtempo.com/company/atoms) | [Field Engineer](https://www.hiringtempo.com/company/atoms/jobs/field-engineer-f1e469cb) | SF | $130K to $165K | Dec 24 |
-| [Axiom Space](https://www.hiringtempo.com/company/axiomspace) | [EVA Production Engineer](https://www.hiringtempo.com/company/axiomspace/jobs/eva-production-engineer-b76adcba) | Houston |  | Dec 24 |
-| [Axon](https://www.hiringtempo.com/company/axon) | [Full Stack Software Engineer I, Partner Portal & Admin](https://www.hiringtempo.com/company/axon/jobs/full-stack-software-engineer-i-partner-portal-admin-af08f4e3) | NYC | $106K to $140K | Dec 24 |
-| [BRINC](https://www.hiringtempo.com/company/brinc) | [Electrical Engineer, Hardware](https://www.hiringtempo.com/company/brinc/jobs/electrical-engineer-hardware-f8235f07) | Seattle | $140K to $190K | Dec 24 |
-| [Browserbase](https://www.hiringtempo.com/company/browserbaseinc) | [Customer Engineer](https://www.hiringtempo.com/company/browserbaseinc/jobs/customer-engineer-0d7c4987) | SF | $120K to $150K | Dec 24 |
-| [Capital Technology Group](https://www.hiringtempo.com/company/capitaltg) | [Senior Ruby on Rails Engineer](https://www.hiringtempo.com/company/capitaltg/jobs/senior-ruby-on-rails-engineer-46a31a97) | Remote | $120K to $150K | Dec 24 |
-| [Dragos](https://www.hiringtempo.com/company/dragos) | [AI Engineering Manager](https://www.hiringtempo.com/company/dragos/jobs/ai-engineering-manager-46d6f640) | United States |  | Dec 24 |
-| [Eka](https://www.hiringtempo.com/company/ekarobotics) | [Robot Operator - Policy Evaluation](https://www.hiringtempo.com/company/ekarobotics/jobs/robot-operator-policy-evaluation-81704928) | Boston | $20 to $30 an hour | Dec 24 |
-| [Fireworks AI](https://www.hiringtempo.com/company/fireworks) | [Compute Planning & Due Diligence Lead](https://www.hiringtempo.com/company/fireworks/jobs/compute-planning-due-diligence-lead-8ee95d45) | San Mateo / Seattle | $275K to $300K | Dec 24 |
+| [Current Surgical](https://www.hiringtempo.com/company/currentsurgical) | [Senior Electrical Engineer](https://www.hiringtempo.com/company/currentsurgical/jobs/senior-electrical-engineer-564f6a94) | SF |  | Dec 25 |
 | [GE Vernova](https://www.hiringtempo.com/company/gevernova) | [Technical Application Engineer](https://www.hiringtempo.com/company/gevernova/jobs/technical-application-engineer-d0e39768) | Remote |  | Dec 25 |
-| [GE Vernova](https://www.hiringtempo.com/company/gevernova) | [GE Vernova Test Engineer](https://www.hiringtempo.com/company/gevernova/jobs/ge-vernova-test-engineer-955d41da) | Greenville |  | Dec 24 |
-| [GE Vernova](https://www.hiringtempo.com/company/gevernova) | [Lead Field Service Engineer - Power Systems](https://www.hiringtempo.com/company/gevernova/jobs/lead-field-service-engineer-power-systems-01f79fa4) | Remote |  | Dec 24 |
-| [General Motors](https://www.hiringtempo.com/company/gm) | [Controls Engineer](https://www.hiringtempo.com/company/gm/jobs/controls-engineer-01545ad5) | Lansing, MI |  | Dec 24 |
-| [General Motors](https://www.hiringtempo.com/company/gm) | [Facility Engineer](https://www.hiringtempo.com/company/gm/jobs/facility-engineer-62ae6aca) | Buffalo, NY |  | Dec 24 |
-| [General Motors](https://www.hiringtempo.com/company/gm) | [Manufacturing Automation Engineer - Cobots](https://www.hiringtempo.com/company/gm/jobs/manufacturing-automation-engineer-cobots-653ca8d6) | Warren, MI |  | Dec 24 |
-| [Genesys](https://www.hiringtempo.com/company/genesys) | [Sr. Software Security Engineer](https://www.hiringtempo.com/company/genesys/jobs/sr-software-security-engineer-2ff5a0cf) | Utah |  | Dec 24 |
-| [Geotab](https://www.hiringtempo.com/company/geotab) | [Senior AI-Native Software Developer](https://www.hiringtempo.com/company/geotab/jobs/senior-ai-native-software-developer-5ed16a6a) | Atlanta |  | Dec 24 |
-| [Harness](https://www.hiringtempo.com/company/harness) | [AI Applied Engineer](https://www.hiringtempo.com/company/harness/jobs/ai-applied-engineer-90964138) | Remote | $170K to $200K | Dec 24 |
 | [Hewlett Packard Enterprise](https://www.hiringtempo.com/company/hpe) | [Manufacturing/Industrial Engineer I](https://www.hiringtempo.com/company/hpe/jobs/manufacturing-industrial-engineer-i-72c57ad8) | Chippewa Falls, WI |  | Dec 25 |
 | [Hewlett Packard Enterprise](https://www.hiringtempo.com/company/hpe) | [Software Engineer I](https://www.hiringtempo.com/company/hpe/jobs/software-engineer-i-b60308a8) | Sunnyvale |  | Dec 25 |
 | [Intel](https://www.hiringtempo.com/company/intel) | [Module Development Engineer MS - Intel Foundry](https://www.hiringtempo.com/company/intel/jobs/module-development-engineer-ms-intel-foundry-a8bd6194) | US, Oregon, Hillsboro |  | Dec 25 |
@@ -36,36 +16,7 @@
 | [Intel](https://www.hiringtempo.com/company/intel) | [Post-silicon Validation and Debug Engineer](https://www.hiringtempo.com/company/intel/jobs/post-silicon-validation-and-debug-engineer-87191deb) | US, Oregon, Hillsboro |  | Dec 25 |
 | [Intel](https://www.hiringtempo.com/company/intel) | [Senior Post-silicon Validation and Debug Engineer](https://www.hiringtempo.com/company/intel/jobs/senior-post-silicon-validation-and-debug-engineer-209e208c) | US, Oregon, Hillsboro |  | Dec 25 |
 | [Intel](https://www.hiringtempo.com/company/intel) | [Test Collateral Module - Module Engineer](https://www.hiringtempo.com/company/intel/jobs/test-collateral-module-module-engineer-a988a8a2) | Phoenix |  | Dec 25 |
-| [Intel](https://www.hiringtempo.com/company/intel) | [GPU Software Development Engineer](https://www.hiringtempo.com/company/intel/jobs/gpu-software-development-engineer-6c181818) | US, California, Folsom |  | Dec 24 |
-| [Intel](https://www.hiringtempo.com/company/intel) | [Intel Contract Employee -Intel Foundry Module Engineer - Fab 25](https://www.hiringtempo.com/company/intel/jobs/intel-contract-employee-intel-foundry-module-engineer-fab-25-068389c0) | US, Oregon, Hillsboro |  | Dec 24 |
-| [Intel](https://www.hiringtempo.com/company/intel) | [Senior Silicon Photonics TD Reliability Engineer](https://www.hiringtempo.com/company/intel/jobs/senior-silicon-photonics-td-reliability-engineer-a99a44d3) | US, New Mexico, Albuquerque |  | Dec 24 |
-| [Intel](https://www.hiringtempo.com/company/intel) | [Silicon Photonics TD Quality and Reliability Engineer](https://www.hiringtempo.com/company/intel/jobs/silicon-photonics-td-quality-and-reliability-engineer-596d7437) | US, New Mexico, Albuquerque |  | Dec 24 |
-| [K2 Space](https://www.hiringtempo.com/company/k2spacecorporation) | [Lead, Payload Manufacturing Engineering](https://www.hiringtempo.com/company/k2spacecorporation/jobs/lead-payload-manufacturing-engineering-04855c53) | LA | $160K to $200K | Dec 24 |
-| [K2 Space](https://www.hiringtempo.com/company/k2spacecorporation) | [Senior Post-Silicon Validation Engineer](https://www.hiringtempo.com/company/k2spacecorporation/jobs/senior-post-silicon-validation-engineer-7206899e) | Remote | $170K to $250K | Dec 24 |
-| [K2 Space](https://www.hiringtempo.com/company/k2spacecorporation) | [Senior RF/mmWave Post-Silicon Validation Engineer](https://www.hiringtempo.com/company/k2spacecorporation/jobs/senior-rf-mmwave-post-silicon-validation-engineer-95327ee0) | Remote | $170K to $250K | Dec 24 |
-| [K2 Space](https://www.hiringtempo.com/company/k2spacecorporation) | [Senior Serdes Characterization & Post-Silicon Validation Engineer](https://www.hiringtempo.com/company/k2spacecorporation/jobs/senior-serdes-characterization-post-silicon-validation-engin-e87a137d) | Remote | $170K to $250K | Dec 24 |
-| [Kiniksa Pharmaceuticals](https://www.hiringtempo.com/company/kiniksapharmaceuticals) | [Cybersecurity Engineer](https://www.hiringtempo.com/company/kiniksapharmaceuticals/jobs/cybersecurity-engineer-74f5bc42) | Lexington, MA | $131K to $148K | Dec 24 |
-| [KLA](https://www.hiringtempo.com/company/kla) | [Sr. Algorithm Engineer (image processing)](https://www.hiringtempo.com/company/kla/jobs/sr-algorithm-engineer-image-processing-3e8811b2) | Milpitas, CA |  | Dec 24 |
-| [Marvell](https://www.hiringtempo.com/company/marvell) | [Hardware & Silicon Validation Principal Engineer](https://www.hiringtempo.com/company/marvell/jobs/hardware-silicon-validation-principal-engineer-88eaff4b) | Santa Clara |  | Dec 24 |
-| [Marvell](https://www.hiringtempo.com/company/marvell) | [Hardware & Silicon Validation Senior Principal Engineer](https://www.hiringtempo.com/company/marvell/jobs/hardware-silicon-validation-senior-principal-engineer-46887226) | Santa Clara |  | Dec 24 |
-| [Marvell](https://www.hiringtempo.com/company/marvell) | [Principal Substrate Engineer](https://www.hiringtempo.com/company/marvell/jobs/principal-substrate-engineer-e9176f9b) | Santa Clara |  | Dec 24 |
-| [Marvell](https://www.hiringtempo.com/company/marvell) | [Principal Validation Engineer](https://www.hiringtempo.com/company/marvell/jobs/principal-validation-engineer-5d65e119) | Santa Clara |  | Dec 24 |
-| [Marvell](https://www.hiringtempo.com/company/marvell) | [Senior Staff Validation Engineer (Hardware & Silicon Validation for SerDes and Retimers)](https://www.hiringtempo.com/company/marvell/jobs/senior-staff-validation-engineer-hardware-silicon-validation-2be6aa47) | Santa Clara |  | Dec 24 |
-| [Meadow](https://www.hiringtempo.com/company/meadow) | [GRC & Security Lead](https://www.hiringtempo.com/company/meadow/jobs/grc-security-lead-888cc8ef) | Remote | $150.4K to $197K | Dec 24 |
-| [New Era Technology](https://www.hiringtempo.com/company/neweratech) | [Engineering Operation Technician (Electrical/Mechanical)](https://www.hiringtempo.com/company/neweratech/jobs/engineering-operation-technician-electrical-mechanical-449588cf) | Memphis, TN |  | Dec 24 |
-| [Qualtrics](https://www.hiringtempo.com/company/qualtrics) | [Technical Escalation Engineering: System Developer](https://www.hiringtempo.com/company/qualtrics/jobs/technical-escalation-engineering-system-developer-f2b3c639) | Provo, UT |  | Dec 24 |
-| [QuEra Computing](https://www.hiringtempo.com/company/queracomputing) | [Senior Scientific Software Engineer - Logical SDK](https://www.hiringtempo.com/company/queracomputing/jobs/senior-scientific-software-engineer-logical-sdk-2b3144cf) | Boston | $170K to $250K | Dec 24 |
-| [Redwood Materials](https://www.hiringtempo.com/company/redwoodmaterials) | [Chemical Engineer](https://www.hiringtempo.com/company/redwoodmaterials/jobs/chemical-engineer-eea29d80) | Carson City, NV |  | Dec 24 |
-| [SharkNinja](https://www.hiringtempo.com/company/sharkninja) | [NPD Quality Engineer - Medical Device](https://www.hiringtempo.com/company/sharkninja/jobs/npd-quality-engineer-medical-device-905cd0db) | Needham, MA | $110K to $190K | Dec 24 |
-| [SharkNinja](https://www.hiringtempo.com/company/sharkninja) | [PI Investigation Engineer](https://www.hiringtempo.com/company/sharkninja/jobs/pi-investigation-engineer-f97c5375) | Needham, MA | $90K to $150K | Dec 24 |
-| [SharkNinja](https://www.hiringtempo.com/company/sharkninja) | [Post-MP Engineer, PI Lab (Medical Devices)](https://www.hiringtempo.com/company/sharkninja/jobs/post-mp-engineer-pi-lab-medical-devices-28b5250c) | Needham, MA | $90K to $150K | Dec 24 |
-| [SharkNinja](https://www.hiringtempo.com/company/sharkninja) | [Safety Engineer - Medical Device](https://www.hiringtempo.com/company/sharkninja/jobs/safety-engineer-medical-device-6213a5b6) | Needham, MA | $115K to $190K | Dec 24 |
-| [SharkNinja](https://www.hiringtempo.com/company/sharkninja) | [Senior Engineer, Post-MP and NPD (Skincare)](https://www.hiringtempo.com/company/sharkninja/jobs/senior-engineer-post-mp-and-npd-skincare-cf3596db) | Needham, MA | $145K to $245K | Dec 24 |
-| [SpaceX](https://www.hiringtempo.com/company/spacex) | [Sr. SOC/ASIC DFT Engineer (Silicon Engineering)](https://www.hiringtempo.com/company/spacex/jobs/sr-soc-asic-dft-engineer-silicon-engineering-60d681a1) | Palo Alto | $200K to $280K | Dec 24 |
-| [SpaceX](https://www.hiringtempo.com/company/spacex) | [Sr. SOC/ASIC DFT Engineer (Silicon Engineering)](https://www.hiringtempo.com/company/spacex/jobs/sr-soc-asic-dft-engineer-silicon-engineering-aa188e23) | Austin |  | Dec 24 |
-| [The Pokémon Company International](https://www.hiringtempo.com/company/pokemoncareers) | [Cloud Security Engineer](https://www.hiringtempo.com/company/pokemoncareers/jobs/cloud-security-engineer-0a2659a6) | Bellevue, WA |  | Dec 24 |
-| [The Pokémon Company International](https://www.hiringtempo.com/company/pokemoncareers) | [Information Security Incident Response Engineer](https://www.hiringtempo.com/company/pokemoncareers/jobs/information-security-incident-response-engineer-6e33a20a) | Bellevue, WA |  | Dec 24 |
-| [Vectra AI](https://www.hiringtempo.com/company/vectra-ai) | [Director of Engineering - Multi-Cloud Observability](https://www.hiringtempo.com/company/vectra-ai/jobs/director-of-engineering-multi-cloud-observability-5dec9f07) | Austin |  | Dec 24 |
+| [River AI](https://www.hiringtempo.com/company/riverai) | [Infrastructure Engineer, Hardware](https://www.hiringtempo.com/company/riverai/jobs/infrastructure-engineer-hardware-f40548a1) | Palo Alto / Austin | $200K to $360K | Dec 25 |
 
 ---
 
